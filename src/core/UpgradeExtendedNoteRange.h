@@ -1,7 +1,7 @@
 /*
  * UpgradeExtendedNoteRange.h - Upgrades the extended note range
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
 
 #pragma once
 
-#ifndef LMMS_UPGRADEEXTENDEDNOTERANGE_H
-#define LMMS_UPGRADEEXTENDEDNOTERANGE_H
+#ifndef COLOSSUS_UPGRADEEXTENDEDNOTERANGE_H
+#define COLOSSUS_UPGRADEEXTENDEDNOTERANGE_H
 
 
 class QDomElement;
 
-namespace lmms
+namespace colossus
 {
 
 class UpgradeExtendedNoteRange
@@ -42,6 +42,6 @@ private:
 	QDomElement & m_domElement;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_UPGRADEEXTENDEDNOTERANGE_H
+#endif // COLOSSUS_UPGRADEEXTENDEDNOTERANGE_H

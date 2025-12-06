@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2013 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -31,7 +31,7 @@
 #include "MainWindow.h"
 #include "OutputSettings.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 ExportProjectDialog::ExportProjectDialog( const QString & _file_name,
@@ -93,7 +93,7 @@ ExportProjectDialog::ExportProjectDialog( const QString & _file_name,
 		);
 	}
 	compLevelCB->setCurrentIndex(5);
-#ifndef LMMS_HAVE_SF_COMPLEVEL
+#ifndef COLOSSUS_HAVE_SF_COMPLEVEL
 	// Disable this widget; the setting would be ignored by the renderer.
 	compressionWidget->setVisible(false);
 #endif
@@ -231,7 +231,7 @@ void ExportProjectDialog::onFileFormatChanged(int index)
 			(exportFormat == ProjectRenderer::ExportFileFormat::Wave ||
 			 exportFormat == ProjectRenderer::ExportFileFormat::Flac);
 
-#ifdef LMMS_HAVE_SF_COMPLEVEL
+#ifdef COLOSSUS_HAVE_SF_COMPLEVEL
 	bool compressionLevelVisible = (exportFormat == ProjectRenderer::ExportFileFormat::Flac);
 	compressionWidget->setVisible(compressionLevelVisible);
 #endif
@@ -292,4 +292,4 @@ void ExportProjectDialog::updateTitleBar( int _prog )
 					tr( "Rendering: %1%" ).arg( _prog ) );
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

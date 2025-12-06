@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2013 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_MIDI_ALSA_SEQ_H
-#define LMMS_MIDI_ALSA_SEQ_H
+#ifndef COLOSSUS_MIDI_ALSA_SEQ_H
+#define COLOSSUS_MIDI_ALSA_SEQ_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 #include <alsa/asoundlib.h>
 
 #include <QMap>
@@ -41,7 +41,7 @@
 
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -116,14 +116,14 @@ public:
 
 
 private slots:
-	void changeQueueTempo( lmms::bpm_t _bpm );
+	void changeQueueTempo( colossus::bpm_t _bpm );
 	void updatePortList();
 
 
 private:
 	void run() override;
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 	QMutex m_seqMutex;
 	snd_seq_t * m_seqHandle;
 	struct Ports
@@ -153,8 +153,8 @@ signals:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_ALSA
+#endif // COLOSSUS_HAVE_ALSA
 
-#endif // LMMS_MIDI_ALSA_SEQ_H
+#endif // COLOSSUS_MIDI_ALSA_SEQ_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019-2019 Johannes Lorenz <j.git$$$lorenz-ho.me, $$$=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_GUI_LINKED_MODEL_GROUP_VIEWS_H
-#define LMMS_GUI_LINKED_MODEL_GROUP_VIEWS_H
+#ifndef COLOSSUS_GUI_LINKED_MODEL_GROUP_VIEWS_H
+#define COLOSSUS_GUI_LINKED_MODEL_GROUP_VIEWS_H
 
 #include <cstddef>
 #include <memory>
 #include <QWidget>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -116,6 +116,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_LINKED_MODEL_GROUP_VIEWS_H
+#endif // COLOSSUS_GUI_LINKED_MODEL_GROUP_VIEWS_H

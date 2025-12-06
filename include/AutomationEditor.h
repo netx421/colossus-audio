@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2008 Javier Serrano Polo <jasp00/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_GUI_AUTOMATION_EDITOR_H
-#define LMMS_GUI_AUTOMATION_EDITOR_H
+#ifndef COLOSSUS_GUI_AUTOMATION_EDITOR_H
+#define COLOSSUS_GUI_AUTOMATION_EDITOR_H
 
 #include <QWidget>
 #include <array>
@@ -35,13 +35,13 @@
 #include "JournallingObject.h"
 #include "SampleClip.h"
 #include "TimePos.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 #include "SampleThumbnail.h"
 
 class QPushButton;
 class QScrollBar;
 
-namespace lmms
+namespace colossus
 {
 
 class MidiClip;
@@ -157,7 +157,7 @@ protected slots:
 	void setProgressionType(int type);
 	void setTension();
 
-	void updatePosition( const lmms::TimePos & t );
+	void updatePosition( const colossus::TimePos & t );
 
 	void zoomingXChanged();
 	void zoomingYChanged();
@@ -298,7 +298,7 @@ private:
 
 signals:
 	void currentClipChanged();
-	void positionChanged( const lmms::TimePos & );
+	void positionChanged( const colossus::TimePos & );
 } ;
 
 
@@ -377,6 +377,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_AUTOMATION_EDITOR_H
+#endif // COLOSSUS_GUI_AUTOMATION_EDITOR_H

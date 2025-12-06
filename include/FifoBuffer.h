@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2007 Javier Serrano Polo <jasp00/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_FIFO_BUFFER_H
-#define LMMS_FIFO_BUFFER_H
+#ifndef COLOSSUS_FIFO_BUFFER_H
+#define COLOSSUS_FIFO_BUFFER_H
 
 #include <QSemaphore>
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -92,6 +92,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_FIFO_BUFFER_H
+#endif // COLOSSUS_FIFO_BUFFER_H

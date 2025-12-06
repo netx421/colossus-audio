@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -44,7 +44,7 @@
 #include "GuiApplication.h"
 #include "PluginFactory.h"
 
-namespace lmms
+namespace colossus
 {
 
 using namespace std;
@@ -115,8 +115,8 @@ TrackContainerView::TrackContainerView( TrackContainer * _tc ) :
 
 	connect( Engine::getSong(), SIGNAL(timeSignatureChanged(int,int)),
 						this, SLOT(realignTracks()));
-	connect( m_tc, SIGNAL(trackAdded(lmms::Track*)),
-			this, SLOT(createTrackView(lmms::Track*)),
+	connect( m_tc, SIGNAL(trackAdded(colossus::Track*)),
+			this, SLOT(createTrackView(colossus::Track*)),
 			Qt::QueuedConnection );
 }
 
@@ -156,9 +156,9 @@ TrackView * TrackContainerView::addTrackView( TrackView * _tv )
 {
 	m_trackViews.push_back( _tv );
 	m_scrollLayout->addWidget( _tv );
-	connect( this, SIGNAL( positionChanged( const lmms::TimePos& ) ),
+	connect( this, SIGNAL( positionChanged( const colossus::TimePos& ) ),
 				_tv->getTrackContentWidget(),
-				SLOT( changePosition( const lmms::TimePos& ) ) );
+				SLOT( changePosition( const colossus::TimePos& ) ) );
 	realignTracks();
 	return( _tv );
 }
@@ -494,4 +494,4 @@ unsigned int TrackContainerView::totalHeightOfTracks() const
 } // namespace gui
 
 
-} // namespace lmms
+} // namespace colossus

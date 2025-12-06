@@ -4,7 +4,7 @@ set_directory_properties(PROPERTIES SYSTEM TRUE)
 FILE(WRITE ladspa/config.h "")
 
 # Precompiler PIC Macro
-IF(LMMS_BUILD_WIN32)
+IF(COLOSSUS_BUILD_WIN32)
 	SET(PIC_FLAGS "")
 ELSE()
 	SET(PIC_FLAGS -fPIC -DPIC)
@@ -51,7 +51,7 @@ FOREACH(_item ${XML_SOURCES})
 		TARGET_LINK_LIBRARIES("${_plugin}" m)
 	ENDIF()
 
-	if(LMMS_BUILD_WIN32)
+	if(COLOSSUS_BUILD_WIN32)
 		add_custom_command(
 			TARGET "${_plugin}"
 			POST_BUILD
@@ -59,7 +59,7 @@ FOREACH(_item ${XML_SOURCES})
 			VERBATIM
 			COMMAND_EXPAND_LISTS
 		)
-	endif(LMMS_BUILD_WIN32)
+	endif(COLOSSUS_BUILD_WIN32)
 
 	SET_TARGET_PROPERTIES("${_plugin}" PROPERTIES PREFIX "")
 	target_compile_options("${_plugin}" PRIVATE "${COMPILE_FLAGS}")

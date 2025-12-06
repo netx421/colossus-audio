@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2007-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_AUTOMATABLE_MODEL_H
-#define LMMS_AUTOMATABLE_MODEL_H
+#ifndef COLOSSUS_AUTOMATABLE_MODEL_H
+#define COLOSSUS_AUTOMATABLE_MODEL_H
 
 #include <cmath>
 #include <QMap>
@@ -36,7 +36,7 @@
 #include "ModelVisitor.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 // simple way to map a property of a view to a model
@@ -73,7 +73,7 @@ namespace lmms
 
 class ControllerConnection;
 
-class LMMS_EXPORT AutomatableModel : public Model, public JournallingObject
+class COLOSSUS_EXPORT AutomatableModel : public Model, public JournallingObject
 {
 	Q_OBJECT
 public:
@@ -418,14 +418,14 @@ private:
 
 signals:
 	void initValueChanged( float val );
-	void destroyed( lmms::jo_id_t id );
+	void destroyed( colossus::jo_id_t id );
 
 } ;
 
 
 
 
-template <typename T> class LMMS_EXPORT TypedAutomatableModel : public AutomatableModel
+template <typename T> class COLOSSUS_EXPORT TypedAutomatableModel : public AutomatableModel
 {
 public:
 	using AutomatableModel::AutomatableModel;
@@ -453,7 +453,7 @@ public:
 
 // some typed AutomatableModel-definitions
 
-class LMMS_EXPORT FloatModel : public TypedAutomatableModel<float>
+class COLOSSUS_EXPORT FloatModel : public TypedAutomatableModel<float>
 {
 	Q_OBJECT
 	MODEL_IS_VISITABLE
@@ -471,7 +471,7 @@ public:
 } ;
 
 
-class LMMS_EXPORT IntModel : public TypedAutomatableModel<int>
+class COLOSSUS_EXPORT IntModel : public TypedAutomatableModel<int>
 {
 	Q_OBJECT
 	MODEL_IS_VISITABLE
@@ -487,7 +487,7 @@ public:
 } ;
 
 
-class LMMS_EXPORT BoolModel : public TypedAutomatableModel<bool>
+class COLOSSUS_EXPORT BoolModel : public TypedAutomatableModel<bool>
 {
 	Q_OBJECT
 	MODEL_IS_VISITABLE
@@ -504,6 +504,6 @@ public:
 
 using AutomatedValueMap = QMap<AutomatableModel*, float>;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUTOMATABLE_MODEL_H
+#endif // COLOSSUS_AUTOMATABLE_MODEL_H

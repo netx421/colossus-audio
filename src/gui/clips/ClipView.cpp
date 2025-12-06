@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -51,7 +51,7 @@
 #include "TrackContainerView.h"
 #include "TrackView.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -62,7 +62,7 @@ const int RESIZE_GRIP_WIDTH = 4;
 
 /*! A pointer for that text bubble used when moving segments, etc.
  *
- * In a number of situations, LMMS displays a floating text bubble
+ * In a number of situations, COLOSSUS displays a floating text bubble
  * beside the cursor as you move or resize elements of a track about.
  * This pointer keeps track of it, as you only ever need one at a time.
  */
@@ -1454,4 +1454,4 @@ bool ClipView::splitClip(const TimePos pos)
 	return true;
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

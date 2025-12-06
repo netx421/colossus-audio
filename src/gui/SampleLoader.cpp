@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 saker <sakertooth@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -34,7 +34,7 @@
 #include "PathUtil.h"
 #include "SampleDecoder.h"
 
-namespace lmms::gui {
+namespace colossus::gui {
 QString SampleLoader::openAudioFile(const QString& previousFile)
 {
 	auto openFileDialog = FileDialog(nullptr, QObject::tr("Open audio file"));
@@ -122,4 +122,4 @@ void SampleLoader::displayError(const QString& message)
 	QMessageBox::critical(nullptr, QObject::tr("Error loading sample"), message);
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 Lost Robot <r94231/at/gmail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_DISPERSION_CONTROLS_H
-#define LMMS_DISPERSION_CONTROLS_H
+#ifndef COLOSSUS_DISPERSION_CONTROLS_H
+#define COLOSSUS_DISPERSION_CONTROLS_H
 
 #include "DispersionControlDialog.h"
 #include "EffectControls.h"
 
-namespace lmms
+namespace colossus
 {
 
 class DispersionEffect;
@@ -70,6 +70,6 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DISPERSION_CONTROLS_H
+#endif // COLOSSUS_DISPERSION_CONTROLS_H

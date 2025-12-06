@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2008 Andreas Brandmaier <andy/at/brandmaier/dot/de>
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -32,7 +32,7 @@
 #include "InstrumentView.h"
 #include "Graph.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -162,6 +162,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

@@ -5,7 +5,7 @@
  *
  * Copyright (c) 2015 Colin Wallace <wallace.colin.a@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,20 +24,20 @@
  *
  */
 
-#ifndef LMMS_GUI_SUBWINDOW_H
-#define LMMS_GUI_SUBWINDOW_H
+#ifndef COLOSSUS_GUI_SUBWINDOW_H
+#define COLOSSUS_GUI_SUBWINDOW_H
 
 #include <QMdiSubWindow>
 #include <QString>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 class QGraphicsDropShadowEffect;
 class QLabel;
 class QPushButton;
 class QWidget;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -46,10 +46,10 @@ namespace lmms::gui
  * 
  *  Because of a bug in the QMdiSubWindow class to save the right position and size
  *  of a subwindow in a project and because of the inability
- *  for customizing the title bar appearance, lmms implements its own subwindow
+ *  for customizing the title bar appearance, colossus implements its own subwindow
  *  class.
  */
-class LMMS_EXPORT SubWindow : public QMdiSubWindow
+class COLOSSUS_EXPORT SubWindow : public QMdiSubWindow
 {
 	Q_OBJECT
 	Q_PROPERTY( QBrush activeColor READ activeColor WRITE setActiveColor )
@@ -109,6 +109,6 @@ private slots:
 
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_SUBWINDOW_H
+#endif // COLOSSUS_GUI_SUBWINDOW_H

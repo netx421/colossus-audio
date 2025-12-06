@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 Dominic Clark
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -21,15 +21,15 @@
  * Boston, MA 02110-1301 USA.
  */
 
-#ifndef LMMS_TIMELINE_H
-#define LMMS_TIMELINE_H
+#ifndef COLOSSUS_TIMELINE_H
+#define COLOSSUS_TIMELINE_H
 
 #include <QObject>
 
 #include "JournallingObject.h"
 #include "TimePos.h"
 
-namespace lmms {
+namespace colossus {
 
 class Timeline : public QObject, public JournallingObject
 {
@@ -62,7 +62,7 @@ public:
 
 signals:
 	void loopEnabledChanged(bool enabled);
-	void stopBehaviourChanged(lmms::Timeline::StopBehaviour behaviour);
+	void stopBehaviourChanged(colossus::Timeline::StopBehaviour behaviour);
 
 protected:
 	void saveSettings(QDomDocument& doc, QDomElement& element) override;
@@ -77,6 +77,6 @@ private:
 	TimePos m_playStartPosition = TimePos{-1};
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_TIMELINE_H
+#endif // COLOSSUS_TIMELINE_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019-2019 Johannes Lorenz <j.git$$$lorenz-ho.me, $$$=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_LINKED_MODEL_GROUPS_H
-#define LMMS_LINKED_MODEL_GROUPS_H
+#ifndef COLOSSUS_LINKED_MODEL_GROUPS_H
+#define COLOSSUS_LINKED_MODEL_GROUPS_H
 
 #include <cstddef>
 
@@ -32,7 +32,7 @@
 class QDomDocument;
 class QDomElement;
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -111,8 +111,8 @@ signals:
 	// (who would know if the client is Qt, i.e. it may not have slots at all)
 	// In this case you'd e.g. send the UI something like
 	// "/added <model meta info>"
-	void modelAdded(lmms::AutomatableModel* added);
-	void modelRemoved(lmms::AutomatableModel* removed);
+	void modelAdded(colossus::AutomatableModel* added);
+	void modelRemoved(colossus::AutomatableModel* removed);
 
 public:
 	AutomatableModel* getModel(const std::string& s)
@@ -176,6 +176,6 @@ public:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_LINKED_MODEL_GROUPS_H
+#endif // COLOSSUS_LINKED_MODEL_GROUPS_H

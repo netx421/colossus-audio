@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2015 Andrew Kelley <superjoe30@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,21 +22,21 @@
  *
  */
 
-#ifndef LMMS_AUDIO_SOUNDIO_H
-#define LMMS_AUDIO_SOUNDIO_H
+#ifndef COLOSSUS_AUDIO_SOUNDIO_H
+#define COLOSSUS_AUDIO_SOUNDIO_H
 
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 #include "ComboBoxModel.h"  // IWYU pragma: keep
 
-#ifdef LMMS_HAVE_SOUNDIO
+#ifdef COLOSSUS_HAVE_SOUNDIO
 
 #include <soundio/soundio.h>
 
 #include "AudioDevice.h"
 #include "AudioDeviceSetupWidget.h"
 
-namespace lmms
+namespace colossus
 {
 
 namespace gui
@@ -140,8 +140,8 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_SOUNDIO
+#endif // COLOSSUS_HAVE_SOUNDIO
 
-#endif // LMMS_AUDIO_SOUNDIO_H
+#endif // COLOSSUS_AUDIO_SOUNDIO_H

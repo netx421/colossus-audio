@@ -5,7 +5,7 @@
  *
  * Copyright (c) 2014 Lukas W <lukaswhl/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,15 +24,15 @@
  *
  */
 
-#ifndef LMMS_GUI_VERSIONED_SAVE_DIALOG_H
-#define LMMS_GUI_VERSIONED_SAVE_DIALOG_H
+#ifndef COLOSSUS_GUI_VERSIONED_SAVE_DIALOG_H
+#define COLOSSUS_GUI_VERSIONED_SAVE_DIALOG_H
 
 #include "FileDialog.h"
 #include "Song.h"
 
 class QLineEdit;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class LedCheckBox;
@@ -66,6 +66,6 @@ public slots:
 };
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_VERSIONED_SAVE_DIALOG_H
+#endif // COLOSSUS_GUI_VERSIONED_SAVE_DIALOG_H

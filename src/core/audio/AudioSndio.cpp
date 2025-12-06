@@ -4,7 +4,7 @@
  * Copyright (c) 2010-2016 jackmsr@openbsd.net
  * Copyright (c) 2016-2017 David Carlier <devnexen@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -25,7 +25,7 @@
 
 #include "AudioSndio.h"
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 
 #include <cstdlib>
 #include <QFormLayout>
@@ -38,7 +38,7 @@
 #include "ConfigManager.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 AudioSndio::AudioSndio(bool & _success_ful, AudioEngine * _audioEngine) :
@@ -193,6 +193,6 @@ void AudioSndio::setupWidget::saveSettings()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif	// LMMS_HAVE_SNDIO
+#endif	// COLOSSUS_HAVE_SNDIO

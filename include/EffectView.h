@@ -4,7 +4,7 @@
  * Copyright (c) 2006-2007 Danny McRae <khjklujn/at/users.sourceforge.net>
  * Copyright (c) 2007-2010 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_GUI_EFFECT_VIEW_H
-#define LMMS_GUI_EFFECT_VIEW_H
+#ifndef COLOSSUS_GUI_EFFECT_VIEW_H
+#define COLOSSUS_GUI_EFFECT_VIEW_H
 
 #include "AutomatableModel.h"
 #include "PluginView.h"
@@ -36,7 +36,7 @@ class QLabel;
 class QPushButton;
 class QMdiSubWindow;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class EffectControlDialog;
@@ -101,6 +101,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_EFFECT_VIEW_H
+#endif // COLOSSUS_GUI_EFFECT_VIEW_H

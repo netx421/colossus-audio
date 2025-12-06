@@ -4,7 +4,7 @@
  * Copyright (c) 2008 Paul Giblock <drfaygo/at/gmail/dot/com>
  * Copyright (c) 2009-2011 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -30,7 +30,7 @@
 #include "PeakControllerEffect.h"
 #include "Song.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -107,4 +107,4 @@ void PeakControllerEffectControls::saveSettings( QDomDocument & _doc,
 }
 
 
-} // namespace lmms
+} // namespace colossus

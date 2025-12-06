@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,11 +22,11 @@
  *
  */
 
-#ifndef LMMS_MIDI_H
-#define LMMS_MIDI_H
+#ifndef COLOSSUS_MIDI_H
+#define COLOSSUS_MIDI_H
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -139,6 +139,6 @@ const int MidiMinPitchBend = 0;
 const int MidiMaxPitchBend = 16383;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDI_H
+#endif // COLOSSUS_MIDI_H

@@ -2,7 +2,7 @@
 *
 * Copyright (c) 2014-2017, David French <dave/dot/french3/at/googlemail/dot/com>
 *
-* This file is part of LMMS - https://lmms.io
+* This file is part of COLOSSUS - https://colossus.io
 * This program is free software; you can redistribute it and/or
 * modify it under the terms of the GNU General Public
 * License as published by the Free Software Foundation; either
@@ -33,7 +33,7 @@
 #include "GuiApplication.h"
 #include "MainWindow.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -306,4 +306,4 @@ void EqSpectrumView::periodicalUpdate()
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus

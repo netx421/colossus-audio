@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020-2020 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_LV2_URID_CACHE_H
-#define LMMS_LV2_URID_CACHE_H
+#ifndef COLOSSUS_LV2_URID_CACHE_H
+#define COLOSSUS_LV2_URID_CACHE_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <cstdint>
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -71,8 +71,8 @@ template<> struct Lv2UridCache::IdForType<float> { static constexpr auto value =
 template<> struct Lv2UridCache::IdForType<std::int32_t> { static constexpr auto value = Id::atom_Int; };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_URID_CACHE_H
+#endif // COLOSSUS_LV2_URID_CACHE_H

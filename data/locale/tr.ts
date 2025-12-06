@@ -3,13 +3,13 @@
     <name>AboutDialog</name>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="20"/>
-        <source>About LMMS</source>
-        <translation>LMMS Hakkında</translation>
+        <source>About COLOSSUS</source>
+        <translation>COLOSSUS Hakkında</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="43"/>
-        <source>LMMS</source>
-        <translation>LMMS</translation>
+        <source>COLOSSUS</source>
+        <translation>COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="50"/>
@@ -23,8 +23,8 @@
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="100"/>
-        <source>LMMS - easy music production for everyone.</source>
-        <translation>LMMS - herkes müzik yapabilir.</translation>
+        <source>COLOSSUS - easy music production for everyone.</source>
+        <translation>COLOSSUS - herkes müzik yapabilir.</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="126"/>
@@ -33,8 +33,8 @@
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="152"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://lmms.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://lmms.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://lmms.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://lmms.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://colossus.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://colossus.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://colossus.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://colossus.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="176"/>
@@ -59,9 +59,9 @@
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="220"/>
         <source>Current language not translated (or native English).
-If you&apos;re interested in translating LMMS in another language or want to improve existing translations, you&apos;re welcome to help us! Simply contact the maintainer!</source>
+If you&apos;re interested in translating COLOSSUS in another language or want to improve existing translations, you&apos;re welcome to help us! Simply contact the maintainer!</source>
         <translation>Mevcut dil çevrilmemiş (veya ana dili İngilizce).
-LMMS&apos;yi başka bir dilde çevirmekle ilgileniyorsanız veya mevcut çevirileri iyileştirmek istiyorsanız, bize yardımcı olabilirsiniz! Sadece bakımcı ile iletişime geçin!</translation>
+COLOSSUS&apos;yi başka bir dilde çevirmekle ilgileniyorsanız veya mevcut çevirileri iyileştirmek istiyorsanız, bize yardımcı olabilirsiniz! Sadece bakımcı ile iletişime geçin!</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="229"/>
@@ -3456,8 +3456,8 @@ Reactvate them to start the process again, with the last saved state applied to 
     </message>
     <message>
         <location filename="../../plugins/HydrogenImport/HydrogenImport.cpp" line="29"/>
-        <source>Filter for importing Hydrogen files into LMMS</source>
-        <translation>Hydrogen dosyalarını LMMS&apos;ye aktarmak için filtre</translation>
+        <source>Filter for importing Hydrogen files into COLOSSUS</source>
+        <translation>Hydrogen dosyalarını COLOSSUS&apos;ye aktarmak için filtre</translation>
     </message>
     <message>
         <location filename="../../plugins/Kicker/Kicker.cpp" line="53"/>
@@ -3471,8 +3471,8 @@ Reactvate them to start the process again, with the last saved state applied to 
     </message>
     <message>
         <location filename="../../plugins/LadspaEffect/LadspaEffect.cpp" line="57"/>
-        <source>plugin for using arbitrary LADSPA-effects inside LMMS.</source>
-        <translation>LMMS içinde rastgele LADSPA efektlerini kullanmak için eklenti.</translation>
+        <source>plugin for using arbitrary LADSPA-effects inside COLOSSUS.</source>
+        <translation>COLOSSUS içinde rastgele LADSPA efektlerini kullanmak için eklenti.</translation>
     </message>
     <message>
         <location filename="../../plugins/Lb302/Lb302.cpp" line="85"/>
@@ -3481,23 +3481,23 @@ Reactvate them to start the process again, with the last saved state applied to 
     </message>
     <message>
         <location filename="../../plugins/Lv2Effect/Lv2Effect.cpp" line="46"/>
-        <source>plugin for using arbitrary LV2-effects inside LMMS.</source>
-        <translation>LMMS içinde rastgele LV2 efektlerini kullanmak için eklenti.</translation>
+        <source>plugin for using arbitrary LV2-effects inside COLOSSUS.</source>
+        <translation>COLOSSUS içinde rastgele LV2 efektlerini kullanmak için eklenti.</translation>
     </message>
     <message>
         <location filename="../../plugins/Lv2Instrument/Lv2Instrument.cpp" line="54"/>
-        <source>plugin for using arbitrary LV2 instruments inside LMMS.</source>
-        <translation>LMMS içinde rastgele LV2 araçlarını kullanmak için eklenti.</translation>
+        <source>plugin for using arbitrary LV2 instruments inside COLOSSUS.</source>
+        <translation>COLOSSUS içinde rastgele LV2 araçlarını kullanmak için eklenti.</translation>
     </message>
     <message>
         <location filename="../../plugins/MidiExport/MidiExport.cpp" line="50"/>
-        <source>Filter for exporting MIDI-files from LMMS</source>
-        <translation>MIDI dosyalarını LMMS&apos;den dışa aktarmak için filtre</translation>
+        <source>Filter for exporting MIDI-files from COLOSSUS</source>
+        <translation>MIDI dosyalarını COLOSSUS&apos;den dışa aktarmak için filtre</translation>
     </message>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="70"/>
-        <source>Filter for importing MIDI-files into LMMS</source>
-        <translation>MIDI dosyalarını LMMS&apos;ye aktarmak için filtre</translation>
+        <source>Filter for importing MIDI-files into COLOSSUS</source>
+        <translation>MIDI dosyalarını COLOSSUS&apos;ye aktarmak için filtre</translation>
     </message>
     <message>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="51"/>
@@ -3546,8 +3546,8 @@ Reactvate them to start the process again, with the last saved state applied to 
     </message>
     <message>
         <location filename="../../plugins/Sfxr/Sfxr.cpp" line="66"/>
-        <source>LMMS port of sfxr</source>
-        <translation>Sfxr&apos;nin LMMS bağlantı noktası</translation>
+        <source>COLOSSUS port of sfxr</source>
+        <translation>Sfxr&apos;nin COLOSSUS bağlantı noktası</translation>
     </message>
     <message>
         <location filename="../../plugins/Sid/SidInstrument.cpp" line="80"/>
@@ -3588,8 +3588,8 @@ Bu çip Commodore 64 bilgisayarında kullanıldı.</translation>
     </message>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="76"/>
-        <source>VST-host for using VST(i)-plugins within LMMS</source>
-        <translation>LMMS içinde VST (i) eklentilerini kullanmak için VST ana bilgisayarı</translation>
+        <source>VST-host for using VST(i)-plugins within COLOSSUS</source>
+        <translation>COLOSSUS içinde VST (i) eklentilerini kullanmak için VST ana bilgisayarı</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="55"/>
@@ -3598,8 +3598,8 @@ Bu çip Commodore 64 bilgisayarında kullanıldı.</translation>
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstEffect.cpp" line="48"/>
-        <source>plugin for using arbitrary VST effects inside LMMS.</source>
-        <translation>LMMS içinde rastgele VST efektlerini kullanmak için eklenti.</translation>
+        <source>plugin for using arbitrary VST effects inside COLOSSUS.</source>
+        <translation>COLOSSUS içinde rastgele VST efektlerini kullanmak için eklenti.</translation>
     </message>
     <message>
         <location filename="../../plugins/Watsyn/Watsyn.cpp" line="51"/>
@@ -3849,8 +3849,8 @@ Eklenti İsmi
     </message>
     <message>
         <location filename="../../src/core/PluginFactory.cpp" line="188"/>
-        <source>LMMS plugin %1 does not have a plugin descriptor named %2!</source>
-        <translation>LMMS eklentisi %1,%2 adında bir eklenti tanımlayıcısına sahip değil!</translation>
+        <source>COLOSSUS plugin %1 does not have a plugin descriptor named %2!</source>
+        <translation>COLOSSUS eklentisi %1,%2 adında bir eklenti tanımlayıcısına sahip değil!</translation>
     </message>
 </context>
 <context>
@@ -4757,7 +4757,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AmplifierControls</name>
+    <name>colossus::AmplifierControls</name>
     <message>
         <location filename="../../plugins/Amplifier/AmplifierControls.cpp" line="37"/>
         <source>Volume</source>
@@ -4780,7 +4780,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioFileProcessor</name>
+    <name>colossus::AudioFileProcessor</name>
     <message>
         <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="72"/>
         <source>Amplify</source>
@@ -4843,7 +4843,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioJack</name>
+    <name>colossus::AudioJack</name>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="104"/>
         <source>JACK client restarted</source>
@@ -4851,8 +4851,8 @@ Eklenti İsmi
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="105"/>
-        <source>LMMS was kicked by JACK for some reason. Therefore the JACK backend of LMMS has been restarted. You will have to make manual connections again.</source>
-        <translation>LMMS bir nedenden ötürü JACK tarafından sistemden atıldı. Bundan dolayı LMMS&apos;in JACK altyapısı yeniden başlatıldı. Bağlantıları yeniden elle yapmanız gerekecek.</translation>
+        <source>COLOSSUS was kicked by JACK for some reason. Therefore the JACK backend of COLOSSUS has been restarted. You will have to make manual connections again.</source>
+        <translation>COLOSSUS bir nedenden ötürü JACK tarafından sistemden atıldı. Bundan dolayı COLOSSUS&apos;in JACK altyapısı yeniden başlatıldı. Bağlantıları yeniden elle yapmanız gerekecek.</translation>
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="112"/>
@@ -4861,8 +4861,8 @@ Eklenti İsmi
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="113"/>
-        <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore LMMS is unable to proceed. You should save your project and restart JACK and LMMS.</source>
-        <translation>JACK sunucusu kapanmış gibi görünüyor ve yeni bir örnek başlatılamadı. Bu nedenle LMMS devam edemiyor. Projenizi kaydetmeli, JACK ve LMMS&apos;i yeniden başlatmalısınız.</translation>
+        <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore COLOSSUS is unable to proceed. You should save your project and restart JACK and COLOSSUS.</source>
+        <translation>JACK sunucusu kapanmış gibi görünüyor ve yeni bir örnek başlatılamadı. Bu nedenle COLOSSUS devam edemiyor. Projenizi kaydetmeli, JACK ve COLOSSUS&apos;i yeniden başlatmalısınız.</translation>
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="392"/>
@@ -4876,7 +4876,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioOss</name>
+    <name>colossus::AudioOss</name>
     <message>
         <location filename="../../src/core/audio/AudioOss.cpp" line="290"/>
         <source>Device</source>
@@ -4889,7 +4889,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioPortAudio::setupWidget</name>
+    <name>colossus::AudioPortAudio::setupWidget</name>
     <message>
         <location filename="../../src/core/audio/AudioPortAudio.cpp" line="380"/>
         <source>Backend</source>
@@ -4902,7 +4902,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioPulseAudio</name>
+    <name>colossus::AudioPulseAudio</name>
     <message>
         <location filename="../../src/core/audio/AudioPulseAudio.cpp" line="298"/>
         <source>Device</source>
@@ -4915,7 +4915,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioSdl::setupWidget</name>
+    <name>colossus::AudioSdl::setupWidget</name>
     <message>
         <location filename="../../src/core/audio/AudioSdl.cpp" line="239"/>
         <source>Playback device</source>
@@ -4928,7 +4928,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioSndio</name>
+    <name>colossus::AudioSndio</name>
     <message>
         <location filename="../../src/core/audio/AudioSndio.cpp" line="173"/>
         <source>Device</source>
@@ -4941,7 +4941,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AudioSoundIo::setupWidget</name>
+    <name>colossus::AudioSoundIo::setupWidget</name>
     <message>
         <location filename="../../src/core/audio/AudioSoundIo.cpp" line="442"/>
         <source>Backend</source>
@@ -4954,7 +4954,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AutomatableModel</name>
+    <name>colossus::AutomatableModel</name>
     <message>
         <location filename="../../src/gui/AutomatableModelView.cpp" line="61"/>
         <source>&amp;Reset (%1%2)</source>
@@ -5017,7 +5017,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AutomationClip</name>
+    <name>colossus::AutomationClip</name>
     <message>
         <location filename="../../src/core/AutomationClip.cpp" line="956"/>
         <source>Drag a control while pressing &lt;%1&gt;</source>
@@ -5025,7 +5025,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::AutomationTrack</name>
+    <name>colossus::AutomationTrack</name>
     <message>
         <location filename="../../src/tracks/AutomationTrack.cpp" line="39"/>
         <source>Automation track</source>
@@ -5033,7 +5033,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::BassBoosterControls</name>
+    <name>colossus::BassBoosterControls</name>
     <message>
         <location filename="../../plugins/BassBooster/BassBoosterControls.cpp" line="38"/>
         <source>Frequency</source>
@@ -5051,7 +5051,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::BitInvader</name>
+    <name>colossus::BitInvader</name>
     <message>
         <location filename="../../plugins/BitInvader/BitInvader.cpp" line="138"/>
         <source>Sample length</source>
@@ -5069,7 +5069,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::BitcrushControls</name>
+    <name>colossus::BitcrushControls</name>
     <message>
         <location filename="../../plugins/Bitcrush/BitcrushControls.cpp" line="40"/>
         <source>Input gain</source>
@@ -5117,7 +5117,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Clip</name>
+    <name>colossus::Clip</name>
     <message>
         <location filename="../../src/core/Clip.cpp" line="50"/>
         <source>Mute</source>
@@ -5125,7 +5125,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::CompressorControls</name>
+    <name>colossus::CompressorControls</name>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="38"/>
         <source>Threshold</source>
@@ -5268,7 +5268,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Controller</name>
+    <name>colossus::Controller</name>
     <message>
         <location filename="../../src/core/Controller.cpp" line="62"/>
         <source>Controller %1</source>
@@ -5276,7 +5276,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::DelayControls</name>
+    <name>colossus::DelayControls</name>
     <message>
         <location filename="../../plugins/Delay/DelayControls.cpp" line="37"/>
         <source>Delay samples</source>
@@ -5304,7 +5304,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::DispersionControls</name>
+    <name>colossus::DispersionControls</name>
     <message>
         <location filename="../../plugins/Dispersion/DispersionControls.cpp" line="37"/>
         <source>Amount</source>
@@ -5332,7 +5332,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::DualFilterControls</name>
+    <name>colossus::DualFilterControls</name>
     <message>
         <location filename="../../plugins/DualFilter/DualFilterControls.cpp" line="43"/>
         <source>Filter 1 enabled</source>
@@ -5522,7 +5522,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::DynProcControls</name>
+    <name>colossus::DynProcControls</name>
     <message>
         <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControls.cpp" line="45"/>
         <source>Input gain</source>
@@ -5550,7 +5550,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Effect</name>
+    <name>colossus::Effect</name>
     <message>
         <location filename="../../src/core/Effect.cpp" line="51"/>
         <source>Effect enabled</source>
@@ -5573,7 +5573,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::EffectChain</name>
+    <name>colossus::EffectChain</name>
     <message>
         <location filename="../../src/core/EffectChain.cpp" line="42"/>
         <source>Effects enabled</source>
@@ -5581,7 +5581,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Engine</name>
+    <name>colossus::Engine</name>
     <message>
         <location filename="../../src/core/Engine.cpp" line="62"/>
         <source>Generating wavetables</source>
@@ -5604,7 +5604,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::EnvelopeAndLfoParameters</name>
+    <name>colossus::EnvelopeAndLfoParameters</name>
     <message>
         <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="100"/>
         <source>Env pre-delay</source>
@@ -5682,7 +5682,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::EqControls</name>
+    <name>colossus::EqControls</name>
     <message>
         <location filename="../../plugins/Eq/EqControls.cpp" line="40"/>
         <source>Input gain</source>
@@ -5895,7 +5895,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::FlangerControls</name>
+    <name>colossus::FlangerControls</name>
     <message>
         <location filename="../../plugins/Flanger/FlangerControls.cpp" line="39"/>
         <source>Delay samples</source>
@@ -5933,7 +5933,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::FreeBoyInstrument</name>
+    <name>colossus::FreeBoyInstrument</name>
     <message>
         <location filename="../../plugins/FreeBoy/FreeBoy.cpp" line="77"/>
         <source>Sweep time</source>
@@ -6056,7 +6056,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::GigInstrument</name>
+    <name>colossus::GigInstrument</name>
     <message>
         <location filename="../../plugins/GigPlayer/GigPlayer.cpp" line="88"/>
         <source>Bank</source>
@@ -6074,7 +6074,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::GranularPitchShifterControls</name>
+    <name>colossus::GranularPitchShifterControls</name>
     <message>
         <location filename="../../plugins/GranularPitchShifter/GranularPitchShifterControls.cpp" line="36"/>
         <source>Pitch</source>
@@ -6177,7 +6177,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::InstrumentFunctionArpeggio</name>
+    <name>colossus::InstrumentFunctionArpeggio</name>
     <message>
         <location filename="../../src/core/InstrumentFunctions.cpp" line="303"/>
         <source>Arpeggio</source>
@@ -6275,7 +6275,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::InstrumentFunctionNoteStacking</name>
+    <name>colossus::InstrumentFunctionNoteStacking</name>
     <message>
         <location filename="../../src/core/InstrumentFunctions.cpp" line="212"/>
         <source>Chords</source>
@@ -6293,7 +6293,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::InstrumentSoundShaping</name>
+    <name>colossus::InstrumentSoundShaping</name>
     <message>
         <location filename="../../src/core/InstrumentSoundShaping.cpp" line="62"/>
         <source>Envelopes/LFOs</source>
@@ -6426,7 +6426,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::InstrumentTrack</name>
+    <name>colossus::InstrumentTrack</name>
     <message>
         <location filename="../../src/tracks/InstrumentTrack.cpp" line="52"/>
         <location filename="../../src/tracks/InstrumentTrack.cpp" line="64"/>
@@ -6496,7 +6496,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Keymap</name>
+    <name>colossus::Keymap</name>
     <message>
         <location filename="../../src/core/Keymap.cpp" line="37"/>
         <source>empty</source>
@@ -6504,7 +6504,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::KickerInstrument</name>
+    <name>colossus::KickerInstrument</name>
     <message>
         <location filename="../../plugins/Kicker/Kicker.cpp" line="68"/>
         <source>Start frequency</source>
@@ -6567,7 +6567,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::LOMMControls</name>
+    <name>colossus::LOMMControls</name>
     <message>
         <location filename="../../plugins/LOMM/LOMMControls.cpp" line="38"/>
         <source>Depth</source>
@@ -6820,7 +6820,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::LadspaControl</name>
+    <name>colossus::LadspaControl</name>
     <message>
         <location filename="../../src/core/LadspaControl.cpp" line="42"/>
         <source>Link channels</source>
@@ -6828,7 +6828,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::LadspaEffect</name>
+    <name>colossus::LadspaEffect</name>
     <message>
         <location filename="../../plugins/LadspaEffect/LadspaEffect.cpp" line="81"/>
         <source>Unknown LADSPA plugin %1 requested.</source>
@@ -6836,7 +6836,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Lb302Synth</name>
+    <name>colossus::Lb302Synth</name>
     <message>
         <location filename="../../plugins/Lb302/Lb302.cpp" line="283"/>
         <source>VCF Cutoff Frequency</source>
@@ -6894,7 +6894,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::LfoController</name>
+    <name>colossus::LfoController</name>
     <message>
         <location filename="../../src/core/LfoController.cpp" line="41"/>
         <source>LFO Controller</source>
@@ -6937,7 +6937,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MalletsInstrument</name>
+    <name>colossus::MalletsInstrument</name>
     <message>
         <location filename="../../plugins/Stk/Mallets/Mallets.cpp" line="72"/>
         <source>Hardness</source>
@@ -7095,7 +7095,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MeterModel</name>
+    <name>colossus::MeterModel</name>
     <message>
         <location filename="../../src/core/MeterModel.cpp" line="35"/>
         <source>Numerator</source>
@@ -7108,7 +7108,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Microtuner</name>
+    <name>colossus::Microtuner</name>
     <message>
         <location filename="../../src/core/Microtuner.cpp" line="41"/>
         <source>Microtuner</source>
@@ -7131,7 +7131,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MidiController</name>
+    <name>colossus::MidiController</name>
     <message>
         <location filename="../../src/core/midi/MidiController.cpp" line="36"/>
         <source>MIDI Controller</source>
@@ -7144,7 +7144,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MidiImport</name>
+    <name>colossus::MidiImport</name>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="105"/>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="117"/>
@@ -7158,8 +7158,8 @@ Eklenti İsmi
     </message>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="118"/>
-        <source>You did not compile LMMS with support for SoundFont2 player, which is used to add default sound to imported MIDI files. Therefore no sound will be played back after importing this MIDI file.</source>
-        <translation>LMMS&apos;yi içe aktarılan MIDI dosyalarına varsayılan ses eklemek için kullanılan SoundFont2 oynatıcı desteğiyle derlemediniz. Bu nedenle, bu MIDI dosyasını içe aktardıktan sonra hiçbir ses çalınmayacaktır.</translation>
+        <source>You did not compile COLOSSUS with support for SoundFont2 player, which is used to add default sound to imported MIDI files. Therefore no sound will be played back after importing this MIDI file.</source>
+        <translation>COLOSSUS&apos;yi içe aktarılan MIDI dosyalarına varsayılan ses eklemek için kullanılan SoundFont2 oynatıcı desteğiyle derlemediniz. Bu nedenle, bu MIDI dosyasını içe aktardıktan sonra hiçbir ses çalınmayacaktır.</translation>
     </message>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="332"/>
@@ -7194,7 +7194,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MidiJack</name>
+    <name>colossus::MidiJack</name>
     <message>
         <location filename="../../src/core/midi/MidiJack.cpp" line="58"/>
         <source>JACK server down</source>
@@ -7209,7 +7209,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MidiPort</name>
+    <name>colossus::MidiPort</name>
     <message>
         <location filename="../../src/core/midi/MidiPort.cpp" line="56"/>
         <source>Input channel</source>
@@ -7267,7 +7267,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Mixer</name>
+    <name>colossus::Mixer</name>
     <message>
         <location filename="../../src/core/Mixer.cpp" line="718"/>
         <source>Master</source>
@@ -7297,7 +7297,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MixerRoute</name>
+    <name>colossus::MixerRoute</name>
     <message>
         <location filename="../../src/core/Mixer.cpp" line="47"/>
         <location filename="../../src/core/Mixer.cpp" line="57"/>
@@ -7306,7 +7306,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::MonstroInstrument</name>
+    <name>colossus::MonstroInstrument</name>
     <message>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="868"/>
         <source>Osc 1 volume</source>
@@ -7902,7 +7902,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::NesInstrument</name>
+    <name>colossus::NesInstrument</name>
     <message>
         <location filename="../../plugins/Nes/Nes.cpp" line="486"/>
         <source>Channel 1 enable</source>
@@ -8080,7 +8080,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::OpulenzInstrument</name>
+    <name>colossus::OpulenzInstrument</name>
     <message>
         <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="99"/>
         <source>Patch</source>
@@ -8228,7 +8228,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::OrganicInstrument</name>
+    <name>colossus::OrganicInstrument</name>
     <message>
         <location filename="../../plugins/Organic/Organic.cpp" line="79"/>
         <source>Distortion</source>
@@ -8241,7 +8241,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::OscillatorObject</name>
+    <name>colossus::OscillatorObject</name>
     <message>
         <location filename="../../plugins/Organic/Organic.cpp" line="558"/>
         <source>Osc %1 waveform</source>
@@ -8306,7 +8306,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::PatternTrack</name>
+    <name>colossus::PatternTrack</name>
     <message>
         <location filename="../../src/tracks/PatternTrack.cpp" line="49"/>
         <source>Pattern %1</source>
@@ -8319,7 +8319,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::PeakController</name>
+    <name>colossus::PeakController</name>
     <message>
         <location filename="../../src/core/PeakController.cpp" line="49"/>
         <source>Peak Controller</source>
@@ -8332,12 +8332,12 @@ Eklenti İsmi
     </message>
     <message>
         <location filename="../../src/core/PeakController.cpp" line="215"/>
-        <source>Due to a bug in older version of LMMS, the peak controllers may not be connect properly. Please ensure that peak controllers are connected properly and re-save this file. Sorry for any inconvenience caused.</source>
-        <translation>LMMS&apos;nin eski sürümündeki bir hata nedeniyle, tepe denetleyicileri doğru şekilde bağlanamayabilir. Lütfen tepe denetleyicilerin doğru şekilde bağlandığından emin olun ve bu dosyayı yeniden kaydedin. Herhangi bir rahatsızlık verdiysem üzgünüm.</translation>
+        <source>Due to a bug in older version of COLOSSUS, the peak controllers may not be connect properly. Please ensure that peak controllers are connected properly and re-save this file. Sorry for any inconvenience caused.</source>
+        <translation>COLOSSUS&apos;nin eski sürümündeki bir hata nedeniyle, tepe denetleyicileri doğru şekilde bağlanamayabilir. Lütfen tepe denetleyicilerin doğru şekilde bağlandığından emin olun ve bu dosyayı yeniden kaydedin. Herhangi bir rahatsızlık verdiysem üzgünüm.</translation>
     </message>
 </context>
 <context>
-    <name>lmms::PeakControllerEffectControls</name>
+    <name>colossus::PeakControllerEffectControls</name>
     <message>
         <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="41"/>
         <source>Base value</source>
@@ -8380,7 +8380,7 @@ Eklenti İsmi
     </message>
 </context>
 <context>
-    <name>lmms::Plugin</name>
+    <name>colossus::Plugin</name>
     <message>
         <location filename="../../src/core/Plugin.cpp" line="220"/>
         <source>Plugin not found</source>
@@ -8405,7 +8405,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::ReverbSCControls</name>
+    <name>colossus::ReverbSCControls</name>
     <message>
         <location filename="../../plugins/ReverbSC/ReverbSCControls.cpp" line="39"/>
         <source>Input gain</source>
@@ -8428,7 +8428,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SaControls</name>
+    <name>colossus::SaControls</name>
     <message>
         <location filename="../../plugins/SpectrumAnalyzer/SaControls.cpp" line="41"/>
         <source>Pause</source>
@@ -8605,7 +8605,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SampleClip</name>
+    <name>colossus::SampleClip</name>
     <message>
         <location filename="../../src/core/SampleClip.cpp" line="304"/>
         <source>Sample not found</source>
@@ -8613,7 +8613,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SampleTrack</name>
+    <name>colossus::SampleTrack</name>
     <message>
         <location filename="../../src/tracks/SampleTrack.cpp" line="49"/>
         <source>Volume</source>
@@ -8637,7 +8637,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::Scale</name>
+    <name>colossus::Scale</name>
     <message>
         <location filename="../../src/core/Scale.cpp" line="76"/>
         <source>empty</source>
@@ -8645,7 +8645,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::Sf2Instrument</name>
+    <name>colossus::Sf2Instrument</name>
     <message>
         <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="134"/>
         <source>Bank</source>
@@ -8718,7 +8718,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SfxrInstrument</name>
+    <name>colossus::SfxrInstrument</name>
     <message>
         <location filename="../../plugins/Sfxr/Sfxr.cpp" line="353"/>
         <source>Wave</source>
@@ -8726,7 +8726,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SidInstrument</name>
+    <name>colossus::SidInstrument</name>
     <message>
         <location filename="../../plugins/Sid/SidInstrument.cpp" line="122"/>
         <source>Cutoff frequency</source>
@@ -8759,7 +8759,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::SlicerT</name>
+    <name>colossus::SlicerT</name>
     <message>
         <location filename="../../plugins/SlicerT/SlicerT.cpp" line="60"/>
         <source>Note threshold</source>
@@ -8798,7 +8798,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::Song</name>
+    <name>colossus::Song</name>
     <message>
         <location filename="../../src/core/Song.cpp" line="73"/>
         <source>Tempo</source>
@@ -8831,8 +8831,8 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../../src/core/Song.cpp" line="1207"/>
-        <source>LMMS Error report</source>
-        <translation>LMMS Hata raporu</translation>
+        <source>COLOSSUS Error report</source>
+        <translation>COLOSSUS Hata raporu</translation>
     </message>
     <message>
         <location filename="../../src/core/Song.cpp" line="1505"/>
@@ -8846,7 +8846,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::StereoEnhancerControls</name>
+    <name>colossus::StereoEnhancerControls</name>
     <message>
         <location filename="../../plugins/StereoEnhancer/StereoEnhancerControls.cpp" line="38"/>
         <source>Width</source>
@@ -8854,7 +8854,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::StereoMatrixControls</name>
+    <name>colossus::StereoMatrixControls</name>
     <message>
         <location filename="../../plugins/StereoMatrix/StereoMatrixControls.cpp" line="38"/>
         <source>Left to Left</source>
@@ -8877,7 +8877,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::Track</name>
+    <name>colossus::Track</name>
     <message>
         <location filename="../../src/core/Track.cpp" line="64"/>
         <source>Mute</source>
@@ -8890,7 +8890,7 @@ Nedeni: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
-    <name>lmms::TrackContainer</name>
+    <name>colossus::TrackContainer</name>
     <message>
         <location filename="../../src/core/ImportFilter.cpp" line="80"/>
         <source>Couldn&apos;t import file</source>
@@ -8899,9 +8899,9 @@ Nedeni: &quot;%2&quot;</translation>
     <message>
         <location filename="../../src/core/ImportFilter.cpp" line="81"/>
         <source>Couldn't find a filter for importing file %1.
-You should convert this file into a format supported by LMMS using another software.</source>
+You should convert this file into a format supported by COLOSSUS using another software.</source>
         <translation>%1 dosyasını içe aktarmak için bir filtre bulunamadı.
-Bu dosyayı başka bir yazılım kullanarak LMMS tarafından desteklenen bir biçime dönüştürmelisiniz.</translation>
+Bu dosyayı başka bir yazılım kullanarak COLOSSUS tarafından desteklenen bir biçime dönüştürmelisiniz.</translation>
     </message>
     <message>
         <location filename="../../src/core/ImportFilter.cpp" line="100"/>
@@ -8954,7 +8954,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::TripleOscillator</name>
+    <name>colossus::TripleOscillator</name>
     <message>
         <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="293"/>
         <source>Sample not found</source>
@@ -8962,7 +8962,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::VecControls</name>
+    <name>colossus::VecControls</name>
     <message>
         <location filename="../../plugins/Vectorscope/VecControls.cpp" line="41"/>
         <source>Display persistence amount</source>
@@ -8980,7 +8980,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::VestigeInstrument</name>
+    <name>colossus::VestigeInstrument</name>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="360"/>
         <source>Loading plugin</source>
@@ -8993,7 +8993,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::Vibed</name>
+    <name>colossus::Vibed</name>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="105"/>
         <source>String %1 volume</source>
@@ -9046,7 +9046,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::VoiceObject</name>
+    <name>colossus::VoiceObject</name>
     <message>
         <location filename="../../plugins/Sid/SidInstrument.cpp" line="97"/>
         <source>Voice %1 pulse width</source>
@@ -9104,7 +9104,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::VstPlugin</name>
+    <name>colossus::VstPlugin</name>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="372"/>
         <location filename="../../plugins/VstEffect/VstEffect.cpp" line="125"/>
@@ -9164,7 +9164,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::WatsynInstrument</name>
+    <name>colossus::WatsynInstrument</name>
     <message>
         <location filename="../../plugins/Watsyn/Watsyn.cpp" line="238"/>
         <source>Volume A1</source>
@@ -9312,7 +9312,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::WaveShaperControls</name>
+    <name>colossus::WaveShaperControls</name>
     <message>
         <location filename="../../plugins/WaveShaper/WaveShaperControls.cpp" line="45"/>
         <source>Input gain</source>
@@ -9325,7 +9325,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::Xpressive</name>
+    <name>colossus::Xpressive</name>
     <message>
         <location filename="../../plugins/Xpressive/Xpressive.cpp" line="92"/>
         <source>Selected graph</source>
@@ -9378,7 +9378,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::ZynAddSubFxInstrument</name>
+    <name>colossus::ZynAddSubFxInstrument</name>
     <message>
         <location filename="../../plugins/ZynAddSubFx/ZynAddSubFx.cpp" line="111"/>
         <source>Portamento</source>
@@ -9421,7 +9421,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::graphModel</name>
+    <name>colossus::graphModel</name>
     <message>
         <location filename="../../src/gui/widgets/Graph.cpp" line="464"/>
         <source>Graph</source>
@@ -9429,7 +9429,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AmplifierControlDialog</name>
+    <name>colossus::gui::AmplifierControlDialog</name>
     <message>
         <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="54"/>
         <source>VOL</source>
@@ -9472,7 +9472,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AudioAlsaSetupWidget</name>
+    <name>colossus::gui::AudioAlsaSetupWidget</name>
     <message>
         <location filename="../../src/gui/AudioAlsaSetupWidget.cpp" line="70"/>
         <source>Device</source>
@@ -9485,7 +9485,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AudioFileProcessorView</name>
+    <name>colossus::gui::AudioFileProcessorView</name>
     <message>
         <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="62"/>
         <source>Open sample</source>
@@ -9538,7 +9538,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AudioFileProcessorWaveView</name>
+    <name>colossus::gui::AudioFileProcessorWaveView</name>
     <message>
         <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorWaveView.cpp" line="303"/>
         <source>Sample length:</source>
@@ -9546,7 +9546,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AutomationClipView</name>
+    <name>colossus::gui::AutomationClipView</name>
     <message>
         <location filename="../../src/gui/clips/AutomationClipView.cpp" line="163"/>
         <source>Open in Automation editor</source>
@@ -9599,7 +9599,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AutomationEditor</name>
+    <name>colossus::gui::AutomationEditor</name>
     <message>
         <location filename="../../src/gui/editors/AutomationEditor.cpp" line="357"/>
         <source>Edit Value</source>
@@ -9622,7 +9622,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::AutomationEditorWindow</name>
+    <name>colossus::gui::AutomationEditorWindow</name>
     <message>
         <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2029"/>
         <source>Play/pause current clip (Space)</source>
@@ -9747,7 +9747,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::BassBoosterControlDialog</name>
+    <name>colossus::gui::BassBoosterControlDialog</name>
     <message>
         <location filename="../../plugins/BassBooster/BassBoosterControlDialog.cpp" line="55"/>
         <source>FREQ</source>
@@ -9780,7 +9780,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::BitInvaderView</name>
+    <name>colossus::gui::BitInvaderView</name>
     <message>
         <location filename="../../plugins/BitInvader/BitInvader.cpp" line="319"/>
         <source>Sample length</source>
@@ -9845,7 +9845,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::BitcrushControlDialog</name>
+    <name>colossus::gui::BitcrushControlDialog</name>
     <message>
         <location filename="../../plugins/Bitcrush/BitcrushControlDialog.cpp" line="49"/>
         <source>IN</source>
@@ -9944,7 +9944,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::CPULoadWidget</name>
+    <name>colossus::gui::CPULoadWidget</name>
     <message>
         <location filename="../../src/gui/widgets/CPULoadWidget.cpp" line="103"/>
         <source>DSP total: %1%</source>
@@ -9972,7 +9972,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::CarlaInstrumentView</name>
+    <name>colossus::gui::CarlaInstrumentView</name>
     <message>
         <location filename="../../plugins/CarlaBase/Carla.cpp" line="626"/>
         <source>Show GUI</source>
@@ -9995,7 +9995,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::CarlaParamsView</name>
+    <name>colossus::gui::CarlaParamsView</name>
     <message>
         <location filename="../../plugins/CarlaBase/Carla.cpp" line="758"/>
         <source>Search..</source>
@@ -10018,7 +10018,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::ClipView</name>
+    <name>colossus::gui::ClipView</name>
     <message>
         <location filename="../../src/gui/clips/ClipView.cpp" line="699"/>
         <source>Current position</source>
@@ -10122,7 +10122,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::CompressorControlDialog</name>
+    <name>colossus::gui::CompressorControlDialog</name>
     <message>
         <location filename="../../plugins/Compressor/CompressorControlDialog.cpp" line="88"/>
         <source>Threshold:</source>
@@ -10477,7 +10477,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::ControllerConnectionDialog</name>
+    <name>colossus::gui::ControllerConnectionDialog</name>
     <message>
         <location filename="../../src/gui/modals/ControllerConnectionDialog.cpp" line="138"/>
         <source>Connection Settings</source>
@@ -10541,8 +10541,8 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
     <message>
         <location filename="../../src/gui/modals/ControllerConnectionDialog.cpp" line="332"/>
-        <source>LMMS</source>
-        <translation>LMMS</translation>
+        <source>COLOSSUS</source>
+        <translation>COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/ControllerConnectionDialog.cpp" line="332"/>
@@ -10551,7 +10551,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::ControllerRackView</name>
+    <name>colossus::gui::ControllerRackView</name>
     <message>
         <location filename="../../src/gui/ControllerRackView.cpp" line="51"/>
         <source>Controller Rack</source>
@@ -10574,7 +10574,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::ControllerView</name>
+    <name>colossus::gui::ControllerView</name>
     <message>
         <location filename="../../src/gui/ControllerView.cpp" line="70"/>
         <source>Controls</source>
@@ -10617,7 +10617,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::CrossoverEQControlDialog</name>
+    <name>colossus::gui::CrossoverEQControlDialog</name>
     <message>
         <location filename="../../plugins/CrossoverEQ/CrossoverEQControlDialog.cpp" line="56"/>
         <source>Band 1/2 crossover:</source>
@@ -10715,7 +10715,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::DelayControlsDialog</name>
+    <name>colossus::gui::DelayControlsDialog</name>
     <message>
         <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="51"/>
         <source>DELAY</source>
@@ -10768,7 +10768,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::DispersionControlDialog</name>
+    <name>colossus::gui::DispersionControlDialog</name>
     <message>
         <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="51"/>
         <source>AMOUNT</source>
@@ -10821,7 +10821,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::DualFilterControlDialog</name>
+    <name>colossus::gui::DualFilterControlDialog</name>
     <message>
         <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="55"/>
         <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="59"/>
@@ -10890,7 +10890,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::DynProcControlDialog</name>
+    <name>colossus::gui::DynProcControlDialog</name>
     <message>
         <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="66"/>
         <source>INPUT</source>
@@ -10987,7 +10987,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::Editor</name>
+    <name>colossus::gui::Editor</name>
     <message>
         <location filename="../../src/gui/editors/Editor.cpp" line="97"/>
         <source>Transport controls</source>
@@ -11020,7 +11020,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EffectRackView</name>
+    <name>colossus::gui::EffectRackView</name>
     <message>
         <location filename="../../src/gui/EffectRackView.cpp" line="48"/>
         <source>EFFECTS CHAIN</source>
@@ -11033,7 +11033,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EffectSelectDialog</name>
+    <name>colossus::gui::EffectSelectDialog</name>
     <message>
         <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="55"/>
         <source>Add effect</source>
@@ -11072,7 +11072,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EffectView</name>
+    <name>colossus::gui::EffectView</name>
     <message>
         <location filename="../../src/gui/EffectView.cpp" line="64"/>
         <source>On/Off</source>
@@ -11130,7 +11130,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EnvelopeAndLfoView</name>
+    <name>colossus::gui::EnvelopeAndLfoView</name>
     <message>
         <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="89"/>
         <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="175"/>
@@ -11249,7 +11249,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EnvelopeGraph</name>
+    <name>colossus::gui::EnvelopeGraph</name>
     <message>
         <location filename="../../src/gui/instrument/EnvelopeGraph.cpp" line="65"/>
         <source>Scaling</source>
@@ -11287,7 +11287,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EqControlsDialog</name>
+    <name>colossus::gui::EqControlsDialog</name>
     <message>
         <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="66"/>
         <source>HP</source>
@@ -11377,7 +11377,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::EqHandle</name>
+    <name>colossus::gui::EqHandle</name>
     <message>
         <location filename="../../plugins/Eq/EqCurve.cpp" line="145"/>
         <source>Reso: </source>
@@ -11396,7 +11396,7 @@ Lütfen dosyayı ve dosyayı içeren dizini okuma iznine sahip olduğunuzdan emi
     </message>
 </context>
 <context>
-    <name>lmms::gui::ExportProjectDialog</name>
+    <name>colossus::gui::ExportProjectDialog</name>
     <message>
         <location filename="../../src/core/audio/AudioFileDevice.cpp" line="50"/>
         <source>Could not open file</source>
@@ -11441,7 +11441,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::Fader</name>
+    <name>colossus::gui::Fader</name>
     <message>
         <location filename="../../src/gui/widgets/Fader.cpp" line="166"/>
         <source>Set value</source>
@@ -11459,7 +11459,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FileBrowser</name>
+    <name>colossus::gui::FileBrowser</name>
     <message>
         <location filename="../../src/gui/FileBrowser.cpp" line="93"/>
         <source>Browser</source>
@@ -11492,7 +11492,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FileBrowserTreeWidget</name>
+    <name>colossus::gui::FileBrowserTreeWidget</name>
     <message>
         <location filename="../../src/gui/FileBrowser.cpp" line="637"/>
         <source>Send to active instrument-track</source>
@@ -11560,7 +11560,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FileDialog</name>
+    <name>colossus::gui::FileDialog</name>
     <message>
         <location filename="../../src/gui/SampleLoader.cpp" line="59"/>
         <source>%1 files</source>
@@ -11578,7 +11578,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FlangerControlsDialog</name>
+    <name>colossus::gui::FlangerControlsDialog</name>
     <message>
         <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="49"/>
         <source>DELAY</source>
@@ -11646,7 +11646,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FloatModelEditorBase</name>
+    <name>colossus::gui::FloatModelEditorBase</name>
     <message>
         <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="117"/>
         <source>Set linear</source>
@@ -11675,7 +11675,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::FreeBoyInstrumentView</name>
+    <name>colossus::gui::FreeBoyInstrumentView</name>
     <message>
         <location filename="../../plugins/FreeBoy/FreeBoy.cpp" line="460"/>
         <source>Sweep time:</source>
@@ -11868,7 +11868,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::GigInstrumentView</name>
+    <name>colossus::gui::GigInstrumentView</name>
     <message>
         <location filename="../../plugins/GigPlayer/GigPlayer.cpp" line="933"/>
         <location filename="../../plugins/GigPlayer/GigPlayer.cpp" line="1036"/>
@@ -11892,7 +11892,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::GranularPitchShifterControlDialog</name>
+    <name>colossus::gui::GranularPitchShifterControlDialog</name>
     <message>
         <location filename="../../plugins/GranularPitchShifter/GranularPitchShifterControlDialog.cpp" line="55"/>
         <source>Grain Size:</source>
@@ -11973,7 +11973,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::GuiApplication</name>
+    <name>colossus::gui::GuiApplication</name>
     <message>
         <location filename="../../src/gui/GuiApplication.cpp" line="81"/>
         <source>Working directory</source>
@@ -11981,8 +11981,8 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/gui/GuiApplication.cpp" line="82"/>
-        <source>The LMMS working directory %1 does not exist. Create it now? You can change the directory later via Edit -&gt; Settings.</source>
-        <translation>%1 LMMS çalışma dizini yok. Şimdi oluşturulsun mu? Dizini daha sonra Düzenle -&gt; Ayarlar üzerinden değiştirebilirsiniz.</translation>
+        <source>The COLOSSUS working directory %1 does not exist. Create it now? You can change the directory later via Edit -&gt; Settings.</source>
+        <translation>%1 COLOSSUS çalışma dizini yok. Şimdi oluşturulsun mu? Dizini daha sonra Düzenle -&gt; Ayarlar üzerinden değiştirebilirsiniz.</translation>
     </message>
     <message>
         <location filename="../../src/gui/GuiApplication.cpp" line="139"/>
@@ -12031,7 +12031,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentFunctionArpeggioView</name>
+    <name>colossus::gui::InstrumentFunctionArpeggioView</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentFunctionViews.cpp" line="99"/>
         <source>ARPEGGIO</source>
@@ -12151,7 +12151,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentFunctionNoteStackingView</name>
+    <name>colossus::gui::InstrumentFunctionNoteStackingView</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentFunctionViews.cpp" line="45"/>
         <source>STACKING</source>
@@ -12179,7 +12179,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentMidiIOView</name>
+    <name>colossus::gui::InstrumentMidiIOView</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentMidiIOView.cpp" line="51"/>
         <source>ENABLE MIDI INPUT</source>
@@ -12243,7 +12243,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentSoundShapingView</name>
+    <name>colossus::gui::InstrumentSoundShapingView</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentSoundShapingView.cpp" line="49"/>
         <source>TARGET</source>
@@ -12286,7 +12286,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentTrackView</name>
+    <name>colossus::gui::InstrumentTrackView</name>
     <message>
         <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="77"/>
         <source>Mixer channel</source>
@@ -12349,7 +12349,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentTrackWindow</name>
+    <name>colossus::gui::InstrumentTrackWindow</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="145"/>
         <source>Volume</source>
@@ -12472,7 +12472,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::InstrumentTuningView</name>
+    <name>colossus::gui::InstrumentTuningView</name>
     <message>
         <location filename="../../src/gui/instrument/InstrumentTuningView.cpp" line="54"/>
         <source>GLOBAL TRANSPOSITION</source>
@@ -12521,7 +12521,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::KickerInstrumentView</name>
+    <name>colossus::gui::KickerInstrumentView</name>
     <message>
         <location filename="../../plugins/Kicker/Kicker.cpp" line="286"/>
         <source>Start frequency:</source>
@@ -12574,7 +12574,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LOMMControlDialog</name>
+    <name>colossus::gui::LOMMControlDialog</name>
     <message>
         <location filename="../../plugins/LOMM/LOMMControlDialog.cpp" line="44"/>
         <source>Depth:</source>
@@ -13034,7 +13034,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaBrowserView</name>
+    <name>colossus::gui::LadspaBrowserView</name>
     <message>
         <location filename="../../plugins/LadspaBrowser/LadspaBrowser.cpp" line="109"/>
         <location filename="../../plugins/LadspaBrowser/LadspaBrowser.cpp" line="117"/>
@@ -13072,7 +13072,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaControlDialog</name>
+    <name>colossus::gui::LadspaControlDialog</name>
     <message>
         <location filename="../../plugins/LadspaEffect/LadspaControlDialog.cpp" line="61"/>
         <source>Link Channels</source>
@@ -13085,7 +13085,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaControlView</name>
+    <name>colossus::gui::LadspaControlView</name>
     <message>
         <location filename="../../src/gui/LadspaControlView.cpp" line="55"/>
         <source>Link channels</source>
@@ -13098,7 +13098,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaDescription</name>
+    <name>colossus::gui::LadspaDescription</name>
     <message>
         <location filename="../../plugins/LadspaBrowser/LadspaDescription.cpp" line="85"/>
         <source>Plugins</source>
@@ -13165,7 +13165,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaMatrixControlDialog</name>
+    <name>colossus::gui::LadspaMatrixControlDialog</name>
     <message>
         <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="73"/>
         <source>Link Channels</source>
@@ -13188,7 +13188,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LadspaPortDialog</name>
+    <name>colossus::gui::LadspaPortDialog</name>
     <message>
         <location filename="../../plugins/LadspaBrowser/LadspaPortDialog.cpp" line="45"/>
         <source>Ports</source>
@@ -13272,7 +13272,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::Lb302SynthView</name>
+    <name>colossus::gui::Lb302SynthView</name>
     <message>
         <location filename="../../plugins/Lb302/Lb302.cpp" line="833"/>
         <source>Cutoff Freq:</source>
@@ -13426,7 +13426,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LcdFloatSpinBox</name>
+    <name>colossus::gui::LcdFloatSpinBox</name>
     <message>
         <location filename="../../src/gui/widgets/LcdFloatSpinBox.cpp" line="211"/>
         <source>Set value</source>
@@ -13439,7 +13439,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LcdSpinBox</name>
+    <name>colossus::gui::LcdSpinBox</name>
     <message>
         <location filename="../../src/gui/widgets/LcdSpinBox.cpp" line="161"/>
         <source>Set value</source>
@@ -13452,7 +13452,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LeftRightNav</name>
+    <name>colossus::gui::LeftRightNav</name>
     <message>
         <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="38"/>
         <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="65"/>
@@ -13479,7 +13479,7 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
 </context>
 <context>
-    <name>lmms::gui::LfoControllerDialog</name>
+    <name>colossus::gui::LfoControllerDialog</name>
     <message>
         <location filename="../../src/gui/LfoControllerDialog.cpp" line="57"/>
         <source>LFO</source>
@@ -13589,7 +13589,7 @@ Bir dosya seçmek için çift tıklayın.</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::LfoGraph</name>
+    <name>colossus::gui::LfoGraph</name>
     <message>
         <location filename="../../src/gui/instrument/LfoGraph.cpp" line="165"/>
         <source>%1 Hz</source>
@@ -13597,7 +13597,7 @@ Bir dosya seçmek için çift tıklayın.</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::MainWindow</name>
+    <name>colossus::gui::MainWindow</name>
     <message>
         <location filename="../../src/core/ConfigManager.cpp" line="512"/>
         <source>Configuration file</source>
@@ -13627,8 +13627,8 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="843"/>
-        <source>There is a recovery file present. It looks like the last session did not end properly or another instance of LMMS is already running. Do you want to recover the project of this session?</source>
-        <translation>Mevcut bir kurtarma dosyası var. Görünüşe göre son oturum düzgün şekilde sona ermemiş veya başka bir LMMS örneği zaten çalışıyor. Bu oturumun projesini kurtarmak istiyor musunuz?</translation>
+        <source>There is a recovery file present. It looks like the last session did not end properly or another instance of COLOSSUS is already running. Do you want to recover the project of this session?</source>
+        <translation>Mevcut bir kurtarma dosyası var. Görünüşe göre son oturum düzgün şekilde sona ermemiş veya başka bir COLOSSUS örneği zaten çalışıyor. Bu oturumun projesini kurtarmak istiyor musunuz?</translation>
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="848"/>
@@ -13638,8 +13638,8 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="849"/>
-        <source>Recover the file. Please don&apos;t run multiple instances of LMMS when you do this.</source>
-        <translation>Dosyayı kurtarın. Lütfen bunu yaptığınızda birden fazla LMMS örneği çalıştırmayın.</translation>
+        <source>Recover the file. Please don&apos;t run multiple instances of COLOSSUS when you do this.</source>
+        <translation>Dosyayı kurtarın. Lütfen bunu yaptığınızda birden fazla COLOSSUS örneği çalıştırmayın.</translation>
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="851"/>
@@ -13909,8 +13909,8 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="598"/>
-        <source>LMMS %1</source>
-        <translation>LMMS %1</translation>
+        <source>COLOSSUS %1</source>
+        <translation>COLOSSUS %1</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="617"/>
@@ -13939,8 +13939,8 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="760"/>
-        <source>LMMS (*.mmp *.mmpz)</source>
-        <translation>LMMS (*.mmp *.mmpz)</translation>
+        <source>COLOSSUS (*.mmp *.mmpz)</source>
+        <translation>COLOSSUS (*.mmp *.mmpz)</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="803"/>
@@ -13949,13 +13949,13 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="804"/>
-        <source>LMMS Project</source>
-        <translation>LMMS Projesi</translation>
+        <source>COLOSSUS Project</source>
+        <translation>COLOSSUS Projesi</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="805"/>
-        <source>LMMS Project Template</source>
-        <translation>LMMS Proje Şablonu</translation>
+        <source>COLOSSUS Project Template</source>
+        <translation>COLOSSUS Proje Şablonu</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="835"/>
@@ -13979,10 +13979,10 @@ Lütfen dosyaya ve dosyayı içeren dizine yazma izniniz olduğundan emin olun v
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="918"/>
-        <source>Currently there's no help available in LMMS.
-Please visit http://lmms.sf.net/wiki for documentation on LMMS.</source>
-        <translation>Şu anda LMMS&apos;de yardım bulunmamaktadır.
-LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret edin.</translation>
+        <source>Currently there's no help available in COLOSSUS.
+Please visit http://colossus.sf.net/wiki for documentation on COLOSSUS.</source>
+        <translation>Şu anda COLOSSUS&apos;de yardım bulunmamaktadır.
+COLOSSUS ile ilgili belgeler için lütfen http://colossus.sf.net/wiki adresini ziyaret edin.</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="1086"/>
@@ -14083,7 +14083,7 @@ LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MalletsInstrumentView</name>
+    <name>colossus::gui::MalletsInstrumentView</name>
     <message>
         <location filename="../../plugins/Stk/Mallets/Mallets.cpp" line="450"/>
         <source>Instrument</source>
@@ -14241,7 +14241,7 @@ LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret 
     </message>
 </context>
 <context>
-    <name>lmms::gui::ManageVSTEffectView</name>
+    <name>colossus::gui::ManageVSTEffectView</name>
     <message>
         <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="338"/>
         <source> - VST parameter control</source>
@@ -14265,7 +14265,7 @@ LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret 
     </message>
 </context>
 <context>
-    <name>lmms::gui::ManageVestigeInstrumentView</name>
+    <name>colossus::gui::ManageVestigeInstrumentView</name>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="940"/>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="1228"/>
@@ -14290,7 +14290,7 @@ LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MeterDialog</name>
+    <name>colossus::gui::MeterDialog</name>
     <message>
         <location filename="../../src/gui/widgets/MeterDialog.cpp" line="53"/>
         <location filename="../../src/gui/widgets/MeterDialog.cpp" line="60"/>
@@ -14320,7 +14320,7 @@ LMMS ile ilgili belgeler için lütfen http://lmms.sf.net/wiki adresini ziyaret 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MicrotunerConfig</name>
+    <name>colossus::gui::MicrotunerConfig</name>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="59"/>
         <source>Selected scale slot</source>
@@ -14642,7 +14642,7 @@ Anahtarı devre dışı bırakmak / eşlenmemiş olarak bırakmak istiyorsanız 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MidiCCRackView</name>
+    <name>colossus::gui::MidiCCRackView</name>
     <message>
         <location filename="../../src/gui/MidiCCRackView.cpp" line="50"/>
         <location filename="../../src/gui/MidiCCRackView.cpp" line="126"/>
@@ -14661,7 +14661,7 @@ Anahtarı devre dışı bırakmak / eşlenmemiş olarak bırakmak istiyorsanız 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MidiClipView</name>
+    <name>colossus::gui::MidiClipView</name>
     <message>
         <location filename="../../src/gui/clips/MidiClipView.cpp" line="156"/>
         <location filename="../../src/gui/clips/MidiClipView.cpp" line="220"/>
@@ -14720,7 +14720,7 @@ Anahtarı devre dışı bırakmak / eşlenmemiş olarak bırakmak istiyorsanız 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MidiSetupWidget</name>
+    <name>colossus::gui::MidiSetupWidget</name>
     <message>
         <location filename="../../src/gui/MidiSetupWidget.cpp" line="51"/>
         <source>Device</source>
@@ -14728,7 +14728,7 @@ Anahtarı devre dışı bırakmak / eşlenmemiş olarak bırakmak istiyorsanız 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MixerChannelLcdSpinBox</name>
+    <name>colossus::gui::MixerChannelLcdSpinBox</name>
     <message>
         <location filename="../../src/gui/widgets/MixerChannelLcdSpinBox.cpp" line="72"/>
         <source>Assign to:</source>
@@ -14751,7 +14751,7 @@ Anahtarı devre dışı bırakmak / eşlenmemiş olarak bırakmak istiyorsanız 
     </message>
 </context>
 <context>
-    <name>lmms::gui::MixerChannelView</name>
+    <name>colossus::gui::MixerChannelView</name>
     <message>
         <location filename="../../src/gui/MixerChannelView.cpp" line="80"/>
         <source>Channel send amount</source>
@@ -14847,7 +14847,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::MixerView</name>
+    <name>colossus::gui::MixerView</name>
     <message>
         <location filename="../../src/gui/MixerView.cpp" line="77"/>
         <source>Mixer</source>
@@ -14855,7 +14855,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::MonstroView</name>
+    <name>colossus::gui::MonstroView</name>
     <message>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1500"/>
         <source>Operators view</source>
@@ -15096,7 +15096,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::MultitapEchoControlDialog</name>
+    <name>colossus::gui::MultitapEchoControlDialog</name>
     <message>
         <location filename="../../plugins/MultitapEcho/MultitapEchoControlDialog.cpp" line="84"/>
         <source>Length</source>
@@ -15139,7 +15139,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::NesInstrumentView</name>
+    <name>colossus::gui::NesInstrumentView</name>
     <message>
         <location filename="../../plugins/Nes/Nes.cpp" line="750"/>
         <location filename="../../plugins/Nes/Nes.cpp" line="781"/>
@@ -15295,7 +15295,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::OpulenzInstrumentView</name>
+    <name>colossus::gui::OpulenzInstrumentView</name>
     <message>
         <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="790"/>
         <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="792"/>
@@ -15322,7 +15322,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::OrganicInstrumentView</name>
+    <name>colossus::gui::OrganicInstrumentView</name>
     <message>
         <location filename="../../plugins/Organic/Organic.cpp" line="430"/>
         <source>Distortion:</source>
@@ -15371,7 +15371,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::Oscilloscope</name>
+    <name>colossus::gui::Oscilloscope</name>
     <message>
         <location filename="../../src/gui/widgets/Oscilloscope.cpp" line="63"/>
         <source>Oscilloscope</source>
@@ -15384,7 +15384,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PatmanView</name>
+    <name>colossus::gui::PatmanView</name>
     <message>
         <location filename="../../plugins/Patman/Patman.cpp" line="453"/>
         <source>Open patch</source>
@@ -15427,7 +15427,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PatternClipView</name>
+    <name>colossus::gui::PatternClipView</name>
     <message>
         <location filename="../../src/gui/clips/PatternClipView.cpp" line="55"/>
         <source>Open in Pattern Editor</source>
@@ -15445,7 +15445,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PatternEditorWindow</name>
+    <name>colossus::gui::PatternEditorWindow</name>
     <message>
         <location filename="../../src/gui/editors/PatternEditor.cpp" line="228"/>
         <source>Pattern Editor</source>
@@ -15508,7 +15508,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PeakControllerDialog</name>
+    <name>colossus::gui::PeakControllerDialog</name>
     <message>
         <location filename="../../src/gui/PeakControllerDialog.cpp" line="42"/>
         <source>PEAK</source>
@@ -15521,7 +15521,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PeakControllerEffectControlDialog</name>
+    <name>colossus::gui::PeakControllerEffectControlDialog</name>
     <message>
         <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControlDialog.cpp" line="53"/>
         <source>BASE</source>
@@ -15594,7 +15594,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PeakIndicator</name>
+    <name>colossus::gui::PeakIndicator</name>
     <message>
         <location filename="../../src/gui/widgets/PeakIndicator.cpp" line="75"/>
         <source>-inf</source>
@@ -15602,7 +15602,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PianoRoll</name>
+    <name>colossus::gui::PianoRoll</name>
     <message>
         <location filename="../../src/gui/editors/PianoRoll.cpp" line="218"/>
         <source>Note Velocity</source>
@@ -15721,7 +15721,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PianoRollWindow</name>
+    <name>colossus::gui::PianoRollWindow</name>
     <message>
         <location filename="../../src/gui/editors/PianoRoll.cpp" line="4746"/>
         <source>Play/pause current clip (Space)</source>
@@ -15963,7 +15963,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PianoView</name>
+    <name>colossus::gui::PianoView</name>
     <message>
         <location filename="../../src/gui/instrument/PianoView.cpp" line="782"/>
         <source>Base note</source>
@@ -15981,7 +15981,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PluginBrowser</name>
+    <name>colossus::gui::PluginBrowser</name>
     <message>
         <location filename="../../src/gui/PluginBrowser.cpp" line="49"/>
         <source>Instrument Plugins</source>
@@ -16004,7 +16004,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::PluginDescWidget</name>
+    <name>colossus::gui::PluginDescWidget</name>
     <message>
         <location filename="../../src/gui/PluginBrowser.cpp" line="299"/>
         <source>Send to new instrument track</source>
@@ -16012,7 +16012,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::ProjectNotes</name>
+    <name>colossus::gui::ProjectNotes</name>
     <message>
         <location filename="../../src/gui/ProjectNotes.cpp" line="74"/>
         <source>Project Notes</source>
@@ -16160,7 +16160,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::RecentProjectsMenu</name>
+    <name>colossus::gui::RecentProjectsMenu</name>
     <message>
         <location filename="../../src/gui/menus/RecentProjectsMenu.cpp" line="18"/>
         <source>&amp;Recently Opened Projects</source>
@@ -16168,7 +16168,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::RenameDialog</name>
+    <name>colossus::gui::RenameDialog</name>
     <message>
         <location filename="../../src/gui/modals/RenameDialog.cpp" line="40"/>
         <source>Rename...</source>
@@ -16176,7 +16176,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::ReverbSCControlDialog</name>
+    <name>colossus::gui::ReverbSCControlDialog</name>
     <message>
         <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="48"/>
         <source>Input</source>
@@ -16219,7 +16219,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SaControlsDialog</name>
+    <name>colossus::gui::SaControlsDialog</name>
     <message>
         <location filename="../../plugins/SpectrumAnalyzer/SaControlsDialog.cpp" line="90"/>
         <source>Pause</source>
@@ -16461,7 +16461,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SampleClipView</name>
+    <name>colossus::gui::SampleClipView</name>
     <message>
         <location filename="../../src/gui/clips/SampleClipView.cpp" line="69"/>
         <source>Double-click to open sample</source>
@@ -16479,7 +16479,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SampleTrackView</name>
+    <name>colossus::gui::SampleTrackView</name>
     <message>
         <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="61"/>
         <source>Mixer channel</source>
@@ -16522,7 +16522,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SampleTrackWindow</name>
+    <name>colossus::gui::SampleTrackWindow</name>
     <message>
         <location filename="../../src/gui/SampleTrackWindow.cpp" line="100"/>
         <source>Sample volume</source>
@@ -16565,7 +16565,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SaveOptionsWidget</name>
+    <name>colossus::gui::SaveOptionsWidget</name>
     <message>
         <location filename="../../src/gui/modals/VersionedSaveDialog.cpp" line="184"/>
         <source>Discard MIDI connections</source>
@@ -16578,7 +16578,7 @@ Warning: This operation can not be undone.</source>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SetupDialog</name>
+    <name>colossus::gui::SetupDialog</name>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="161"/>
         <source>Settings</source>
@@ -16831,8 +16831,8 @@ Warning: This operation can not be undone.</source>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="777"/>
-        <source>LMMS working directory</source>
-        <translation>LMMS çalışma dizini</translation>
+        <source>COLOSSUS working directory</source>
+        <translation>COLOSSUS çalışma dizini</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="781"/>
@@ -16923,8 +16923,8 @@ Gecikme: %2 ms</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="1261"/>
-        <source>Choose the LMMS working directory</source>
-        <translation>LMMS çalışma dizinini seçin</translation>
+        <source>Choose the COLOSSUS working directory</source>
+        <translation>COLOSSUS çalışma dizinini seçin</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="1278"/>
@@ -16963,7 +16963,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::Sf2InstrumentView</name>
+    <name>colossus::gui::Sf2InstrumentView</name>
     <message>
         <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="994"/>
         <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1203"/>
@@ -17033,7 +17033,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SidInstrumentView</name>
+    <name>colossus::gui::SidInstrumentView</name>
     <message>
         <location filename="../../plugins/Sid/SidInstrument.cpp" line="481"/>
         <source>Volume:</source>
@@ -17160,7 +17160,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SideBarWidget</name>
+    <name>colossus::gui::SideBarWidget</name>
     <message>
         <location filename="../../src/gui/SideBarWidget.cpp" line="51"/>
         <source>Close</source>
@@ -17168,7 +17168,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SlicerTView</name>
+    <name>colossus::gui::SlicerTView</name>
     <message>
         <location filename="../../plugins/SlicerT/SlicerTView.cpp" line="63"/>
         <source>Slice snap</source>
@@ -17251,7 +17251,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SlicerTWaveform</name>
+    <name>colossus::gui::SlicerTWaveform</name>
     <message>
         <location filename="../../plugins/SlicerT/SlicerTWaveform.cpp" line="199"/>
         <source>Click to load sample</source>
@@ -17259,7 +17259,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SongEditor</name>
+    <name>colossus::gui::SongEditor</name>
     <message>
         <location filename="../../src/core/DataFile.cpp" line="165"/>
         <source>Could not open file</source>
@@ -17347,8 +17347,8 @@ Gecikme: %2 ms</translation>
     </message>
     <message>
         <location filename="../../src/core/DataFile.cpp" line="2140"/>
-        <source>This %1 was created with LMMS %2</source>
-        <translation>Bu %1, %2 LMMS ile oluşturuldu</translation>
+        <source>This %1 was created with COLOSSUS %2</source>
+        <translation>Bu %1, %2 COLOSSUS ile oluşturuldu</translation>
     </message>
     <message>
         <location filename="../../src/gui/editors/SongEditor.cpp" line="80"/>
@@ -17406,7 +17406,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SongEditorWindow</name>
+    <name>colossus::gui::SongEditorWindow</name>
     <message>
         <location filename="../../src/gui/editors/SongEditor.cpp" line="916"/>
         <source>Song-Editor</source>
@@ -17526,7 +17526,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::StepRecorderWidget</name>
+    <name>colossus::gui::StepRecorderWidget</name>
     <message>
         <location filename="../../src/gui/editors/StepRecorderWidget.cpp" line="97"/>
         <source>Hint</source>
@@ -17539,7 +17539,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::StereoEnhancerControlDialog</name>
+    <name>colossus::gui::StereoEnhancerControlDialog</name>
     <message>
         <location filename="../../plugins/StereoEnhancer/StereoEnhancerControlDialog.cpp" line="45"/>
         <source>WIDTH</source>
@@ -17552,7 +17552,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::StereoMatrixControlDialog</name>
+    <name>colossus::gui::StereoMatrixControlDialog</name>
     <message>
         <location filename="../../plugins/StereoMatrix/StereoMatrixControlDialog.cpp" line="53"/>
         <source>Left to Left Vol:</source>
@@ -17575,7 +17575,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::SubWindow</name>
+    <name>colossus::gui::SubWindow</name>
     <message>
         <location filename="../../src/gui/SubWindow.cpp" line="66"/>
         <source>Close</source>
@@ -17593,7 +17593,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TapTempoView</name>
+    <name>colossus::gui::TapTempoView</name>
     <message>
         <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="55"/>
         <source>0</source>
@@ -17677,7 +17677,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TemplatesMenu</name>
+    <name>colossus::gui::TemplatesMenu</name>
     <message>
         <location filename="../../src/gui/menus/TemplatesMenu.cpp" line="17"/>
         <source>New from template</source>
@@ -17685,7 +17685,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TempoSyncBarModelEditor</name>
+    <name>colossus::gui::TempoSyncBarModelEditor</name>
     <message>
         <location filename="../../src/gui/widgets/TempoSyncBarModelEditor.cpp" line="47"/>
         <location filename="../../src/gui/widgets/TempoSyncBarModelEditor.cpp" line="228"/>
@@ -17779,7 +17779,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TempoSyncKnob</name>
+    <name>colossus::gui::TempoSyncKnob</name>
     <message>
         <location filename="../../src/gui/widgets/TempoSyncKnob.cpp" line="49"/>
         <location filename="../../src/gui/widgets/TempoSyncKnob.cpp" line="209"/>
@@ -17873,7 +17873,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TimeDisplayWidget</name>
+    <name>colossus::gui::TimeDisplayWidget</name>
     <message>
         <location filename="../../src/gui/widgets/TimeDisplayWidget.cpp" line="53"/>
         <source>Time units</source>
@@ -17911,7 +17911,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TimeLineWidget</name>
+    <name>colossus::gui::TimeLineWidget</name>
     <message>
         <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="91"/>
         <source>Auto scrolling</source>
@@ -17994,7 +17994,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TrackContentWidget</name>
+    <name>colossus::gui::TrackContentWidget</name>
     <message>
         <location filename="../../src/gui/tracks/TrackContentWidget.cpp" line="696"/>
         <source>Paste</source>
@@ -18002,7 +18002,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TrackOperationsWidget</name>
+    <name>colossus::gui::TrackOperationsWidget</name>
     <message>
         <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="62"/>
         <source>Press &lt;%1&gt; while clicking on move-grip to begin a new drag&apos;n&apos;drop action.</source>
@@ -18102,7 +18102,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::TripleOscillatorView</name>
+    <name>colossus::gui::TripleOscillatorView</name>
     <message>
         <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="461"/>
         <source>Modulate phase of oscillator 1 by oscillator 2</source>
@@ -18252,7 +18252,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VecControlsDialog</name>
+    <name>colossus::gui::VecControlsDialog</name>
     <message>
         <location filename="../../plugins/Vectorscope/VecControlsDialog.cpp" line="64"/>
         <source>HQ</source>
@@ -18290,7 +18290,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VersionedSaveDialog</name>
+    <name>colossus::gui::VersionedSaveDialog</name>
     <message>
         <location filename="../../src/gui/modals/VersionedSaveDialog.cpp" line="53"/>
         <source>Increment version number</source>
@@ -18313,7 +18313,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VestigeInstrumentView</name>
+    <name>colossus::gui::VestigeInstrumentView</name>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="503"/>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="668"/>
@@ -18322,8 +18322,8 @@ Gecikme: %2 ms</translation>
     </message>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="515"/>
-        <source>Control VST plugin from LMMS host</source>
-        <translation>LMMS ana bilgisayarından VST eklentisini kontrol edin</translation>
+        <source>Control VST plugin from COLOSSUS host</source>
+        <translation>COLOSSUS ana bilgisayarından VST eklentisini kontrol edin</translation>
     </message>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="528"/>
@@ -18392,7 +18392,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VibedView</name>
+    <name>colossus::gui::VibedView</name>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="281"/>
         <source>Enable waveform</source>
@@ -18513,7 +18513,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VstEffectControlDialog</name>
+    <name>colossus::gui::VstEffectControlDialog</name>
     <message>
         <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="86"/>
         <source>Show/hide</source>
@@ -18521,8 +18521,8 @@ Gecikme: %2 ms</translation>
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="113"/>
-        <source>Control VST plugin from LMMS host</source>
-        <translation>LMMS ana bilgisayarından VST eklentisini kontrol edin</translation>
+        <source>Control VST plugin from COLOSSUS host</source>
+        <translation>COLOSSUS ana bilgisayarından VST eklentisini kontrol edin</translation>
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="129"/>
@@ -18557,7 +18557,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::WatsynView</name>
+    <name>colossus::gui::WatsynView</name>
     <message>
         <location filename="../../plugins/Watsyn/Watsyn.cpp" line="672"/>
         <location filename="../../plugins/Watsyn/Watsyn.cpp" line="673"/>
@@ -18782,7 +18782,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::WaveShaperControlDialog</name>
+    <name>colossus::gui::WaveShaperControlDialog</name>
     <message>
         <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="67"/>
         <source>INPUT</source>
@@ -18839,7 +18839,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::XpressiveView</name>
+    <name>colossus::gui::XpressiveView</name>
     <message>
         <location filename="../../plugins/Xpressive/Xpressive.cpp" line="331"/>
         <source>Draw your own waveform here by dragging your mouse on this graph.</source>
@@ -18970,7 +18970,7 @@ Gecikme: %2 ms</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::ZynAddSubFxView</name>
+    <name>colossus::gui::ZynAddSubFxView</name>
     <message>
         <location filename="../../plugins/ZynAddSubFx/ZynAddSubFx.cpp" line="516"/>
         <source>Portamento:</source>

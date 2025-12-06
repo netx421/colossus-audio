@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -57,7 +57,7 @@
 #include "TimeLineWidget.h"
 #include "TrackView.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 namespace
@@ -101,8 +101,8 @@ SongEditor::SongEditor( Song * song ) :
 		m_currentPosition, Song::PlayMode::Song, this
 	);
 	connect(this, &TrackContainerView::positionChanged, m_timeLine, &TimeLineWidget::updatePosition);
-	connect( m_timeLine, SIGNAL( positionChanged( const lmms::TimePos& ) ),
-			this, SLOT( updatePosition( const lmms::TimePos& ) ) );
+	connect( m_timeLine, SIGNAL( positionChanged( const colossus::TimePos& ) ),
+			this, SLOT( updatePosition( const colossus::TimePos& ) ) );
 	connect( m_timeLine, SIGNAL(regionSelectedFromPixels(int,int)),
 			this, SLOT(selectRegionFromPixels(int,int)));
 	connect( m_timeLine, SIGNAL(selectionFinished()),
@@ -1144,6 +1144,6 @@ void SongEditorWindow::adjustUiAfterProjectLoad()
 }
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
 

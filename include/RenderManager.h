@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2015 Ryan Roden-Corrent <ryan/at/rcorre.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_RENDER_MANAGER_H
-#define LMMS_RENDER_MANAGER_H
+#ifndef COLOSSUS_RENDER_MANAGER_H
+#define COLOSSUS_RENDER_MANAGER_H
 
 #include <memory>
 
@@ -32,7 +32,7 @@
 #include "OutputSettings.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -77,6 +77,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_RENDER_MANAGER_H
+#endif // COLOSSUS_RENDER_MANAGER_H

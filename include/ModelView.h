@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2007-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,16 +22,16 @@
  *
  */
 
-#ifndef LMMS_GUI_MODEL_VIEW_H
-#define LMMS_GUI_MODEL_VIEW_H
+#ifndef COLOSSUS_GUI_MODEL_VIEW_H
+#define COLOSSUS_GUI_MODEL_VIEW_H
 
 #include <QPointer>
 #include "Model.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
-class LMMS_EXPORT ModelView
+class COLOSSUS_EXPORT ModelView
 {
 public:
 	ModelView( Model* model, QWidget* widget );
@@ -83,6 +83,6 @@ private:
 
 } ;
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_MODEL_VIEW_H
+#endif // COLOSSUS_GUI_MODEL_VIEW_H

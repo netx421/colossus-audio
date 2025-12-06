@@ -4,7 +4,7 @@
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2015 Maurizio Lo Bosco (rageboge on github)
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,12 +23,12 @@
  *
  */
 
-#ifndef LMMS_MIDI_APPLE_H
-#define LMMS_MIDI_APPLE_H
+#ifndef COLOSSUS_MIDI_APPLE_H
+#define COLOSSUS_MIDI_APPLE_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_BUILD_APPLE
+#ifdef COLOSSUS_BUILD_APPLE
 
 #include "MidiClient.h"
 #include "MidiPort.h"
@@ -38,7 +38,7 @@
 class QLineEdit;
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -151,8 +151,8 @@ signals:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_BUILD_APPLE
+#endif // COLOSSUS_BUILD_APPLE
 
-#endif // LMMS_MIDI_APPLE_H
+#endif // COLOSSUS_MIDI_APPLE_H

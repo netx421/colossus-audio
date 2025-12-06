@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020 Martin Pavelek <he29.HS/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_KEYMAP_H
-#define LMMS_KEYMAP_H
+#ifndef COLOSSUS_KEYMAP_H
+#define COLOSSUS_KEYMAP_H
 
 #include <vector>
 #include <QObject>
@@ -31,7 +31,7 @@
 
 #include "SerializingObject.h"
 
-namespace lmms
+namespace colossus
 {
 
 class Keymap : public QObject, public SerializingObject
@@ -78,6 +78,6 @@ private:
 	float m_baseFreq;               //!< frequency of the base note (usually A4 @440 Hz)
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_KEYMAP_H
+#endif // COLOSSUS_KEYMAP_H

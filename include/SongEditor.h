@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_GUI_SONG_EDITOR_H
-#define LMMS_GUI_SONG_EDITOR_H
+#ifndef COLOSSUS_GUI_SONG_EDITOR_H
+#define COLOSSUS_GUI_SONG_EDITOR_H
 
 #include "Editor.h"
 #include "TrackContainerView.h"
@@ -32,7 +32,7 @@
 class QLabel;
 class QScrollBar;
 
-namespace lmms
+namespace colossus
 {
 
 class IntModel;
@@ -80,13 +80,13 @@ public slots:
 	void stopSelectRegion();
 	void updateRubberband();
 
-	void setEditMode( lmms::gui::SongEditor::EditMode mode );
+	void setEditMode( colossus::gui::SongEditor::EditMode mode );
 	void setEditModeDraw();
 	void setEditModeKnife();
 	void setEditModeSelect();
 	void toggleProportionalSnap();
 
-	void updatePosition( const lmms::TimePos & t );
+	void updatePosition( const colossus::TimePos & t );
 	void updatePositionLine();
 	void selectAllClips( bool select );
 
@@ -224,6 +224,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_SONG_EDITOR_H
+#endif // COLOSSUS_GUI_SONG_EDITOR_H

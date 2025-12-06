@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,21 +23,21 @@
  *
  */
 
-#ifndef LMMS_IMPORT_FILTER_H
-#define LMMS_IMPORT_FILTER_H
+#ifndef COLOSSUS_IMPORT_FILTER_H
+#define COLOSSUS_IMPORT_FILTER_H
 
 #include <QFile>
 
 #include "Plugin.h"
 
-namespace lmms
+namespace colossus
 {
 
 
 class TrackContainer;
 
 
-class LMMS_EXPORT ImportFilter : public Plugin
+class COLOSSUS_EXPORT ImportFilter : public Plugin
 {
 public:
 	ImportFilter( const QString & _file_name,
@@ -112,6 +112,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_IMPORT_FILTER_H
+#endif // COLOSSUS_IMPORT_FILTER_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -30,7 +30,7 @@
 #endif
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -44,7 +44,7 @@ RemotePluginBase::RemotePluginBase() :
 	m_invalid(false)
 #endif
 {
-#ifdef LMMS_HAVE_LOCALE_H
+#ifdef COLOSSUS_HAVE_LOCALE_H
 	// make sure, we're using common ways to print/scan
 	// floats to/from strings (',' vs. '.' for decimal point etc.)
 	setlocale(LC_NUMERIC, "C");
@@ -192,4 +192,4 @@ RemotePluginBase::message RemotePluginBase::waitForMessage(
 	return message();
 }
 
-} // namespace lmms
+} // namespace colossus

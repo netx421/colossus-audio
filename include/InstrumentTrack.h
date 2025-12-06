@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_INSTRUMENT_TRACK_H
-#define LMMS_INSTRUMENT_TRACK_H
+#ifndef COLOSSUS_INSTRUMENT_TRACK_H
+#define COLOSSUS_INSTRUMENT_TRACK_H
 
 
 #include "AudioBusHandle.h"
@@ -40,7 +40,7 @@
 #include "Track.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -58,7 +58,7 @@ class MidiCCRackView;
 } // namespace gui
 
 
-class LMMS_EXPORT InstrumentTrack : public Track, public MidiEventProcessor
+class COLOSSUS_EXPORT InstrumentTrack : public Track, public MidiEventProcessor
 {
 	Q_OBJECT
 	mapPropertyFromModel(int,getVolume,setVolume,m_volumeModel);
@@ -241,8 +241,8 @@ public:
 
 signals:
 	void instrumentChanged();
-	void midiNoteOn( const lmms::Note& );
-	void midiNoteOff( const lmms::Note& );
+	void midiNoteOn( const colossus::Note& );
+	void midiNoteOff( const colossus::Note& );
 	void newNote();
 	void endNote();
 
@@ -321,6 +321,6 @@ private:
 
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_INSTRUMENT_TRACK_H
+#endif // COLOSSUS_INSTRUMENT_TRACK_H

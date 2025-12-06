@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_MIX_HELPERS_H
-#define LMMS_MIX_HELPERS_H
+#ifndef COLOSSUS_MIX_HELPERS_H
+#define COLOSSUS_MIX_HELPERS_H
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 class ValueBuffer;
@@ -83,6 +83,6 @@ void multiplyAndAddMultipliedJoined( SampleFrame* dst, const sample_t* srcLeft, 
 } // namespace MixHelpers
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIX_HELPERS_H
+#endif // COLOSSUS_MIX_HELPERS_H

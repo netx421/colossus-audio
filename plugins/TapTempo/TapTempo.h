@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2022 saker <sakertooth@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_TAP_TEMPO_H
-#define LMMS_TAP_TEMPO_H
+#ifndef COLOSSUS_TAP_TEMPO_H
+#define COLOSSUS_TAP_TEMPO_H
 
 #include <chrono>
 
 #include "TapTempoView.h"
 #include "ToolPlugin.h"
 
-namespace lmms {
+namespace colossus {
 
 class TapTempo : public ToolPlugin
 {
@@ -56,6 +56,6 @@ private:
 
 	friend class gui::TapTempoView;
 };
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_TAP_TEMPO_H
+#endif // COLOSSUS_TAP_TEMPO_H

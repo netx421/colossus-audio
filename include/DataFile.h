@@ -1,10 +1,10 @@
 /*
- * DataFile.h - class for reading and writing LMMS data files
+ * DataFile.h - class for reading and writing COLOSSUS data files
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2012-2013 Paul Giblock <p/at/pgiblock.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,24 +23,24 @@
  *
  */
 
-#ifndef LMMS_DATA_FILE_H
-#define LMMS_DATA_FILE_H
+#ifndef COLOSSUS_DATA_FILE_H
+#define COLOSSUS_DATA_FILE_H
 
 #include <map>
 #include <QDomDocument>
 #include <vector>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 class QTextStream;
 
-namespace lmms
+namespace colossus
 {
 
 class ProjectVersion;
 
 
-class LMMS_EXPORT DataFile : public QDomDocument
+class COLOSSUS_EXPORT DataFile : public QDomDocument
 {
 
 	using UpgradeMethod = void(DataFile::*)();
@@ -157,6 +157,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DATA_FILE_H
+#endif // COLOSSUS_DATA_FILE_H

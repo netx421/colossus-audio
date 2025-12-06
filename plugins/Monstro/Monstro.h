@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -35,7 +35,7 @@
 #include "TempoSyncKnob.h"
 #include "PixmapButton.h"
 #include "Oscillator.h"
-#include "lmms_math.h"
+#include "colossus_math.h"
 #include "BandLimitedWave.h"
 
 //
@@ -64,7 +64,7 @@
 	name -> setInactiveGraphic( PLUGIN_NAME::getIconPixmap( "tinyled_off" ) ); \
 	name->setToolTip(ttip);
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -739,6 +739,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

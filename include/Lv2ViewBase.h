@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2018-2023 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,22 +22,22 @@
  *
  */
 
-#ifndef LMMS_GUI_LV2_VIEW_BASE_H
-#define LMMS_GUI_LV2_VIEW_BASE_H
+#ifndef COLOSSUS_GUI_LV2_VIEW_BASE_H
+#define COLOSSUS_GUI_LV2_VIEW_BASE_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 
 #include "LinkedModelGroupViews.h"
-#include "lmms_export.h"
+#include "colossus_export.h"
 #include "Lv2Basics.h"
 
 
 class QPushButton;
 class QMdiSubWindow;
-namespace lmms
+namespace colossus
 {
 
 
@@ -78,7 +78,7 @@ public:
 
 
 //! Base class for view for one Lv2 plugin
-class LMMS_EXPORT Lv2ViewBase : public LinkedModelGroupsView
+class COLOSSUS_EXPORT Lv2ViewBase : public LinkedModelGroupsView
 {
 	friend class HelpWindowEventFilter;
 protected:
@@ -122,8 +122,8 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_GUI_LV2_VIEW_BASE_H
+#endif // COLOSSUS_GUI_LV2_VIEW_BASE_H

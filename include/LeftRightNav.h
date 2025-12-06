@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2015 Colin Wallace <wallacoloo/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_GUI_LEFT_RIGHT_NAV_H
-#define LMMS_GUI_LEFT_RIGHT_NAV_H
+#ifndef COLOSSUS_GUI_LEFT_RIGHT_NAV_H
+#define COLOSSUS_GUI_LEFT_RIGHT_NAV_H
 
 #include <QPushButton>
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class LeftRightNav : public QWidget
@@ -47,6 +47,6 @@ private:
 };
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_LEFT_RIGHT_NAV_H
+#endif // COLOSSUS_GUI_LEFT_RIGHT_NAV_H

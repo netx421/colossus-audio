@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Lukas W <lukaswhl/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -36,7 +36,7 @@
 #include <QCloseEvent>
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -189,4 +189,4 @@ void DropToolBar::dropEvent(QDropEvent* event)
 
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui

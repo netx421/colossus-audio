@@ -1,9 +1,9 @@
 /*
- * TabWidget.h - LMMS-tabwidget
+ * TabWidget.h - COLOSSUS-tabwidget
  *
  * Copyright (c) 2005-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_GUI_TAB_WIDGET_H
-#define LMMS_GUI_TAB_WIDGET_H
+#ifndef COLOSSUS_GUI_TAB_WIDGET_H
+#define COLOSSUS_GUI_TAB_WIDGET_H
 
 #include <QWidget>
 #include <QMap>
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 const int TEXT_TAB_HEIGHT = 14;
@@ -113,6 +113,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_TAB_WIDGET_H
+#endif // COLOSSUS_GUI_TAB_WIDGET_H

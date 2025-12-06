@@ -5,7 +5,7 @@
  *
  * Copyright (c) 2020 Tien Dat Nguyen <ntd.bk.k56/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,8 +24,8 @@
  *
  */
 
-#ifndef LMMS_DEPRECATIONHELPER_H
-#define LMMS_DEPRECATIONHELPER_H
+#ifndef COLOSSUS_DEPRECATIONHELPER_H
+#define COLOSSUS_DEPRECATIONHELPER_H
 
 #include <type_traits>
 
@@ -35,7 +35,7 @@
 #include <QVariant>
 #include <QWheelEvent>
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -170,6 +170,6 @@ inline bool setContent(QDomDocument& doc, QIODevice* dev, bool namespaceProcessi
 #endif
 }
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DEPRECATIONHELPER_H
+#endif // COLOSSUS_DEPRECATIONHELPER_H

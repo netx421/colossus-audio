@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020 Martin Pavelek <he29.HS/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_MICROTUNER_H
-#define LMMS_MICROTUNER_H
+#ifndef COLOSSUS_MICROTUNER_H
+#define COLOSSUS_MICROTUNER_H
 
 #include "AutomatableModel.h"
 #include "ComboBoxModel.h"
 #include "JournallingObject.h"
 
-namespace lmms
+namespace colossus
 {
 
-class LMMS_EXPORT Microtuner : public Model, public JournallingObject
+class COLOSSUS_EXPORT Microtuner : public Model, public JournallingObject
 {
 	Q_OBJECT
 public:
@@ -72,6 +72,6 @@ private:
 
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MICROTUNER_H
+#endif // COLOSSUS_MICROTUNER_H

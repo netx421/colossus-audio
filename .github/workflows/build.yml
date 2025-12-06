@@ -84,7 +84,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: linux
-          path: build/lmms-*.AppImage
+          path: build/colossus-*.AppImage
       - name: Trim ccache and print statistics
         run: |
           ccache --cleanup
@@ -164,7 +164,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: linux-arm64
-          path: build/lmms-*.AppImage
+          path: build/colossus-*.AppImage
       - name: Trim ccache and print statistics
         run: |
           ccache --cleanup
@@ -255,7 +255,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: macos-${{ matrix.arch }}
-          path: build/lmms-*.dmg
+          path: build/colossus-*.dmg
       - name: Trim ccache and print statistics
         run: |
           ccache --cleanup
@@ -328,7 +328,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: mingw64
-          path: build/lmms-*.exe
+          path: build/colossus-*.exe
       - name: Trim ccache and print statistics
         run: |
           ccache --cleanup
@@ -413,7 +413,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: msvc-x64
-          path: build\lmms-*.exe
+          path: build\colossus-*.exe
       - name: Trim ccache and print statistics
         run: |
           ccache --cleanup
@@ -478,7 +478,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: windows-arm64
-          path: build\lmms-*.exe
+          path: build\colossus-*.exe
       - name: Trim ccache and print statistics
         run: |
           /clang64/bin/ccache.exe --cleanup

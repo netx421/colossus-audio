@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2024- Michael Gregorius
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,18 +23,18 @@
  */
 
 
-#ifndef LMMS_GUI_PEAKINDICATOR_H
-#define LMMS_GUI_PEAKINDICATOR_H
+#ifndef COLOSSUS_GUI_PEAKINDICATOR_H
+#define COLOSSUS_GUI_PEAKINDICATOR_H
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 #include <QLabel>
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
-class LMMS_EXPORT PeakIndicator : public QLabel
+class COLOSSUS_EXPORT PeakIndicator : public QLabel
 {
 	Q_OBJECT
 public:
@@ -55,6 +55,6 @@ private:
 	float m_peak;
 } ;
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_PEAKINDICATOR_H
+#endif // COLOSSUS_GUI_PEAKINDICATOR_H

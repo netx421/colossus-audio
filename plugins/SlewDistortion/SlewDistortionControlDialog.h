@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2025 Lost Robot <r94231/at/gmail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H
-#define LMMS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H
+#ifndef COLOSSUS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H
+#define COLOSSUS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H
 
 #include "EffectControlDialog.h"
 #include <QTextEdit>
 #include <array>
 
-namespace lmms
+namespace colossus
 {
 
 class SlewDistortionControls;
@@ -79,6 +79,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H
+#endif // COLOSSUS_GUI_SLEW_DISTORTION_CONTROL_DIALOG_H

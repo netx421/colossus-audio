@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2007-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,18 +22,18 @@
  *
  */
 
-#ifndef LMMS_MODEL_H
-#define LMMS_MODEL_H
+#ifndef COLOSSUS_MODEL_H
+#define COLOSSUS_MODEL_H
 
 #include <QString>
 #include <QObject>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
-namespace lmms
+namespace colossus
 {
 
-class LMMS_EXPORT Model : public QObject
+class COLOSSUS_EXPORT Model : public QObject
 {
 	Q_OBJECT
 public:
@@ -71,6 +71,6 @@ signals:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MODEL_H
+#endif // COLOSSUS_MODEL_H

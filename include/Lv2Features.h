@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020-2020 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_LV2_FEATURES_H
-#define LMMS_LV2_FEATURES_H
+#ifndef COLOSSUS_LV2_FEATURES_H
+#define COLOSSUS_LV2_FEATURES_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <map>
 #include <string_view>
@@ -35,7 +35,7 @@
 
 #include <lv2/core/lv2.h>
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -54,7 +54,7 @@ namespace lmms
 class Lv2Features
 {
 public:
-	//! Return if a feature is supported by LMMS
+	//! Return if a feature is supported by COLOSSUS
 	static bool isFeatureSupported(const char *featName);
 
 	Lv2Features();
@@ -83,8 +83,8 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_FEATURES_H
+#endif // COLOSSUS_LV2_FEATURES_H

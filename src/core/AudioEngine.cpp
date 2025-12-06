@@ -1,9 +1,9 @@
 /*
- * AudioEngine.cpp - device-independent audio engine for LMMS
+ * AudioEngine.cpp - device-independent audio engine for COLOSSUS
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -27,7 +27,7 @@
 #include "MixHelpers.h"
 #include "denormals.h"
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
 #include "AudioEngineWorkerThread.h"
 #include "AudioBusHandle.h"
@@ -60,7 +60,7 @@
 
 #include "BufferManager.h"
 
-namespace lmms
+namespace colossus
 {
 
 using LocklessListElement = LocklessList<PlayHandle*>::Element;
@@ -117,7 +117,7 @@ AudioEngine::AudioEngine( bool renderOnly ) :
 
 			m_framesPerPeriod = DEFAULT_BUFFER_SIZE;
 		}
-		// lmms works with chunks of size DEFAULT_BUFFER_SIZE (256) and only the final mix will use the actual
+		// colossus works with chunks of size DEFAULT_BUFFER_SIZE (256) and only the final mix will use the actual
 		// buffer size. Plugins don't see a larger buffer size than 256. If m_framesPerPeriod is larger than
 		// DEFAULT_BUFFER_SIZE, it's set to DEFAULT_BUFFER_SIZE and the rest is handled by an increased fifoSize.
 		else if( m_framesPerPeriod > DEFAULT_BUFFER_SIZE )
@@ -661,7 +661,7 @@ void AudioEngine::doneChangeInModel()
 
 bool AudioEngine::isAudioDevNameValid(QString name)
 {
-#ifdef LMMS_HAVE_SDL
+#ifdef COLOSSUS_HAVE_SDL
 	if (name == AudioSdl::name())
 	{
 		return true;
@@ -669,7 +669,7 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 #endif
 
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 	if (name == AudioAlsa::name())
 	{
 		return true;
@@ -677,7 +677,7 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 #endif
 
 
-#ifdef LMMS_HAVE_PULSEAUDIO
+#ifdef COLOSSUS_HAVE_PULSEAUDIO
 	if (name == AudioPulseAudio::name())
 	{
 		return true;
@@ -685,21 +685,21 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 #endif
 
 
-#ifdef LMMS_HAVE_OSS
+#ifdef COLOSSUS_HAVE_OSS
 	if (name == AudioOss::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 	if (name == AudioSndio::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_HAVE_JACK
+#ifdef COLOSSUS_HAVE_JACK
 	if (name == AudioJack::name())
 	{
 		return true;
@@ -707,7 +707,7 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 #endif
 
 
-#ifdef LMMS_HAVE_PORTAUDIO
+#ifdef COLOSSUS_HAVE_PORTAUDIO
 	if (name == AudioPortAudio::name())
 	{
 		return true;
@@ -715,7 +715,7 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 #endif
 
 
-#ifdef LMMS_HAVE_SOUNDIO
+#ifdef COLOSSUS_HAVE_SOUNDIO
 	if (name == AudioSoundIo::name())
 	{
 		return true;
@@ -732,42 +732,42 @@ bool AudioEngine::isAudioDevNameValid(QString name)
 
 bool AudioEngine::isMidiDevNameValid(QString name)
 {
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 	if (name == MidiAlsaSeq::name() || name == MidiAlsaRaw::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_HAVE_JACK
+#ifdef COLOSSUS_HAVE_JACK
 	if (name == MidiJack::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_HAVE_OSS
+#ifdef COLOSSUS_HAVE_OSS
 	if (name == MidiOss::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 	if (name == MidiSndio::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 	if (name == MidiWinMM::name())
 	{
 		return true;
 	}
 #endif
 
-#ifdef LMMS_BUILD_APPLE
+#ifdef COLOSSUS_BUILD_APPLE
     if (name == MidiApple::name())
     {
 		return true;
@@ -794,7 +794,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 
 	m_audioDevStartFailed = false;
 
-#ifdef LMMS_HAVE_SDL
+#ifdef COLOSSUS_HAVE_SDL
 	if( dev_name == AudioSdl::name() || dev_name == "" )
 	{
 		dev = new AudioSdl( success_ful, this );
@@ -808,7 +808,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 	if( dev_name == AudioAlsa::name() || dev_name == "" )
 	{
 		dev = new AudioAlsa( success_ful, this );
@@ -822,7 +822,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_PULSEAUDIO
+#ifdef COLOSSUS_HAVE_PULSEAUDIO
 	if( dev_name == AudioPulseAudio::name() || dev_name == "" )
 	{
 		dev = new AudioPulseAudio( success_ful, this );
@@ -836,7 +836,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_OSS
+#ifdef COLOSSUS_HAVE_OSS
 	if( dev_name == AudioOss::name() || dev_name == "" )
 	{
 		dev = new AudioOss( success_ful, this );
@@ -849,7 +849,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 	}
 #endif
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 	if( dev_name == AudioSndio::name() || dev_name == "" )
 	{
 		dev = new AudioSndio( success_ful, this );
@@ -863,7 +863,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_JACK
+#ifdef COLOSSUS_HAVE_JACK
 	if( dev_name == AudioJack::name() || dev_name == "" )
 	{
 		dev = new AudioJack( success_ful, this );
@@ -877,7 +877,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_PORTAUDIO
+#ifdef COLOSSUS_HAVE_PORTAUDIO
 	if( dev_name == AudioPortAudio::name() || dev_name == "" )
 	{
 		dev = new AudioPortAudio( success_ful, this );
@@ -891,7 +891,7 @@ AudioDevice * AudioEngine::tryAudioDevices()
 #endif
 
 
-#ifdef LMMS_HAVE_SOUNDIO
+#ifdef COLOSSUS_HAVE_SOUNDIO
 	if( dev_name == AudioSoundIo::name() || dev_name == "" )
 	{
 		dev = new AudioSoundIo( success_ful, this );
@@ -938,7 +938,7 @@ MidiClient * AudioEngine::tryMidiClients()
 		client_name = "";
 	}
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 	if( client_name == MidiAlsaSeq::name() || client_name == "" )
 	{
 		auto malsas = new MidiAlsaSeq;
@@ -962,7 +962,7 @@ MidiClient * AudioEngine::tryMidiClients()
 	}
 #endif
 
-#ifdef LMMS_HAVE_JACK
+#ifdef COLOSSUS_HAVE_JACK
 	if( client_name == MidiJack::name() || client_name == "" )
 	{
 		auto mjack = new MidiJack;
@@ -975,7 +975,7 @@ MidiClient * AudioEngine::tryMidiClients()
 	}
 #endif
 
-#ifdef LMMS_HAVE_OSS
+#ifdef COLOSSUS_HAVE_OSS
 	if( client_name == MidiOss::name() || client_name == "" )
 	{
 		auto moss = new MidiOss;
@@ -988,7 +988,7 @@ MidiClient * AudioEngine::tryMidiClients()
 	}
 #endif
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 	if( client_name == MidiSndio::name() || client_name == "" )
 	{
 		MidiSndio * msndio = new MidiSndio;
@@ -1001,7 +1001,7 @@ MidiClient * AudioEngine::tryMidiClients()
 	}
 #endif
 
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 	if( client_name == MidiWinMM::name() || client_name == "" )
 	{
 		MidiWinMM * mwmm = new MidiWinMM;
@@ -1014,7 +1014,7 @@ MidiClient * AudioEngine::tryMidiClients()
 	}
 #endif
 
-#ifdef LMMS_BUILD_APPLE
+#ifdef COLOSSUS_BUILD_APPLE
     printf( "trying midi apple...\n" );
     if( client_name == MidiApple::name() || client_name == "" )
     {
@@ -1089,4 +1089,4 @@ void AudioEngine::fifoWriter::run()
 	m_fifo->waitUntilRead();
 }
 
-} // namespace lmms
+} // namespace colossus

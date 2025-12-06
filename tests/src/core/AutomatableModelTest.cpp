@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019-2020 Johannes Lorenz <j.git$$$lorenz-ho.me, $$$=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -45,19 +45,19 @@ private slots: // tests
 
 	void initTestCase()
 	{
-		using namespace lmms;
+		using namespace colossus;
 		Engine::init(true);
 	}
 
 	void cleanupTestCase()
 	{
-		using namespace lmms;
+		using namespace colossus;
 		Engine::destroy();
 	}
 
 	void CastTests()
 	{
-		using namespace lmms;
+		using namespace colossus;
 
 		ComboBoxModel comboModel;
 		AutomatableModel* amPtr = &comboModel;
@@ -76,7 +76,7 @@ private slots: // tests
 
 	void LinkTests()
 	{
-		using namespace lmms;
+		using namespace colossus;
 
 		BoolModel m1(false), m2(false);
 

@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2008 Paul Giblock <pgib/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * Lb302FilterIIR2 is based on the gsyn filter code by Andy Sloane.
  *
@@ -69,7 +69,7 @@
 // Old config
 //
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -81,7 +81,7 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT lb302_plugin_descriptor =
 {
-	LMMS_STRINGIFY( PLUGIN_NAME ),
+	COLOSSUS_STRINGIFY( PLUGIN_NAME ),
 	"LB302",
 	QT_TRANSLATE_NOOP( "PluginBrowser",
 			"Incomplete monophonic imitation TB-303" ),
@@ -1026,7 +1026,7 @@ extern "C"
 {
 
 // necessary for getting instance out of shared lib
-PLUGIN_EXPORT Plugin * lmms_plugin_main( Model * m, void * )
+PLUGIN_EXPORT Plugin * colossus_plugin_main( Model * m, void * )
 {
 
 	return( new Lb302Synth(
@@ -1037,4 +1037,4 @@ PLUGIN_EXPORT Plugin * lmms_plugin_main( Model * m, void * )
 }
 
 
-} // namespace lmms
+} // namespace colossus

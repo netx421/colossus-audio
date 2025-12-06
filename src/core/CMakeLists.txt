@@ -1,5 +1,5 @@
-set(LMMS_SRCS
-	${LMMS_SRCS}
+set(COLOSSUS_SRCS
+	${COLOSSUS_SRCS}
 
 	core/AudioBusHandle.cpp
 	core/AudioEngine.cpp
@@ -33,7 +33,7 @@ set(LMMS_SRCS
 	core/InstrumentSoundShaping.cpp
 	core/JournallingObject.cpp
 	core/Keymap.cpp
-	core/Ladspa2LMMS.cpp
+	core/Ladspa2COLOSSUS.cpp
 	core/LadspaControl.cpp
 	core/LadspaManager.cpp
 	core/LfoController.cpp
@@ -73,7 +73,7 @@ set(LMMS_SRCS
 	core/SamplePlayHandle.cpp
 	core/SampleRecordHandle.cpp
 	core/Scale.cpp
-	core/LmmsSemaphore.cpp
+	core/ColossusSemaphore.cpp
 	core/SerializingObject.cpp
 	core/Song.cpp
 	core/TempoSyncKnobModel.cpp

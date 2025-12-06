@@ -5,7 +5,7 @@
 
 #include "ImportFilter.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -26,7 +26,7 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
 #endif
 

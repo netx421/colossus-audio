@@ -1,7 +1,7 @@
 /*
  * UpgradeExtendedNoteRange.cpp - Upgrades the extended note range
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -30,7 +30,7 @@
 #include <cassert>
 
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -431,4 +431,4 @@ void UpgradeExtendedNoteRange::upgrade()
 	}
 }
 
-} // namespace lmms
+} // namespace colossus

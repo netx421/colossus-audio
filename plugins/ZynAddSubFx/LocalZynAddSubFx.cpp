@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2009-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -26,9 +26,9 @@
 
 #include <ctime>
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 #	include <wchar.h>
 #	include "IoHelper.h"
 #else
@@ -47,7 +47,7 @@
 SYNTH_T* synth = nullptr;
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -150,7 +150,7 @@ void LocalZynAddSubFx::loadXML( const std::string & _filename )
 
 	m_master->applyparameters();
 
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 	_wunlink(toWString(_filename).get());
 #else
 	unlink( f );
@@ -200,7 +200,7 @@ void LocalZynAddSubFx::setPresetDir( const std::string & _dir )
 
 
 
-void LocalZynAddSubFx::setLmmsWorkingDir( const std::string & _dir )
+void LocalZynAddSubFx::setColossusWorkingDir( const std::string & _dir )
 {
 	if( config.workingDir != nullptr )
 	{
@@ -287,4 +287,4 @@ void LocalZynAddSubFx::processAudio( SampleFrame* _out )
 }
 
 
-} // namespace lmms
+} // namespace colossus

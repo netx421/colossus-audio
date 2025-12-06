@@ -1,0 +1,4 @@
+?package(colossus):needs="X11" section="Apps/Sound" \
+  title="COLOSSUS" hints="Audio" command="/usr/bin/colossus" \
+  longtitle="COLOSSUS" \
+  icon="/usr/share/icons/hicolor/scalable/apps/colossus.svg"

@@ -4,7 +4,7 @@
  * Copyright (c) 2006-2007 Danny McRae <khjklujn/at/users.sourceforge.net>
  * Copyright (c) 2007-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -42,7 +42,7 @@
 #include "TempoSyncKnob.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 EffectView::EffectView( Effect * _model, QWidget * _parent ) :
@@ -270,4 +270,4 @@ void EffectView::modelChanged()
 	m_autoQuit->setModel( &effect()->m_autoQuitModel );
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

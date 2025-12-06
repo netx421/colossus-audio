@@ -3,13 +3,13 @@
     <name>AboutDialog</name>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="20"/>
-        <source>About LMMS</source>
-        <translation>Om LMMS</translation>
+        <source>About COLOSSUS</source>
+        <translation>Om COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="43"/>
-        <source>LMMS</source>
-        <translation>LMMS</translation>
+        <source>COLOSSUS</source>
+        <translation>COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="50"/>
@@ -23,8 +23,8 @@
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="100"/>
-        <source>LMMS - easy music production for everyone.</source>
-        <translation>LMMS ­­– enkel musikkproduksjon for alle.</translation>
+        <source>COLOSSUS - easy music production for everyone.</source>
+        <translation>COLOSSUS ­­– enkel musikkproduksjon for alle.</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="126"/>
@@ -33,8 +33,8 @@
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="152"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://lmms.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://lmms.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://lmms.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://lmms.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://colossus.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://colossus.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://colossus.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://colossus.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="176"/>
@@ -59,7 +59,7 @@
     <message>
         <location filename="../../src/gui/modals/about_dialog.ui" line="220"/>
         <source>Current language not translated (or native English).
-If you&apos;re interested in translating LMMS in another language or want to improve existing translations, you&apos;re welcome to help us! Simply contact the maintainer!</source>
+If you&apos;re interested in translating COLOSSUS in another language or want to improve existing translations, you&apos;re welcome to help us! Simply contact the maintainer!</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -217,7 +217,7 @@ If you&apos;re interested in translating LMMS in another language or want to imp
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="108"/>
-        <source>LMMS was kicked by JACK for some reason. Therefore the JACK backend of LMMS has been restarted. You will have to make manual connections again.</source>
+        <source>COLOSSUS was kicked by JACK for some reason. Therefore the JACK backend of COLOSSUS has been restarted. You will have to make manual connections again.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -227,8 +227,8 @@ If you&apos;re interested in translating LMMS in another language or want to imp
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="117"/>
-        <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore LMMS is unable to proceed. You should save your project and restart JACK and LMMS.</source>
-        <translation>JACK-tjeneren ser ut til å ha blitt slått av, og det gikk ikke å starte en ny instans. Derfor kan ikke LMMS fortsette. Du bør lagre prosjektet ditt og starte JACK og LMMS på nytt.</translation>
+        <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore COLOSSUS is unable to proceed. You should save your project and restart JACK and COLOSSUS.</source>
+        <translation>JACK-tjeneren ser ut til å ha blitt slått av, og det gikk ikke å starte en ny instans. Derfor kan ikke COLOSSUS fortsette. Du bør lagre prosjektet ditt og starte JACK og COLOSSUS på nytt.</translation>
     </message>
     <message>
         <location filename="../../src/core/audio/AudioJack.cpp" line="464"/>
@@ -3139,8 +3139,8 @@ This mode is not available for VST plugins.</source>
     </message>
     <message>
         <location filename="../../src/gui/modals/ControllerConnectionDialog.cpp" line="334"/>
-        <source>LMMS</source>
-        <translation>LMMS</translation>
+        <source>COLOSSUS</source>
+        <translation>COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/ControllerConnectionDialog.cpp" line="334"/>
@@ -5516,7 +5516,7 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/gui/GuiApplication.cpp" line="67"/>
-        <source>The LMMS working directory %1 does not exist. Create it now? You can change the directory later via Edit -&gt; Settings.</source>
+        <source>The COLOSSUS working directory %1 does not exist. Create it now? You can change the directory later via Edit -&gt; Settings.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -7207,8 +7207,8 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="889"/>
-        <source>There is a recovery file present. It looks like the last session did not end properly or another instance of LMMS is already running. Do you want to recover the project of this session?</source>
-        <translation>Det finnes en gjenopprettingsfil. Det virker som forrige økt ikke ble avsluttet på riktig måte eller som det allerede kjører en instans av LMMS. Ønsker du å gjenopprette prosjektet fra denne økta?</translation>
+        <source>There is a recovery file present. It looks like the last session did not end properly or another instance of COLOSSUS is already running. Do you want to recover the project of this session?</source>
+        <translation>Det finnes en gjenopprettingsfil. Det virker som forrige økt ikke ble avsluttet på riktig måte eller som det allerede kjører en instans av COLOSSUS. Ønsker du å gjenopprette prosjektet fra denne økta?</translation>
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="894"/>
@@ -7218,8 +7218,8 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="895"/>
-        <source>Recover the file. Please don&apos;t run multiple instances of LMMS when you do this.</source>
-        <translation>Gjenopprett fila. Vennligst ikke kjør mer enn én instans av LMMS når du gjør dette.</translation>
+        <source>Recover the file. Please don&apos;t run multiple instances of COLOSSUS when you do this.</source>
+        <translation>Gjenopprett fila. Vennligst ikke kjør mer enn én instans av COLOSSUS når du gjør dette.</translation>
     </message>
     <message>
         <location filename="../../src/core/main.cpp" line="897"/>
@@ -7484,7 +7484,7 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="664"/>
-        <source>LMMS %1</source>
+        <source>COLOSSUS %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -7514,7 +7514,7 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="826"/>
-        <source>LMMS (*.mmp *.mmpz)</source>
+        <source>COLOSSUS (*.mmp *.mmpz)</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -7524,12 +7524,12 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="870"/>
-        <source>LMMS Project</source>
+        <source>COLOSSUS Project</source>
         <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="871"/>
-        <source>LMMS Project Template</source>
+        <source>COLOSSUS Project Template</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -7554,10 +7554,10 @@ Please make sure you have write permission to the file and the directory contain
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="984"/>
-        <source>Currently there's no help available in LMMS.
-Please visit http://lmms.sf.net/wiki for documentation on LMMS.</source>
-        <translation>Det er for øyeblikket ingen hjelp tilgjengelig i LMMS.
-Vennligst gå til http://lmms.sf.net/wiki for dokumentasjon om LMMS.</translation>
+        <source>Currently there's no help available in COLOSSUS.
+Please visit http://colossus.sf.net/wiki for documentation on COLOSSUS.</source>
+        <translation>Det er for øyeblikket ingen hjelp tilgjengelig i COLOSSUS.
+Vennligst gå til http://colossus.sf.net/wiki for dokumentasjon om COLOSSUS.</translation>
     </message>
     <message>
         <location filename="../../src/gui/MainWindow.cpp" line="1143"/>
@@ -7747,7 +7747,7 @@ Vennligst gå til http://lmms.sf.net/wiki for dokumentasjon om LMMS.</translatio
     </message>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="123"/>
-        <source>You did not compile LMMS with support for SoundFont2 player, which is used to add default sound to imported MIDI files. Therefore no sound will be played back after importing this MIDI file.</source>
+        <source>You did not compile COLOSSUS with support for SoundFont2 player, which is used to add default sound to imported MIDI files. Therefore no sound will be played back after importing this MIDI file.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -9623,7 +9623,7 @@ Vennligst gå til http://lmms.sf.net/wiki for dokumentasjon om LMMS.</translatio
     </message>
     <message>
         <location filename="../../src/core/PeakController.cpp" line="214"/>
-        <source>Due to a bug in older version of LMMS, the peak controllers may not be connect properly. Please ensure that peak controllers are connected properly and re-save this file. Sorry for any inconvenience caused.</source>
+        <source>Due to a bug in older version of COLOSSUS, the peak controllers may not be connect properly. Please ensure that peak controllers are connected properly and re-save this file. Sorry for any inconvenience caused.</source>
         <translation type="unfinished"/>
     </message>
 </context>
@@ -10263,7 +10263,7 @@ Reason: &quot;%2&quot;</source>
     </message>
     <message>
         <location filename="../../plugins/HydrogenImport/HydrogenImport.cpp" line="32"/>
-        <source>Filter for importing Hydrogen files into LMMS</source>
+        <source>Filter for importing Hydrogen files into COLOSSUS</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10278,7 +10278,7 @@ Reason: &quot;%2&quot;</source>
     </message>
     <message>
         <location filename="../../plugins/LadspaEffect/LadspaEffect.cpp" line="56"/>
-        <source>plugin for using arbitrary LADSPA-effects inside LMMS.</source>
+        <source>plugin for using arbitrary LADSPA-effects inside COLOSSUS.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10288,22 +10288,22 @@ Reason: &quot;%2&quot;</source>
     </message>
     <message>
         <location filename="../../plugins/Lv2Effect/Lv2Effect.cpp" line="45"/>
-        <source>plugin for using arbitrary LV2-effects inside LMMS.</source>
+        <source>plugin for using arbitrary LV2-effects inside COLOSSUS.</source>
         <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/Lv2Instrument/Lv2Instrument.cpp" line="51"/>
-        <source>plugin for using arbitrary LV2 instruments inside LMMS.</source>
+        <source>plugin for using arbitrary LV2 instruments inside COLOSSUS.</source>
         <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/MidiExport/MidiExport.cpp" line="51"/>
-        <source>Filter for exporting MIDI-files from LMMS</source>
+        <source>Filter for exporting MIDI-files from COLOSSUS</source>
         <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/MidiImport/MidiImport.cpp" line="68"/>
-        <source>Filter for importing MIDI-files into LMMS</source>
+        <source>Filter for importing MIDI-files into COLOSSUS</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10353,7 +10353,7 @@ Reason: &quot;%2&quot;</source>
     </message>
     <message>
         <location filename="../../plugins/Sfxr/Sfxr.cpp" line="64"/>
-        <source>LMMS port of sfxr</source>
+        <source>COLOSSUS port of sfxr</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10394,7 +10394,7 @@ This chip was used in the Commodore 64 computer.</source>
     </message>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="75"/>
-        <source>VST-host for using VST(i)-plugins within LMMS</source>
+        <source>VST-host for using VST(i)-plugins within COLOSSUS</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10404,7 +10404,7 @@ This chip was used in the Commodore 64 computer.</source>
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstEffect.cpp" line="44"/>
-        <source>plugin for using arbitrary VST effects inside LMMS.</source>
+        <source>plugin for using arbitrary VST effects inside COLOSSUS.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -10916,7 +10916,7 @@ Plugin Name
     </message>
     <message>
         <location filename="../../src/core/PluginFactory.cpp" line="183"/>
-        <source>LMMS plugin %1 does not have a plugin descriptor named %2!</source>
+        <source>COLOSSUS plugin %1 does not have a plugin descriptor named %2!</source>
         <translation type="unfinished"/>
     </message>
 </context>
@@ -12435,8 +12435,8 @@ You can disable these checks to get a faster scanning time (at your own risk).</
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="776"/>
-        <source>LMMS working directory</source>
-        <translation>Arbeidsmappe for LMMS</translation>
+        <source>COLOSSUS working directory</source>
+        <translation>Arbeidsmappe for COLOSSUS</translation>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="780"/>
@@ -12485,7 +12485,7 @@ You can disable these checks to get a faster scanning time (at your own risk).</
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="1231"/>
-        <source>Choose the LMMS working directory</source>
+        <source>Choose the COLOSSUS working directory</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -12763,7 +12763,7 @@ Latency: %2 ms</source>
     </message>
     <message>
         <location filename="../../src/core/Song.cpp" line="1198"/>
-        <source>LMMS Error report</source>
+        <source>COLOSSUS Error report</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -12834,7 +12834,7 @@ Latency: %2 ms</source>
     </message>
     <message>
         <location filename="../../src/core/DataFile.cpp" line="1841"/>
-        <source>This %1 was created with LMMS %2</source>
+        <source>This %1 was created with COLOSSUS %2</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -13267,7 +13267,7 @@ Latency: %2 ms</source>
     <message>
         <location filename="../../src/core/ImportFilter.cpp" line="84"/>
         <source>Couldn't find a filter for importing file %1.
-You should convert this file into a format supported by LMMS using another software.</source>
+You should convert this file into a format supported by COLOSSUS using another software.</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -13758,7 +13758,7 @@ Please make sure you have read-permission to the file and the directory containi
     </message>
     <message>
         <location filename="../../plugins/Vestige/Vestige.cpp" line="519"/>
-        <source>Control VST plugin from LMMS host</source>
+        <source>Control VST plugin from COLOSSUS host</source>
         <translation type="unfinished"/>
     </message>
     <message>
@@ -13831,7 +13831,7 @@ Please make sure you have read-permission to the file and the directory containi
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="103"/>
-        <source>Control VST plugin from LMMS host</source>
+        <source>Control VST plugin from COLOSSUS host</source>
         <translation type="unfinished"/>
     </message>
     <message>

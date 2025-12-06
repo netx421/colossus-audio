@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_KNOB_H
-#define LMMS_GUI_KNOB_H
+#ifndef COLOSSUS_GUI_KNOB_H
+#define COLOSSUS_GUI_KNOB_H
 
 #include <memory>
 
@@ -31,7 +31,7 @@
 
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -43,7 +43,7 @@ enum class KnobType
 
 void convertPixmapToGrayScale(QPixmap &pixMap);
 
-class LMMS_EXPORT Knob : public FloatModelEditorBase
+class COLOSSUS_EXPORT Knob : public FloatModelEditorBase
 {
 	Q_OBJECT
 	Q_ENUMS( KnobType )
@@ -235,6 +235,6 @@ private:
 	KnobType m_knobNum;
 };
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_KNOB_H
+#endif // COLOSSUS_GUI_KNOB_H

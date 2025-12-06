@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014-2022 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_GUI_SEND_BUTTON_INDICATOR_H
-#define LMMS_GUI_SEND_BUTTON_INDICATOR_H
+#ifndef COLOSSUS_GUI_SEND_BUTTON_INDICATOR_H
+#define COLOSSUS_GUI_SEND_BUTTON_INDICATOR_H
 
 #include <QLabel>
 #include "embed.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class FloatModel;
@@ -61,6 +61,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_SEND_BUTTON_INDICATOR_H
+#endif // COLOSSUS_GUI_SEND_BUTTON_INDICATOR_H

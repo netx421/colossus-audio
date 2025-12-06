@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -40,7 +40,7 @@
 #include "TrackContainerView.h"
 #include "TrackView.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -372,4 +372,4 @@ void SampleClipView::setAutomationGhost()
 	aEditor->setFocus();
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

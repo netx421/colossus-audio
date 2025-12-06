@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2005-2007 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,23 +23,23 @@
  *
  */
 
-#ifndef LMMS_GUI_STRING_PAIR_DRAG_H
-#define LMMS_GUI_STRING_PAIR_DRAG_H
+#ifndef COLOSSUS_GUI_STRING_PAIR_DRAG_H
+#define COLOSSUS_GUI_STRING_PAIR_DRAG_H
 
 #include <QDrag>
 #include <QDragEnterEvent>
 #include <QDropEvent>
 #include <QMimeData>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 class QPixmap;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
-class LMMS_EXPORT StringPairDrag : public QDrag
+class COLOSSUS_EXPORT StringPairDrag : public QDrag
 {
 public:
 	StringPairDrag( const QString & _key, const QString & _value,
@@ -53,6 +53,6 @@ public:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_STRING_PAIR_DRAG_H
+#endif // COLOSSUS_GUI_STRING_PAIR_DRAG_H

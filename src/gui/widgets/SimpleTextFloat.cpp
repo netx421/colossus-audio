@@ -1,9 +1,9 @@
 /*
  * TextFloat.cpp - class textFloat, a floating text-label
  *
- * Copyright (c) LMMS team
+ * Copyright (c) COLOSSUS team
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -31,7 +31,7 @@
 #include "GuiApplication.h"
 #include "MainWindow.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -83,4 +83,4 @@ void SimpleTextFloat::hide()
 	QWidget::hide();
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

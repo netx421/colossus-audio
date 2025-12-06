@@ -1,9 +1,9 @@
 /*
- * GroupBox.h - LMMS-groupbox
+ * GroupBox.h - COLOSSUS-groupbox
  *
  * Copyright (c) 2005-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_GROUP_BOX_H
-#define LMMS_GUI_GROUP_BOX_H
+#ifndef COLOSSUS_GUI_GROUP_BOX_H
+#define COLOSSUS_GUI_GROUP_BOX_H
 
 #include <QWidget>
 
@@ -33,7 +33,7 @@
 
 class QPixmap;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class GroupBox : public QWidget, public BoolModelView
@@ -86,6 +86,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_GROUP_BOX_H
+#endif // COLOSSUS_GUI_GROUP_BOX_H

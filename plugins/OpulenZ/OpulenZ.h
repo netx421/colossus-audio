@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2013 Raine M. Ekman <raine/at/iki/fi>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -33,7 +33,7 @@
 class Copl;
 
 
-namespace lmms
+namespace colossus
 {
 
 namespace gui
@@ -50,7 +50,7 @@ class AutomatableButtonGroup;
 #define OPL2_NO_VOICE 255
 #define OPL2_VOICES 9
 
-// The "normal" range for LMMS pitchbends
+// The "normal" range for COLOSSUS pitchbends
 #define DEFAULT_BEND_CENTS 100
 
 class OpulenzInstrument : public Instrument
@@ -213,6 +213,6 @@ public:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

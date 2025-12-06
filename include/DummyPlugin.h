@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2005-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_DUMMY_PLUGIN_H
-#define LMMS_DUMMY_PLUGIN_H
+#ifndef COLOSSUS_DUMMY_PLUGIN_H
+#define COLOSSUS_DUMMY_PLUGIN_H
 
 #include "Plugin.h"
 #include "PluginView.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class DummyPlugin : public Plugin
@@ -66,6 +66,6 @@ protected:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DUMMY_PLUGIN_H
+#endif // COLOSSUS_DUMMY_PLUGIN_H

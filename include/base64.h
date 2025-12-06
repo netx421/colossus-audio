@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,15 +23,15 @@
  *
  */
 
-#ifndef LMMS_BASE64_H
-#define LMMS_BASE64_H
+#ifndef COLOSSUS_BASE64_H
+#define COLOSSUS_BASE64_H
 
 #include <QByteArray>
 #include <QMetaType>
 #include <QString>
 #include <QVariant>
 
-namespace lmms::base64
+namespace colossus::base64
 {
 
 	inline void encode( const char * _data, const int _size,
@@ -53,6 +53,6 @@ namespace lmms::base64
 	QVariant decode(const QString& b64,
 		QMetaType::Type forceType = QMetaType::UnknownType);
 
-} // namespace lmms::base64
+} // namespace colossus::base64
 
-#endif // LMMS_BASE64_H
+#endif // COLOSSUS_BASE64_H

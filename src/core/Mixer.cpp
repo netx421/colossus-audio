@@ -1,9 +1,9 @@
 /*
- * Mixer.cpp - effect mixer for LMMS
+ * Mixer.cpp - effect mixer for COLOSSUS
  *
  * Copyright (c) 2008-2011 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -35,7 +35,7 @@
 #include "SampleTrack.h"
 #include "TrackContainer.h" // For TrackContainer::TrackList typedef
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -929,4 +929,4 @@ bool Mixer::isChannelInUse(int index)
 }
 
 
-} // namespace lmms
+} // namespace colossus

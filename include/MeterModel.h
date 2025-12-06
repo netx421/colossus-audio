@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,16 +22,16 @@
  *
  */
 
-#ifndef LMMS_METER_MODEL_H
-#define LMMS_METER_MODEL_H
+#ifndef COLOSSUS_METER_MODEL_H
+#define COLOSSUS_METER_MODEL_H
 
 #include "AutomatableModel.h"
 
-namespace lmms
+namespace colossus
 {
 
 
-class LMMS_EXPORT MeterModel : public Model
+class COLOSSUS_EXPORT MeterModel : public Model
 {
 	Q_OBJECT
 	mapPropertyFromModel(int,getNumerator,setNumerator,m_numeratorModel);
@@ -66,6 +66,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_METER_MODEL_H
+#endif // COLOSSUS_METER_MODEL_H

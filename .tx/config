@@ -3,7 +3,7 @@ host = https://www.transifex.com
 minimum_perc = 51
 #Need to finish at least 51% before merging back
 
-[o:lmms:p:lmms:r:lmms]
+[o:colossus:p:colossus:r:colossus]
 file_filter = data/locale/<lang>.ts
 source_file = data/locale/en.ts
 source_lang = en

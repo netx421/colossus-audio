@@ -4,7 +4,7 @@
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,13 +23,13 @@
  *
  */
 
-#ifndef LMMS_AMPLIFIER_CONTROLS_H
-#define LMMS_AMPLIFIER_CONTROLS_H
+#ifndef COLOSSUS_AMPLIFIER_CONTROLS_H
+#define COLOSSUS_AMPLIFIER_CONTROLS_H
 
 #include "EffectControls.h"
 #include "AmplifierControlDialog.h"
 
-namespace lmms
+namespace colossus
 {
 
 class AmplifierEffect;
@@ -64,6 +64,6 @@ private:
 	friend class AmplifierEffect;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AMPLIFIER_CONTROLS_H
+#endif // COLOSSUS_AMPLIFIER_CONTROLS_H

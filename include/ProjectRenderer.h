@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,20 +22,20 @@
  *
  */
 
-#ifndef LMMS_PROJECT_RENDERER_H
-#define LMMS_PROJECT_RENDERER_H
+#ifndef COLOSSUS_PROJECT_RENDERER_H
+#define COLOSSUS_PROJECT_RENDERER_H
 
 #include "AudioFileDevice.h"
 #include "AudioEngine.h"
 #include "OutputSettings.h"
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
-namespace lmms
+namespace colossus
 {
 
 
-class LMMS_EXPORT ProjectRenderer : public QThread
+class COLOSSUS_EXPORT ProjectRenderer : public QThread
 {
 	Q_OBJECT
 public:
@@ -96,6 +96,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_PROJECT_RENDERER_H
+#endif // COLOSSUS_PROJECT_RENDERER_H

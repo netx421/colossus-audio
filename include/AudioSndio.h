@@ -4,7 +4,7 @@
  * Copyright (c) 2010-2016 jackmsr@openbsd.net
  * Copyright (c) 2016-2017 David Carlier <devnexen@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,12 +23,12 @@
  *
  */
 
-#ifndef LMMS_AUDIO_SNDIO_H
-#define LMMS_AUDIO_SNDIO_H
+#ifndef COLOSSUS_AUDIO_SNDIO_H
+#define COLOSSUS_AUDIO_SNDIO_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_SNDIO
+#ifdef COLOSSUS_HAVE_SNDIO
 
 #include <QThread>
 #include <sndio.h>
@@ -38,7 +38,7 @@
 
 class QLineEdit;
 
-namespace lmms
+namespace colossus
 {
 
 namespace gui
@@ -84,8 +84,8 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_SNDIO
+#endif // COLOSSUS_HAVE_SNDIO
 
-#endif // LMMS_AUDIO_SNDIO_H
+#endif // COLOSSUS_AUDIO_SNDIO_H

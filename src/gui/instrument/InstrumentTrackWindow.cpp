@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -69,7 +69,7 @@
 #include "TrackLabelButton.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -782,7 +782,7 @@ void InstrumentTrackWindow::updateSubWindow()
 		systemMenu->actions().at(2)->setVisible(instrumentViewResizable); // Size
 		systemMenu->actions().at(4)->setVisible(instrumentViewResizable); // Maximize
 		
-		// TODO This is only needed if the sub window is implemented with LMMS' own SubWindow class.
+		// TODO This is only needed if the sub window is implemented with COLOSSUS' own SubWindow class.
 		// If an QMdiSubWindow is used everything works automatically. It seems that SubWindow is
 		// missing some implementation details that QMdiSubWindow has.
 		auto subWin = dynamic_cast<SubWindow*>(subWindow);
@@ -793,4 +793,4 @@ void InstrumentTrackWindow::updateSubWindow()
 	}
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

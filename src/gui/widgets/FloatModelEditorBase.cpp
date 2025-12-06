@@ -4,7 +4,7 @@
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2023 Michael Gregorius
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -29,7 +29,7 @@
 #include <QInputDialog>
 #include <QPainter>
 
-#include "lmms_math.h"
+#include "colossus_math.h"
 #include "DeprecationHelper.h"
 #include "CaptionMenu.h"
 #include "ControllerConnection.h"
@@ -42,7 +42,7 @@
 #include "StringPairDrag.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 SimpleTextFloat * FloatModelEditorBase::s_textFloat = nullptr;
@@ -461,4 +461,4 @@ void FloatModelEditorBase::doConnections()
 	}
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

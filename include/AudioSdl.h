@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_AUDIO_SDL_H
-#define LMMS_AUDIO_SDL_H
+#ifndef COLOSSUS_AUDIO_SDL_H
+#define COLOSSUS_AUDIO_SDL_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_SDL
+#ifdef COLOSSUS_HAVE_SDL
 
 #include <SDL2/SDL_audio.h>
 
@@ -36,7 +36,7 @@
 
 class QComboBox;
 
-namespace lmms
+namespace colossus
 {
 
 class AudioSdl : public AudioDevice
@@ -98,8 +98,8 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_SDL
+#endif // COLOSSUS_HAVE_SDL
 
-#endif // LMMS_AUDIO_SDL_H
+#endif // COLOSSUS_AUDIO_SDL_H

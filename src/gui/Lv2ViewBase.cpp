@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2018-2023 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,7 +24,7 @@
 
 #include "Lv2ViewBase.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <QGridLayout>
 #include <QPushButton>
@@ -39,7 +39,7 @@
 #include "GuiApplication.h"
 #include "embed.h"
 #include "FontHelper.h"
-#include "lmms_math.h"
+#include "colossus_math.h"
 #include "Lv2ControlBase.h"
 #include "Lv2Manager.h"
 #include "Lv2Proc.h"
@@ -48,7 +48,7 @@
 #include "SubWindow.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -284,6 +284,6 @@ bool HelpWindowEventFilter::eventFilter(QObject* , QEvent* event)
 }
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2

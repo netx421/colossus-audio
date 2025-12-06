@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2006-2008 Danny McRae <khjklujn/at/yahoo/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_VIBED_H
-#define LMMS_VIBED_H
+#ifndef COLOSSUS_VIBED_H
+#define COLOSSUS_VIBED_H
 
 #include "Instrument.h"
 #include "InstrumentView.h"
@@ -36,7 +36,7 @@
 #include <array>
 #include <memory>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -146,6 +146,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_VIBED_H
+#endif // COLOSSUS_VIBED_H

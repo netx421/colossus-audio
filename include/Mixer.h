@@ -1,9 +1,9 @@
 /*
- * Mixer.h - effect-mixer for LMMS
+ * Mixer.h - effect-mixer for COLOSSUS
  *
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_MIXER_H
-#define LMMS_MIXER_H
+#ifndef COLOSSUS_MIXER_H
+#define COLOSSUS_MIXER_H
 
 #include "Model.h"
 #include "EffectChain.h"
@@ -34,7 +34,7 @@
 #include <optional>
 #include <QColor>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -136,7 +136,7 @@ public:
 };
 
 
-class LMMS_EXPORT Mixer : public Model, public JournallingObject
+class COLOSSUS_EXPORT Mixer : public Model, public JournallingObject
 {
 	Q_OBJECT
 public:
@@ -226,6 +226,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIXER_H
+#endif // COLOSSUS_MIXER_H

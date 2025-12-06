@@ -1,9 +1,9 @@
 /*
  * PerfLog.cpp - Small performance logger
  *
- * Copyright (c) 2017-2018 LMMS Developers
+ * Copyright (c) 2017-2018 COLOSSUS Developers
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,9 +24,9 @@
 
 #include "PerfLog.h"
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#if defined(LMMS_HAVE_SYS_TIMES_H) && defined(LMMS_HAVE_UNISTD_H)
+#if defined(COLOSSUS_HAVE_SYS_TIMES_H) && defined(COLOSSUS_HAVE_UNISTD_H)
 #	define USE_POSIX_TIME
 #endif
 
@@ -36,7 +36,7 @@
 #endif
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -136,4 +136,4 @@ void PerfLogTimer::end()
 }
 
 
-} // namespace lmms
+} // namespace colossus

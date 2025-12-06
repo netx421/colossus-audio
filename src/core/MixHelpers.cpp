@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,7 +24,7 @@
 
 #include "MixHelpers.h"
 
-#ifdef LMMS_DEBUG
+#ifdef COLOSSUS_DEBUG
 #include <cstdio>
 #endif
 
@@ -38,7 +38,7 @@
 static bool s_NaNHandler;
 
 
-namespace lmms::MixHelpers
+namespace colossus::MixHelpers
 {
 
 /*! \brief Function for applying MIXOP on all sample frames */
@@ -103,7 +103,7 @@ bool sanitize( SampleFrame* src, int frames )
 
 		if (currentFrame.containsInf() || currentFrame.containsNaN())
 		{
-			#ifdef LMMS_DEBUG
+			#ifdef COLOSSUS_DEBUG
 					// TODO don't use printf here
 					printf("Bad data, clearing buffer. frame: ");
 					printf("%d: value %f, %f\n", f, currentFrame.left(), currentFrame.right());
@@ -329,5 +329,5 @@ void multiplyAndAddMultipliedJoined( SampleFrame* dst,
 	run<>( dst, srcLeft, srcRight, frames, MultiplyAndAddMultipliedOp(coeffDst, coeffSrc) );
 }
 
-} // namespace lmms::MixHelpers
+} // namespace colossus::MixHelpers
 

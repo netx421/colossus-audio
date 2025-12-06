@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2010 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_EFFECT_CONTROLS_H
-#define LMMS_EFFECT_CONTROLS_H
+#ifndef COLOSSUS_EFFECT_CONTROLS_H
+#define COLOSSUS_EFFECT_CONTROLS_H
 
 #include "Model.h"
 #include "JournallingObject.h"
 #include "Effect.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -80,6 +80,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_EFFECT_CONTROLS_H
+#endif // COLOSSUS_EFFECT_CONTROLS_H

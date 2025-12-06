@@ -4,7 +4,7 @@
  * Copyright (c) 2008 Csaba Hruska <csaba.hruska/at/gmail.com>
  * Copyright (c) 2010 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -26,8 +26,8 @@
 
 #include "AudioPortAudio.h"
 
-#ifndef LMMS_HAVE_PORTAUDIO
-namespace lmms
+#ifndef COLOSSUS_HAVE_PORTAUDIO
+namespace colossus
 {
 
 
@@ -44,10 +44,10 @@ void AudioPortAudioSetupUtil::updateChannels()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 #endif
 
-#ifdef LMMS_HAVE_PORTAUDIO
+#ifdef COLOSSUS_HAVE_PORTAUDIO
 
 #include <QFormLayout>
 
@@ -55,7 +55,7 @@ void AudioPortAudioSetupUtil::updateChannels()
 #include "ComboBox.h"
 #include "AudioEngine.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -456,10 +456,10 @@ void AudioPortAudio::setupWidget::show()
 	AudioDeviceSetupWidget::show();
 }
 
-} // namespace lmms
+} // namespace colossus
 
 
-#endif // LMMS_HAVE_PORTAUDIO
+#endif // COLOSSUS_HAVE_PORTAUDIO
 
 
 

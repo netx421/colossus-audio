@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_ENDIAN_HANDLING_H
-#define LMMS_ENDIAN_HANDLING_H
+#ifndef COLOSSUS_ENDIAN_HANDLING_H
+#define COLOSSUS_ENDIAN_HANDLING_H
 
 #include <cstdint>
 #include <QSysInfo>
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -54,6 +54,6 @@ inline int32_t swap32IfBE( int32_t i )
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_ENDIAN_HANDLING_H
+#endif // COLOSSUS_ENDIAN_HANDLING_H

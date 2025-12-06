@@ -4,7 +4,7 @@
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  * Copyright (c) 2006-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,18 +23,18 @@
  *
  */
 
-#ifndef LMMS_BUFFER_MANAGER_H
-#define LMMS_BUFFER_MANAGER_H
+#ifndef COLOSSUS_BUFFER_MANAGER_H
+#define COLOSSUS_BUFFER_MANAGER_H
 
-#include "lmms_export.h"
-#include "LmmsTypes.h"
+#include "colossus_export.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 class SampleFrame;
 
-class LMMS_EXPORT BufferManager
+class COLOSSUS_EXPORT BufferManager
 {
 public:
 	static void init( fpp_t fpp );
@@ -46,6 +46,6 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_BUFFER_MANAGER_H
+#endif // COLOSSUS_BUFFER_MANAGER_H

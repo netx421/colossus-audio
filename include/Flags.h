@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 Dominic Clark
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_FLAGS_H
-#define LMMS_FLAGS_H
+#ifndef COLOSSUS_FLAGS_H
+#define COLOSSUS_FLAGS_H
 
 #include <type_traits>
 
-namespace lmms {
+namespace colossus {
 
 template<typename T>
 class Flags
 {
-	static_assert(std::is_enum_v<T>, "lmms::Flags can only be used with enum types");
+	static_assert(std::is_enum_v<T>, "colossus::Flags can only be used with enum types");
 
 public:
 	using EnumType = T;
@@ -75,9 +75,9 @@ private:
 	UnderlyingType m_value = 0;
 };
 
-#define LMMS_DECLARE_OPERATORS_FOR_FLAGS(type) \
-constexpr inline auto operator|(type l, type r) -> ::lmms::Flags<type> { return ::lmms::Flags{l} | ::lmms::Flags{r}; }
+#define COLOSSUS_DECLARE_OPERATORS_FOR_FLAGS(type) \
+constexpr inline auto operator|(type l, type r) -> ::colossus::Flags<type> { return ::colossus::Flags{l} | ::colossus::Flags{r}; }
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_FLAGS_H
+#endif // COLOSSUS_FLAGS_H

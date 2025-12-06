@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_SAMPLE_BUFFER_H
-#define LMMS_SAMPLE_BUFFER_H
+#ifndef COLOSSUS_SAMPLE_BUFFER_H
+#define COLOSSUS_SAMPLE_BUFFER_H
 
 #include <QString>
 #include <memory>
@@ -31,11 +31,11 @@
 
 #include "AudioEngine.h"
 #include "Engine.h"
-#include "LmmsTypes.h"
-#include "lmms_export.h"
+#include "ColossusTypes.h"
+#include "colossus_export.h"
 
-namespace lmms {
-class LMMS_EXPORT SampleBuffer
+namespace colossus {
+class COLOSSUS_EXPORT SampleBuffer
 {
 public:
 	using value_type = SampleFrame;
@@ -91,6 +91,6 @@ private:
 	sample_rate_t m_sampleRate = Engine::audioEngine()->outputSampleRate();
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SAMPLE_BUFFER_H
+#endif // COLOSSUS_SAMPLE_BUFFER_H

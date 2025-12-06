@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_MIDI_CLIP_H
-#define LMMS_MIDI_CLIP_H
+#ifndef COLOSSUS_MIDI_CLIP_H
+#define COLOSSUS_MIDI_CLIP_H
 
 #include "Clip.h"
 #include "Note.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -42,7 +42,7 @@ class MidiClipView;
 }
 
 
-class LMMS_EXPORT MidiClip : public Clip
+class COLOSSUS_EXPORT MidiClip : public Clip
 {
 	Q_OBJECT
 public:
@@ -161,10 +161,10 @@ private:
 
 
 signals:
-	void destroyedMidiClip( lmms::MidiClip* );
+	void destroyedMidiClip( colossus::MidiClip* );
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDI_CLIP_H
+#endif // COLOSSUS_MIDI_CLIP_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,7 +24,7 @@
 
 #include "AudioOss.h"
 
-#ifdef LMMS_HAVE_OSS
+#ifdef COLOSSUS_HAVE_OSS
 
 #include <QFileInfo>
 #include <QFormLayout>
@@ -34,20 +34,20 @@
 #include "LcdSpinBox.h"
 #include "AudioEngine.h"
 
-#ifdef LMMS_HAVE_UNISTD_H
+#ifdef COLOSSUS_HAVE_UNISTD_H
 #include <unistd.h>
 #endif
-#ifdef LMMS_HAVE_FCNTL_H
+#ifdef COLOSSUS_HAVE_FCNTL_H
 #include <fcntl.h>
 #endif
-#ifdef LMMS_HAVE_SYS_IOCTL_H
+#ifdef COLOSSUS_HAVE_SYS_IOCTL_H
 #include <sys/ioctl.h>
 #endif
 
-#ifdef LMMS_HAVE_SYS_SOUNDCARD_H
+#ifdef COLOSSUS_HAVE_SYS_SOUNDCARD_H
 // This is recommended by OSS
 #include <sys/soundcard.h>
-#elif defined(LMMS_HAVE_SOUNDCARD_H)
+#elif defined(COLOSSUS_HAVE_SOUNDCARD_H)
 // This is installed on some systems
 #include <soundcard.h>
 #endif
@@ -55,7 +55,7 @@
 
 #include "ConfigManager.h"
 
-namespace lmms
+namespace colossus
 {
 
 static const QString PATH_DEV_DSP =
@@ -320,7 +320,7 @@ void AudioOss::setupWidget::saveSettings()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_OSS
+#endif // COLOSSUS_HAVE_OSS
 

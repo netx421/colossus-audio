@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2022 Dominic Clark <mrdomclark/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -27,26 +27,26 @@
 #include <system_error>
 #include <utility>
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 #include "RaiiHelpers.h"
 
-#ifdef LMMS_HAVE_UNISTD_H
+#ifdef COLOSSUS_HAVE_UNISTD_H
 #	include <unistd.h>
 #endif
 
-#if _POSIX_SHARED_MEMORY_OBJECTS > 0 || defined(LMMS_BUILD_APPLE)
+#if _POSIX_SHARED_MEMORY_OBJECTS > 0 || defined(COLOSSUS_BUILD_APPLE)
 #	include <sys/mman.h>
 #	include <sys/stat.h>
 #	include <fcntl.h>
-#elif defined(LMMS_BUILD_WIN32)
+#elif defined(COLOSSUS_BUILD_WIN32)
 #	include <windows.h>
 #else
 #	error "No shared memory implementation available"
 #endif
 
-namespace lmms::detail {
+namespace colossus::detail {
 
-#if _POSIX_SHARED_MEMORY_OBJECTS > 0 || defined(LMMS_BUILD_APPLE)
+#if _POSIX_SHARED_MEMORY_OBJECTS > 0 || defined(COLOSSUS_BUILD_APPLE)
 
 namespace {
 
@@ -130,7 +130,7 @@ private:
 	ShmObject m_object;
 };
 
-#elif defined(LMMS_BUILD_WIN32)
+#elif defined(COLOSSUS_BUILD_WIN32)
 
 namespace {
 
@@ -261,4 +261,4 @@ auto SharedMemoryData::size_bytes() const noexcept -> std::size_t
 	return m_impl ? m_impl->size_bytes() : 0;
 }
 
-} // namespace lmms::detail
+} // namespace colossus::detail

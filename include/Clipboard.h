@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_CLIPBOARD_H
-#define LMMS_CLIPBOARD_H
+#ifndef COLOSSUS_CLIPBOARD_H
+#define COLOSSUS_CLIPBOARD_H
 
 #include <QDomElement>
 #include <QMap>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 class QMimeData;
 
-namespace lmms::Clipboard
+namespace colossus::Clipboard
 {
 
 	enum class MimeType
@@ -46,7 +46,7 @@ namespace lmms::Clipboard
 	bool hasFormat( MimeType mT );
 
 	// Helper methods for String data
-	void LMMS_EXPORT copyString(const QString& str, MimeType mT);
+	void COLOSSUS_EXPORT copyString(const QString& str, MimeType mT);
 	QString getString( MimeType mT );
 
 	// Helper methods for String Pair data
@@ -59,15 +59,15 @@ namespace lmms::Clipboard
 		switch( type )
 		{
 			case MimeType::StringPair:
-				return "application/x-lmms-stringpair";
+				return "application/x-colossus-stringpair";
 			break;
 			case MimeType::Default:
 			default:
-				return "application/x-lmms-clipboard";
+				return "application/x-colossus-clipboard";
 				break;
 		}
 	}
 
-} // namespace lmms::Clipboard
+} // namespace colossus::Clipboard
 
-#endif // LMMS_CLIPBOARD_H
+#endif // COLOSSUS_CLIPBOARD_H

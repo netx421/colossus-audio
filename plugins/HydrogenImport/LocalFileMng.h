@@ -3,7 +3,7 @@
 
 #include <QDomDocument>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -20,7 +20,7 @@ public:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
 #endif //LFILEMNG_H
 

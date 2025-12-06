@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Lukas W <lukaswhl/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,18 +22,18 @@
  *
  */
 
-#ifndef LMMS_GUI_FILE_DIALOG_H
-#define LMMS_GUI_FILE_DIALOG_H
+#ifndef COLOSSUS_GUI_FILE_DIALOG_H
+#define COLOSSUS_GUI_FILE_DIALOG_H
 
 #include <QFileDialog>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
-class LMMS_EXPORT FileDialog : public QFileDialog
+class COLOSSUS_EXPORT FileDialog : public QFileDialog
 {
 	Q_OBJECT
 public:
@@ -54,6 +54,6 @@ public:
 };
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_FILE_DIALOG_H
+#endif // COLOSSUS_GUI_FILE_DIALOG_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019-2020 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,23 +22,23 @@
  *
  */
 
-#ifndef LMMS_LV2PORTS_H
-#define LMMS_LV2PORTS_H
+#ifndef COLOSSUS_LV2PORTS_H
+#define COLOSSUS_LV2PORTS_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <lilv/lilv.h>
 #include <memory>
 #include <vector>
 
 #include "Flags.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 #include "PluginIssue.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class SampleFrame;
@@ -153,7 +153,7 @@ struct VisitablePort : public Base
 
 struct ControlPortBase : public VisitablePort<ControlPortBase, PortBase>
 {
-	//! LMMS models
+	//! COLOSSUS models
 	//! Always up-to-date, except during runs
 	std::unique_ptr<class AutomatableModel> m_connectedModel;
 
@@ -183,17 +183,17 @@ struct Audio : public VisitablePort<Audio, PortBase>
 {
 	Audio(std::size_t bufferSize, bool isSidechain);
 
-	//! Copy buffer passed by LMMS into our ports
+	//! Copy buffer passed by COLOSSUS into our ports
 	//! @param channel channel index into each sample frame
-	void copyBuffersFromCore(const SampleFrame* lmmsBuf,
+	void copyBuffersFromCore(const SampleFrame* colossusBuf,
 		unsigned channel, fpp_t frames);
-	//! Add buffer passed by LMMS into our ports, and halve the result
+	//! Add buffer passed by COLOSSUS into our ports, and halve the result
 	//! @param channel channel index into each sample frame
-	void averageWithBuffersFromCore(const SampleFrame* lmmsBuf,
+	void averageWithBuffersFromCore(const SampleFrame* colossusBuf,
 		unsigned channel, fpp_t frames);
-	//! Copy our ports into buffers passed by LMMS
+	//! Copy our ports into buffers passed by COLOSSUS
 	//! @param channel channel index into each sample frame
-	void copyBuffersToCore(SampleFrame* lmmsBuf,
+	void copyBuffersToCore(SampleFrame* colossusBuf,
 		unsigned channel, fpp_t frames) const;
 
 	bool isSideChain() const { return m_sidechain; }
@@ -207,7 +207,7 @@ private:
 	bool m_sidechain;
 
 	// the only case when data of m_buffer may be referenced:
-	friend struct lmms::ConnectPortVisitor;
+	friend struct colossus::ConnectPortVisitor;
 };
 
 struct AtomSeq : public VisitablePort<AtomSeq, PortBase>
@@ -269,8 +269,8 @@ const Target* dcast(const PortBase* base)
 } // namespace Lv2Ports
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2PORTS_H
+#endif // COLOSSUS_LV2PORTS_H

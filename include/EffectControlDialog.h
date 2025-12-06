@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_GUI_EFFECT_CONTROL_DIALOG_H
-#define LMMS_GUI_EFFECT_CONTROL_DIALOG_H
+#ifndef COLOSSUS_GUI_EFFECT_CONTROL_DIALOG_H
+#define COLOSSUS_GUI_EFFECT_CONTROL_DIALOG_H
 
 #include <QWidget>
 
 #include "ModelView.h"
 
-namespace lmms
+namespace colossus
 {
 
 class EffectControls;
@@ -39,7 +39,7 @@ class EffectControls;
 namespace gui
 {
 
-class LMMS_EXPORT EffectControlDialog : public QWidget, public ModelView
+class COLOSSUS_EXPORT EffectControlDialog : public QWidget, public ModelView
 {
 	Q_OBJECT
 public:
@@ -62,6 +62,6 @@ protected:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_EFFECT_CONTROL_DIALOG_H
+#endif // COLOSSUS_GUI_EFFECT_CONTROL_DIALOG_H

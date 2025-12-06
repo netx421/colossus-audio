@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008 Paul Giblock <drfaygo/at/gmail.com>
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_MIDI_CONTROLLER_H
-#define LMMS_MIDI_CONTROLLER_H
+#ifndef COLOSSUS_MIDI_CONTROLLER_H
+#define COLOSSUS_MIDI_CONTROLLER_H
 
 #include <QWidget>
 
@@ -33,7 +33,7 @@
 #include "MidiPort.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class MidiPort;
@@ -91,6 +91,6 @@ protected:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDI_CONTROLLER_H
+#endif // COLOSSUS_MIDI_CONTROLLER_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2024- Michael Gregorius
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_GUI_TRACK_GRIP_H
-#define LMMS_GUI_TRACK_GRIP_H
+#ifndef COLOSSUS_GUI_TRACK_GRIP_H
+#define COLOSSUS_GUI_TRACK_GRIP_H
 
 #include <QWidget>
 
 
 class QPixmap;
 
-namespace lmms
+namespace colossus
 {
 
 class Track;
@@ -63,6 +63,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_TRACK_GRIP_H
+#endif // COLOSSUS_GUI_TRACK_GRIP_H

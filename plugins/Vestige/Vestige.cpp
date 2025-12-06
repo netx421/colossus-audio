@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -62,7 +62,7 @@
 
 #include "embed.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -71,18 +71,18 @@ extern "C"
 
 Plugin::Descriptor Q_DECL_EXPORT  vestige_plugin_descriptor =
 {
-	LMMS_STRINGIFY( PLUGIN_NAME ),
+	COLOSSUS_STRINGIFY( PLUGIN_NAME ),
 	"VeSTige",
 	QT_TRANSLATE_NOOP( "PluginBrowser",
-			"VST-host for using VST(i)-plugins within LMMS" ),
+			"VST-host for using VST(i)-plugins within COLOSSUS" ),
 	"Tobias Doerffel <tobydox/at/users.sf.net>",
 	0x0100,
 	Plugin::Type::Instrument,
 	new PluginPixmapLoader( "logo" ),
-#if defined(LMMS_BUILD_WIN32)
+#if defined(COLOSSUS_BUILD_WIN32)
 	"dll",
-#elif defined(LMMS_BUILD_LINUX)
-#	if defined(LMMS_HAVE_VST_32) || defined(LMMS_HAVE_VST_64)
+#elif defined(COLOSSUS_BUILD_LINUX)
+#	if defined(COLOSSUS_HAVE_VST_32) || defined(COLOSSUS_HAVE_VST_64)
 		"dll,so",
 #	else
 		"so",
@@ -516,7 +516,7 @@ VestigeInstrumentView::VestigeInstrumentView( Instrument * _instrument,
 							"controls" ) );
 	connect( m_managePluginButton, SIGNAL( clicked() ), this,
 						SLOT( managePlugin() ) );
-	m_managePluginButton->setToolTip(tr("Control VST plugin from LMMS host"));
+	m_managePluginButton->setToolTip(tr("Control VST plugin from COLOSSUS host"));
 
 
 	m_openPresetButton = new PixmapButton( this, "" );
@@ -664,10 +664,10 @@ void VestigeInstrumentView::openPlugin()
 
 	// set filters
 	QStringList types;
-#if defined(LMMS_BUILD_WIN32)
+#if defined(COLOSSUS_BUILD_WIN32)
 	types << tr("VST2 files (*.dll)");
-#elif defined(LMMS_BUILD_LINUX)
-#	if defined(LMMS_HAVE_VST_32) || defined(LMMS_HAVE_VST_64)
+#elif defined(COLOSSUS_BUILD_LINUX)
+#	if defined(COLOSSUS_HAVE_VST_32) || defined(COLOSSUS_HAVE_VST_64)
 		types << tr("All VST files (*.dll *.so)")
 			<< tr("Windows VST2 files (*.dll)");
 #	endif
@@ -1226,7 +1226,7 @@ extern "C"
 {
 
 // necessary for getting instance out of shared lib
-Q_DECL_EXPORT Plugin * lmms_plugin_main( Model *m, void * )
+Q_DECL_EXPORT Plugin * colossus_plugin_main( Model *m, void * )
 {
 	return new VestigeInstrument( static_cast<InstrumentTrack *>( m ) );
 }
@@ -1235,4 +1235,4 @@ Q_DECL_EXPORT Plugin * lmms_plugin_main( Model *m, void * )
 }
 
 
-} // namespace lmms
+} // namespace colossus

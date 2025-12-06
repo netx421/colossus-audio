@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2015 Michael Gregorius <michaelgregorius/at/web[dot]de>
  *
- * This file is part of LMMS - http://lmms.io
+ * This file is part of COLOSSUS - http://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -28,13 +28,13 @@
 
 #include "EffectControlDialog.h"
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
 
 class QGridLayout;
 class QScrollArea;
 
-namespace lmms
+namespace colossus
 {
 
 class LadspaControls;
@@ -86,6 +86,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

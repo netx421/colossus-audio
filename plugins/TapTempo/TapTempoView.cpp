@@ -5,7 +5,7 @@
  * Copyright (c) 2022 saker <sakertooth@gmail.com>
  *
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -39,7 +39,7 @@
 #include "Song.h"
 #include "TapTempo.h"
 
-namespace lmms::gui {
+namespace colossus::gui {
 TapTempoView::TapTempoView(TapTempo* plugin)
 	: ToolPluginView(plugin)
 	, m_plugin(plugin)
@@ -164,4 +164,4 @@ void TapTempoView::closeEvent(QCloseEvent*)
 	updateLabels();
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

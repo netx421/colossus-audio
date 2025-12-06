@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008 Csaba Hruska <csaba.hruska/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_AUDIO_PORTAUDIO_H
-#define LMMS_AUDIO_PORTAUDIO_H
+#ifndef COLOSSUS_AUDIO_PORTAUDIO_H
+#define COLOSSUS_AUDIO_PORTAUDIO_H
 
 #include <QObject>
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 #include "ComboBoxModel.h"
 
-#ifdef LMMS_HAVE_PORTAUDIO
+#ifdef COLOSSUS_HAVE_PORTAUDIO
 
 #   include <portaudio.h>
 
@@ -46,7 +46,7 @@
 #endif
 
 
-namespace lmms
+namespace colossus
 {
 
 class AudioPortAudioSetupUtil : public QObject
@@ -63,7 +63,7 @@ public:
 };
 
 
-#ifdef LMMS_HAVE_PORTAUDIO
+#ifdef COLOSSUS_HAVE_PORTAUDIO
 
 
 namespace gui
@@ -153,8 +153,8 @@ private:
 
 } ;
 
-#endif // LMMS_HAVE_PORTAUDIO
+#endif // COLOSSUS_HAVE_PORTAUDIO
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_PORTAUDIO_H
+#endif // COLOSSUS_AUDIO_PORTAUDIO_H

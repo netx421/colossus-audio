@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -35,7 +35,7 @@
 #include "LcdSpinBox.h"
 #include "MidiClient.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -189,4 +189,4 @@ void InstrumentMidiIOView::modelChanged()
 }
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui

@@ -1,10 +1,10 @@
 /*
- * RingBuffer.h - an effective and flexible implementation of a ringbuffer for LMMS
+ * RingBuffer.h - an effective and flexible implementation of a ringbuffer for COLOSSUS
  *
  * Copyright (c) 2014 Vesa Kivimäki
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,23 +23,23 @@
  *
  */
 
-#ifndef LMMS_RING_BUFFER_H
-#define LMMS_RING_BUFFER_H
+#ifndef COLOSSUS_RING_BUFFER_H
+#define COLOSSUS_RING_BUFFER_H
 
 #include <cmath>
 #include <QObject>
-#include "LmmsTypes.h"
-#include "lmms_export.h"
+#include "ColossusTypes.h"
+#include "colossus_export.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class SampleFrame;
 
-/** \brief A basic LMMS ring buffer for single-thread use. For thread and realtime safe alternative see LocklessRingBuffer.
+/** \brief A basic COLOSSUS ring buffer for single-thread use. For thread and realtime safe alternative see LocklessRingBuffer.
 */
-class LMMS_EXPORT RingBuffer : public QObject
+class COLOSSUS_EXPORT RingBuffer : public QObject
 {
 	Q_OBJECT
 public:
@@ -222,6 +222,6 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_RING_BUFFER_H
+#endif // COLOSSUS_RING_BUFFER_H

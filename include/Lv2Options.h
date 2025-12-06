@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020-2020 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_LV2_OPTIONS_H
-#define LMMS_LV2_OPTIONS_H
+#ifndef COLOSSUS_LV2_OPTIONS_H
+#define COLOSSUS_LV2_OPTIONS_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <cstdint>
 #include <lv2/options/options.h>
@@ -41,7 +41,7 @@
 #include "Lv2Manager.h"
 #include "Lv2UridCache.h"
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -61,7 +61,7 @@ namespace lmms
 class Lv2Options
 {
 public:
-	//! Return if an option is supported by LMMS
+	//! Return if an option is supported by COLOSSUS
 	static bool isOptionSupported(LV2_URID key);
 	//! Mark option as supported
 	static void supportOption(LV2_URID key);
@@ -105,8 +105,8 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_OPTIONS_H
+#endif // COLOSSUS_LV2_OPTIONS_H

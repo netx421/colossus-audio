@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Lukas W <lukaswhl/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,18 +22,18 @@
  *
  */
 
-#ifndef LMMS_GUI_GUI_APPLICATION_H
-#define LMMS_GUI_GUI_APPLICATION_H
+#ifndef COLOSSUS_GUI_GUI_APPLICATION_H
+#define COLOSSUS_GUI_GUI_APPLICATION_H
 
 #include <QObject>
 
-#include "lmms_export.h"
-#include "lmmsconfig.h"
+#include "colossus_export.h"
+#include "colossusconfig.h"
 
 class QLabel;
 class QSocketNotifier;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class AutomationEditorWindow;
@@ -46,7 +46,7 @@ class PianoRollWindow;
 class ProjectNotes;
 class SongEditorWindow;
 
-class LMMS_EXPORT GuiApplication : public QObject
+class COLOSSUS_EXPORT GuiApplication : public QObject
 {
 	Q_OBJECT;
 public:
@@ -56,7 +56,7 @@ public:
 	static GuiApplication* instance();
 	static void sigintHandler(int);
 	static bool isWayland();
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 	static QFont getWin32SystemFont();
 #endif
 
@@ -99,8 +99,8 @@ private:
 };
 
 // Short-hand function
-LMMS_EXPORT GuiApplication* getGUI();
+COLOSSUS_EXPORT GuiApplication* getGUI();
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_GUI_APPLICATION_H
+#endif // COLOSSUS_GUI_GUI_APPLICATION_H

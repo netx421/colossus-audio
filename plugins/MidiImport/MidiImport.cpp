@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -54,7 +54,7 @@ namespace
 	constexpr std::int32_t makeID(const char c[4]) { return c[0] | (c[1] << 8) | (c[2] << 16) | (c[3] << 24); }
 }
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -63,9 +63,9 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT midiimport_plugin_descriptor =
 {
-	LMMS_STRINGIFY(PLUGIN_NAME),
+	COLOSSUS_STRINGIFY(PLUGIN_NAME),
 	"MIDI Import",
-	QT_TRANSLATE_NOOP("PluginBrowser", "Filter for importing MIDI-files into LMMS"),
+	QT_TRANSLATE_NOOP("PluginBrowser", "Filter for importing MIDI-files into COLOSSUS"),
 	"Tobias Doerffel <tobydox/at/users/dot/sf/dot/net>",
 	0x0100,
 	Plugin::Type::ImportFilter,
@@ -74,7 +74,7 @@ Plugin::Descriptor PLUGIN_EXPORT midiimport_plugin_descriptor =
 	nullptr,
 };
 
-PLUGIN_EXPORT Plugin* lmms_plugin_main(Model*, void* data)
+PLUGIN_EXPORT Plugin* colossus_plugin_main(Model*, void* data)
 {
 	return new MidiImport(QString::fromUtf8(static_cast<const char*>(data)));
 }
@@ -91,7 +91,7 @@ bool MidiImport::tryImport(TrackContainer* tc)
 {
 	if (!openFile()) { return false; }
 
-#ifdef LMMS_HAVE_FLUIDSYNTH
+#ifdef COLOSSUS_HAVE_FLUIDSYNTH
 	if (gui::getGUI() != nullptr && ConfigManager::inst()->sf2File().isEmpty())
 	{
 		QMessageBox::information(gui::getGUI()->mainWindow(),
@@ -108,7 +108,7 @@ bool MidiImport::tryImport(TrackContainer* tc)
 	{
 		QMessageBox::information(gui::getGUI()->mainWindow(),
 			tr("Setup incomplete"),
-			tr("You did not compile LMMS with support for "
+			tr("You did not compile COLOSSUS with support for "
 				"SoundFont2 player, which is used to add default "
 				"sound to imported MIDI files. "
 				"Therefore no sound will be played back after "
@@ -146,7 +146,7 @@ public:
 	{
 		if (!at)
 		{
-			// Keep LMMS responsive, for now the import runs
+			// Keep COLOSSUS responsive, for now the import runs
 			// in the main thread. This should probably be
 			// removed if that ever changes.
 			qApp->processEvents();
@@ -198,11 +198,11 @@ public:
 	smfMidiChannel* create(TrackContainer* tc, QString tn)
 	{
 		if (!it) {
-			// Keep LMMS responsive
+			// Keep COLOSSUS responsive
 			qApp->processEvents();
 			it = dynamic_cast<InstrumentTrack*>(Track::create(Track::Type::Instrument, tc));
 
-#ifdef LMMS_HAVE_FLUIDSYNTH
+#ifdef COLOSSUS_HAVE_FLUIDSYNTH
 			it_inst = it->loadInstrument("sf2player");
 
 			if (it_inst)
@@ -412,7 +412,7 @@ bool MidiImport::readSMF(TrackContainer* tc)
 					ticks < 1 ? 1 : ticks,
 					noteEvt->get_start_time() * ticksPerBeat,
 					noteEvt->get_identifier(),
-					// Map from MIDI velocity to LMMS volume
+					// Map from MIDI velocity to COLOSSUS volume
 					noteEvt->get_loud() * (200.f / 127.f)
 				);
 				ch->addNote(n);
@@ -588,4 +588,4 @@ void MidiImport::error()
 }
 
 
-} // namespace lmms
+} // namespace colossus

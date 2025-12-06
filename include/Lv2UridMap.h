@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019 Johannes Lorenz <j.git$$$lorenz-ho.me, $$$=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_LV2_URID_MAP_H
-#define LMMS_LV2_URID_MAP_H
+#ifndef COLOSSUS_LV2_URID_MAP_H
+#define COLOSSUS_LV2_URID_MAP_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <lv2/urid/urid.h>
 #include <mutex> // TODO: use semaphore, even though this is not realtime critical
@@ -36,7 +36,7 @@
 #include <vector>
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -70,8 +70,8 @@ public:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_URID_MAP_H
+#endif // COLOSSUS_LV2_URID_MAP_H

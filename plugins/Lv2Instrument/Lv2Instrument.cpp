@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2018-2023 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -40,7 +40,7 @@
 #include "plugin_export.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -49,10 +49,10 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT lv2instrument_plugin_descriptor =
 {
-	LMMS_STRINGIFY(PLUGIN_NAME),
+	COLOSSUS_STRINGIFY(PLUGIN_NAME),
 	"LV2",
 	QT_TRANSLATE_NOOP("PluginBrowser",
-		"plugin for using arbitrary LV2 instruments inside LMMS."),
+		"plugin for using arbitrary LV2 instruments inside COLOSSUS."),
 	"Johannes Lorenz <jlsf2013$$$users.sourceforge.net, $$$=@>",
 	0x0100,
 	Plugin::Type::Instrument,
@@ -187,14 +187,14 @@ void Lv2Instrument::playNote(NotePlayHandle *nph, SampleFrame*)
 
 void Lv2Instrument::play(SampleFrame* buf)
 {
-	copyModelsFromLmms();
+	copyModelsFromColossus();
 
 	fpp_t fpp = Engine::audioEngine()->framesPerPeriod();
 
 	run(fpp);
 
-	copyModelsToLmms();
-	copyBuffersToLmms(buf, fpp);
+	copyModelsToColossus();
+	copyBuffersToColossus(buf, fpp);
 }
 
 
@@ -210,7 +210,7 @@ gui::PluginView* Lv2Instrument::instantiateView(QWidget *parent)
 
 void Lv2Instrument::updatePitchRange()
 {
-	qDebug() << "Lmms: Cannot update pitch range for lv2 plugin:"
+	qDebug() << "Colossus: Cannot update pitch range for lv2 plugin:"
 				"not implemented yet";
 }
 
@@ -316,7 +316,7 @@ extern "C"
 {
 
 // necessary for getting instance out of shared lib
-PLUGIN_EXPORT Plugin *lmms_plugin_main(Model *_parent, void *_data)
+PLUGIN_EXPORT Plugin *colossus_plugin_main(Model *_parent, void *_data)
 {
 	using KeyType = Plugin::Descriptor::SubPluginFeatures::Key;
 	try {
@@ -330,4 +330,4 @@ PLUGIN_EXPORT Plugin *lmms_plugin_main(Model *_parent, void *_data)
 }
 
 
-} // namespace lmms
+} // namespace colossus

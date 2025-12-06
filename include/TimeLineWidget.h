@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_TIMELINE_WIDGET_H
-#define LMMS_GUI_TIMELINE_WIDGET_H
+#ifndef COLOSSUS_GUI_TIMELINE_WIDGET_H
+#define COLOSSUS_GUI_TIMELINE_WIDGET_H
 
 #include <array>
 
@@ -36,13 +36,13 @@
 
 class QToolBar;
 
-namespace lmms {
+namespace colossus {
 
 class Timeline;
 
-} // namespace lmms
+} // namespace colossus
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class TextFloat;
@@ -160,7 +160,7 @@ public:
 	static AutoScrollState defaultAutoScrollState();
 
 signals:
-	void positionChanged(const lmms::TimePos& postion);
+	void positionChanged(const colossus::TimePos& postion);
 	void regionSelectedFromPixels( int, int );
 	void selectionFinished();
 
@@ -238,6 +238,6 @@ private:
 	Action m_action = Action::NoAction;
 };
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_TIMELINE_WIDGET_H
+#endif // COLOSSUS_GUI_TIMELINE_WIDGET_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -33,7 +33,7 @@
 #include "SampleTrack.h"
 #include "Song.h"
 
-namespace lmms
+namespace colossus
 {
 
 SampleClip::SampleClip(Track* _track, Sample sample, bool isPlaying)
@@ -47,7 +47,7 @@ SampleClip::SampleClip(Track* _track, Sample sample, bool isPlaying)
 
 	// we need to receive bpm-change-events, because then we have to
 	// change length of this Clip
-	connect( Engine::getSong(), SIGNAL(tempoChanged(lmms::bpm_t)),
+	connect( Engine::getSong(), SIGNAL(tempoChanged(colossus::bpm_t)),
 					this, SLOT(updateLength()), Qt::DirectConnection );
 	connect( Engine::getSong(), SIGNAL(timeSignatureChanged(int,int)),
 					this, SLOT(updateLength()));
@@ -85,7 +85,7 @@ SampleClip::SampleClip(const SampleClip& orig) :
 
 	// we need to receive bpm-change-events, because then we have to
 	// change length of this Clip
-	connect( Engine::getSong(), SIGNAL(tempoChanged(lmms::bpm_t)),
+	connect( Engine::getSong(), SIGNAL(tempoChanged(colossus::bpm_t)),
 					this, SLOT(updateLength()), Qt::DirectConnection );
 	connect( Engine::getSong(), SIGNAL(timeSignatureChanged(int,int)),
 					this, SLOT(updateLength()));
@@ -350,4 +350,4 @@ gui::ClipView * SampleClip::createView( gui::TrackView * _tv )
 }
 
 
-} // namespace lmms
+} // namespace colossus

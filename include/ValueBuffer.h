@@ -4,7 +4,7 @@
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,18 +23,18 @@
  *
  */
 
-#ifndef LMMS_VALUE_BUFFER_H
-#define LMMS_VALUE_BUFFER_H
+#ifndef COLOSSUS_VALUE_BUFFER_H
+#define COLOSSUS_VALUE_BUFFER_H
 
 #include <vector>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
-namespace lmms
+namespace colossus
 {
 
 
-class LMMS_EXPORT ValueBuffer : public std::vector<float>
+class COLOSSUS_EXPORT ValueBuffer : public std::vector<float>
 {
 public:
 	ValueBuffer() = default;
@@ -53,6 +53,6 @@ public:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_VALUE_BUFFER_H
+#endif // COLOSSUS_VALUE_BUFFER_H

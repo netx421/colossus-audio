@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,10 +24,10 @@
 
 #include "MidiWinMM.h"
 
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -303,6 +303,6 @@ void MidiWinMM::openDevices()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_BUILD_WIN32
+#endif // COLOSSUS_BUILD_WIN32

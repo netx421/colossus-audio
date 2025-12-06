@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2020 Ian Caio <iancaio_dev/at/hotmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,10 +23,10 @@
  *
  */
 
-#ifndef LMMS_AUTOMATION_NODE_H
-#define LMMS_AUTOMATION_NODE_H
+#ifndef COLOSSUS_AUTOMATION_NODE_H
+#define COLOSSUS_AUTOMATION_NODE_H
 
-namespace lmms
+namespace colossus
 {
 
 class AutomationClip;
@@ -175,6 +175,6 @@ private:
 	bool m_lockedTangents;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUTOMATION_NODE_H
+#endif // COLOSSUS_AUTOMATION_NODE_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2025 saker <sakertooth@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,7 +24,7 @@
 
 #include "Sample.h"
 
-namespace lmms {
+namespace colossus {
 
 Sample::Sample(const QString& audioFile)
 	: m_buffer(std::make_shared<SampleBuffer>(audioFile))
@@ -206,4 +206,4 @@ void Sample::setAllPointFrames(int startFrame, int endFrame, int loopStartFrame,
 	setLoopEndFrame(loopEndFrame);
 }
 
-} // namespace lmms
+} // namespace colossus

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2006-2008 Javier Serrano Polo <jasp00/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_GUI_AUTOMATABLE_SLIDER_H
-#define LMMS_GUI_AUTOMATABLE_SLIDER_H
+#ifndef COLOSSUS_GUI_AUTOMATABLE_SLIDER_H
+#define COLOSSUS_GUI_AUTOMATABLE_SLIDER_H
 
 #include <QSlider>
 
 #include "AutomatableModelView.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class AutomatableSlider : public QSlider, public IntModelView
@@ -74,6 +74,6 @@ private slots:
 
 using sliderModel = IntModel;
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_AUTOMATABLE_SLIDER_H
+#endif // COLOSSUS_GUI_AUTOMATABLE_SLIDER_H

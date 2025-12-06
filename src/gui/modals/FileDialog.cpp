@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Lukas W <lukaswhl/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -32,7 +32,7 @@
 #include "ConfigManager.h"
 #include "FileDialog.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -43,7 +43,7 @@ FileDialog::FileDialog( QWidget *parent, const QString &caption,
 	setOption( QFileDialog::DontUseCustomDirectoryIcons );
 	setOption( QFileDialog::DontUseNativeDialog );
 
-#ifdef LMMS_BUILD_LINUX
+#ifdef COLOSSUS_BUILD_LINUX
 	QList<QUrl> urls;
 #else
 	QList<QUrl> urls = sidebarUrls();
@@ -77,13 +77,13 @@ FileDialog::FileDialog( QWidget *parent, const QString &caption,
 	
 	// Add `/Volumes` directory on OS X systems, this allows the user to browse
 	// external disk drives.
-#ifdef LMMS_BUILD_APPLE
+#ifdef COLOSSUS_BUILD_APPLE
 	QDir volumesDir( QDir("/Volumes") );
 	if ( volumesDir.exists() )
 		urls << QUrl::fromLocalFile( volumesDir.absolutePath() );
 #endif
 
-#ifdef LMMS_BUILD_LINUX
+#ifdef COLOSSUS_BUILD_LINUX
 
 	// FileSystem types : https://www.javatpoint.com/linux-file-system
 	QStringList usableFileSystems = {"ext", "ext2", "ext3", "ext4", "jfs", "reiserfs", "ntfs3", "fuse.sshfs", "fuseblk"};
@@ -143,4 +143,4 @@ void FileDialog::clearSelection()
 }
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui

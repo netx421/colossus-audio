@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2022 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_GUI_TEMPLATES_MENU_H
-#define LMMS_GUI_TEMPLATES_MENU_H
+#ifndef COLOSSUS_GUI_TEMPLATES_MENU_H
+#define COLOSSUS_GUI_TEMPLATES_MENU_H
 
 #include <QDir>
 #include <QMenu>
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -48,6 +48,6 @@ private slots:
 };
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_TEMPLATES_MENU_H
+#endif // COLOSSUS_GUI_TEMPLATES_MENU_H

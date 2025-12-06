@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 saker <sakertooth@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_GUI_SAMPLE_LOADER_H
-#define LMMS_GUI_SAMPLE_LOADER_H
+#ifndef COLOSSUS_GUI_SAMPLE_LOADER_H
+#define COLOSSUS_GUI_SAMPLE_LOADER_H
 
 #include <QString>
 #include <memory>
 
 #include "SampleBuffer.h"
-#include "lmms_export.h"
+#include "colossus_export.h"
 
-namespace lmms::gui {
-class LMMS_EXPORT SampleLoader
+namespace colossus::gui {
+class COLOSSUS_EXPORT SampleLoader
 {
 public:
 	static QString openAudioFile(const QString& previousFile = "");
@@ -43,6 +43,6 @@ public:
 private:
 	static void displayError(const QString& message);
 };
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_SAMPLE_LOADER_H
+#endif // COLOSSUS_GUI_SAMPLE_LOADER_H

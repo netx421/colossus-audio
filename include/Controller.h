@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2008-2009 Paul Giblock <pgllama/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,16 +23,16 @@
  *
  */
 
-#ifndef LMMS_CONTROLLER_H
-#define LMMS_CONTROLLER_H
+#ifndef COLOSSUS_CONTROLLER_H
+#define COLOSSUS_CONTROLLER_H
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 #include "Engine.h"
 #include "Model.h"
 #include "JournallingObject.h"
 #include "ValueBuffer.h"
 
-namespace lmms
+namespace colossus
 {
 
 class Controller;
@@ -47,7 +47,7 @@ class ControllerDialog;
 
 using ControllerVector = std::vector<Controller*>;
 
-class LMMS_EXPORT Controller : public Model, public JournallingObject
+class COLOSSUS_EXPORT Controller : public Model, public JournallingObject
 {
 	Q_OBJECT
 public:
@@ -180,6 +180,6 @@ signals:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_CONTROLLER_H
+#endif // COLOSSUS_CONTROLLER_H

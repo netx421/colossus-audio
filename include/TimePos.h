@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,18 +23,18 @@
  *
  */
 
-#ifndef LMMS_TIME_POS_H
-#define LMMS_TIME_POS_H
+#ifndef COLOSSUS_TIME_POS_H
+#define COLOSSUS_TIME_POS_H
 
 #include <algorithm>
 #include <cassert>
-#include "lmms_export.h"
-#include "LmmsTypes.h"
+#include "colossus_export.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
-// note: a bar was erroneously called "tact" in older versions of LMMS
+// note: a bar was erroneously called "tact" in older versions of COLOSSUS
 const int DefaultTicksPerBar = 192;
 const int DefaultStepsPerBar = 16;
 const int DefaultBeatsPerBar = DefaultTicksPerBar / DefaultStepsPerBar;
@@ -48,7 +48,7 @@ class MeterModel;
 
 	Example: 6/8 means 6 beats in a bar with each beat having a duration of one 8th-note.
 */
-class LMMS_EXPORT TimeSig
+class COLOSSUS_EXPORT TimeSig
 {
 public:
 	TimeSig( int num, int denom );
@@ -64,7 +64,7 @@ private:
 /**
 	Represents a position in time or length of a note or event, in ticks, beats, and bars
 */
-class LMMS_EXPORT TimePos
+class COLOSSUS_EXPORT TimePos
 {
 public:
 	TimePos( const bar_t bar, const tick_t ticks );
@@ -146,6 +146,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_TIME_POS_H
+#endif // COLOSSUS_TIME_POS_H

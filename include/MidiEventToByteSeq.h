@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020-2020 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,16 +22,16 @@
  *
  */
 
-#ifndef LMMS_MIDIEVENTTOBYTESEQ_H
-#define LMMS_MIDIEVENTTOBYTESEQ_H
+#ifndef COLOSSUS_MIDIEVENTTOBYTESEQ_H
+#define COLOSSUS_MIDIEVENTTOBYTESEQ_H
 
 #include <cstddef>
 #include <cstdint>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 /**
@@ -45,10 +45,10 @@ namespace lmms
 	@return Used size of the target buffer, or 0 if the MidiEvent could not
 		be converted.
 */
-std::size_t LMMS_EXPORT writeToByteSeq( const class MidiEvent& ev,
+std::size_t COLOSSUS_EXPORT writeToByteSeq( const class MidiEvent& ev,
 										uint8_t* data, std::size_t bufsize );
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDIEVENTTOBYTESEQ_H
+#endif // COLOSSUS_MIDIEVENTTOBYTESEQ_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2006-2015 Andreas Brandmaier <andy/at/brandmaier/dot/de>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_ORGANIC_H
-#define LMMS_ORGANIC_H
+#ifndef COLOSSUS_ORGANIC_H
+#define COLOSSUS_ORGANIC_H
 
 #include <QString>
 
@@ -32,7 +32,7 @@
 #include "AutomatableModel.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -231,6 +231,6 @@ protected slots:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_ORGANIC_H
+#endif // COLOSSUS_ORGANIC_H

@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2008 Paul Giblock <pgib/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * Lb302FilterIIR2 is based on the gsyn filter code by Andy Sloane.
  *
@@ -37,7 +37,7 @@
 #include "NotePlayHandle.h"
 #include <QMutex>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -292,6 +292,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif // LB302_H

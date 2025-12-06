@@ -4,7 +4,7 @@
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  * Copyright (c) 2006-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -25,12 +25,12 @@
 
 
 #include "WaveShaper.h"
-#include "lmms_math.h"
+#include "colossus_math.h"
 #include "embed.h"
 
 #include "plugin_export.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -39,14 +39,14 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT waveshaper_plugin_descriptor =
 {
-	LMMS_STRINGIFY( PLUGIN_NAME ),
+	COLOSSUS_STRINGIFY( PLUGIN_NAME ),
 	"Waveshaper Effect",
 	QT_TRANSLATE_NOOP( "PluginBrowser",
 				"plugin for waveshaping" ),
 	"Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>",
 	0x0100,
 	Plugin::Type::Effect,
-	new PixmapLoader("lmms-plugin-logo"),
+	new PixmapLoader("colossus-plugin-logo"),
 	nullptr,
 	nullptr,
 } ;
@@ -146,7 +146,7 @@ extern "C"
 {
 
 // necessary for getting instance out of shared lib
-PLUGIN_EXPORT Plugin * lmms_plugin_main( Model * _parent, void * _data )
+PLUGIN_EXPORT Plugin * colossus_plugin_main( Model * _parent, void * _data )
 {
 	return( new WaveShaperEffect( _parent,
 		static_cast<const Plugin::Descriptor::SubPluginFeatures::Key *>(
@@ -156,4 +156,4 @@ PLUGIN_EXPORT Plugin * lmms_plugin_main( Model * _parent, void * _data )
 }
 
 
-} // namespace lmms
+} // namespace colossus

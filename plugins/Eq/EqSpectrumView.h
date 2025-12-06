@@ -2,7 +2,7 @@
 *
 * Copyright (c) 2014 David French <dave/dot/french3/at/googlemail/dot/com>
 *
-* This file is part of LMMS - https://lmms.io
+* This file is part of COLOSSUS - https://colossus.io
 *
 * This program is free software; you can redistribute it and/or
 * modify it under the terms of the GNU General Public
@@ -27,9 +27,9 @@
 #include <QWidget>
 
 #include "fft_helpers.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 class SampleFrame;
@@ -103,6 +103,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif // EQSPECTRUMVIEW_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,28 +22,28 @@
  *
  */
 
-#ifndef LMMS_PLAY_HANDLE_H
-#define LMMS_PLAY_HANDLE_H
+#ifndef COLOSSUS_PLAY_HANDLE_H
+#define COLOSSUS_PLAY_HANDLE_H
 
 #include <QList>
 #include <QMutex>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 #include "Flags.h"
 #include "ThreadableJob.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
 class QThread;
 
-namespace lmms
+namespace colossus
 {
 
 class Track;
 class AudioBusHandle;
 class SampleFrame;
 
-class LMMS_EXPORT PlayHandle : public ThreadableJob
+class COLOSSUS_EXPORT PlayHandle : public ThreadableJob
 {
 public:
 	enum class Type
@@ -162,8 +162,8 @@ private:
 using PlayHandleList = QList<PlayHandle*>;
 using ConstPlayHandleList = QList<const PlayHandle*>;
 
-LMMS_DECLARE_OPERATORS_FOR_FLAGS(PlayHandle::Type)
+COLOSSUS_DECLARE_OPERATORS_FOR_FLAGS(PlayHandle::Type)
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_PLAY_HANDLE_H
+#endif // COLOSSUS_PLAY_HANDLE_H

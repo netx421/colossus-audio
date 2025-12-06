@@ -1,9 +1,9 @@
 /*
- * MixerView.h - effect-mixer-view for LMMS
+ * MixerView.h - effect-mixer-view for COLOSSUS
  *
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_MIXER_VIEW_H
-#define LMMS_GUI_MIXER_VIEW_H
+#ifndef COLOSSUS_GUI_MIXER_VIEW_H
+#define COLOSSUS_GUI_MIXER_VIEW_H
 
 #include <QWidget>
 
@@ -37,14 +37,14 @@ class QHBoxLayout;
 class QStackedLayout;
 class QScrollArea;
 
-namespace lmms
+namespace colossus
 {
 	class Mixer;
 }
 
-namespace lmms::gui
+namespace colossus::gui
 {
-class LMMS_EXPORT MixerView : public QWidget, public ModelView,
+class COLOSSUS_EXPORT MixerView : public QWidget, public ModelView,
 					public SerializingObjectHook
 {
 	Q_OBJECT
@@ -130,6 +130,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_MIXER_VIEW_H
+#endif // COLOSSUS_GUI_MIXER_VIEW_H

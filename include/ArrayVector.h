@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 Dominic Clark
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_ARRAY_VECTOR_H
-#define LMMS_ARRAY_VECTOR_H
+#ifndef COLOSSUS_ARRAY_VECTOR_H
+#define COLOSSUS_ARRAY_VECTOR_H
 
 #include <algorithm>
 #include <cassert>
@@ -35,7 +35,7 @@
 #include <utility>
 #include <type_traits>
 
-namespace lmms {
+namespace colossus {
 
 namespace detail {
 
@@ -383,6 +383,6 @@ private:
 	size_type m_size = 0;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_ARRAY_VECTOR_H
+#endif // COLOSSUS_ARRAY_VECTOR_H

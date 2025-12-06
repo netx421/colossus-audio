@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_AUDIO_DUMMY_H
-#define LMMS_AUDIO_DUMMY_H
+#ifndef COLOSSUS_AUDIO_DUMMY_H
+#define COLOSSUS_AUDIO_DUMMY_H
 
 #include "AudioDevice.h"
 #include "AudioDeviceSetupWidget.h"
 #include "AudioEngine.h"
 #include "MicroTimer.h"
 
-namespace lmms
+namespace colossus
 {
 
 class AudioDummy : public QThread, public AudioDevice
@@ -114,6 +114,6 @@ private:
 
 } ;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_DUMMY_H
+#endif // COLOSSUS_AUDIO_DUMMY_H

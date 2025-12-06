@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -57,7 +57,7 @@
 #include "PeakController.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 tick_t TimePos::s_ticksPerBar = DefaultTicksPerBar;
@@ -115,7 +115,7 @@ Song::Song() :
 /*	connect( &m_masterPitchModel, SIGNAL(dataChanged()),
 			this, SLOT(masterPitchChanged()));*/
 
-	qRegisterMetaType<lmms::Note>( "lmms::Note" );
+	qRegisterMetaType<colossus::Note>( "colossus::Note" );
 	setType( Type::Song );
 
 	for (auto& scale : m_scales) {scale = std::make_shared<Scale>();}
@@ -1088,7 +1088,7 @@ void Song::loadProject( const QString & fileName )
 
 	getTimeline(PlayMode::Song).setLoopEnabled(false);
 
-	//Backward compatibility for LMMS <= 0.4.15
+	//Backward compatibility for COLOSSUS <= 0.4.15
 	PeakController::initGetControllerBySetting();
 
 	// Load mixer first to be able to set the correct range for mixer channels
@@ -1207,7 +1207,7 @@ void Song::loadProject( const QString & fileName )
 	{
 		if ( getGUI() != nullptr )
 		{
-			QMessageBox::warning( nullptr, tr("LMMS Error report"), errorSummary(),
+			QMessageBox::warning( nullptr, tr("COLOSSUS Error report"), errorSummary(),
 							QMessageBox::Ok );
 		}
 		else
@@ -1553,4 +1553,4 @@ void Song::setKeymap(unsigned int index, std::shared_ptr<Keymap> newMap)
 	emit keymapListChanged(index);
 	Engine::audioEngine()->doneChangeInModel();
 }
-} // namespace lmms
+} // namespace colossus

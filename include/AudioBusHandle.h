@@ -4,7 +4,7 @@
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2025 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_AUDIO_BUS_HANDLE_H
-#define LMMS_AUDIO_BUS_HANDLE_H
+#ifndef COLOSSUS_AUDIO_BUS_HANDLE_H
+#define COLOSSUS_AUDIO_BUS_HANDLE_H
 
 #include <memory>
 #include <QString>
@@ -32,7 +32,7 @@
 
 #include "PlayHandle.h"
 
-namespace lmms
+namespace colossus
 {
 
 class EffectChain;
@@ -105,6 +105,6 @@ private:
 	friend class AudioEngineWorkerThread;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_BUS_HANDLE_H
+#endif // COLOSSUS_AUDIO_BUS_HANDLE_H

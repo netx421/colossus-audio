@@ -5,7 +5,7 @@
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2008 Andrew Kelley <superjoe30/at/gmail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -59,7 +59,7 @@
 #include "FontHelper.h"
 #include "InstrumentTrack.h"
 #include "KeyboardShortcuts.h"
-#include "lmms_math.h"
+#include "colossus_math.h"
 #include "MainWindow.h"
 #include "MidiClip.h"
 #include "PatternStore.h"
@@ -73,7 +73,7 @@
 #include "FileDialog.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -281,23 +281,23 @@ PianoRoll::PianoRoll() :
 		m_currentPosition, Song::PlayMode::MidiClip, this
 	);
 	connect(this, &PianoRoll::positionChanged, m_timeLine, &TimeLineWidget::updatePosition);
-	connect( m_timeLine, SIGNAL( positionChanged( const lmms::TimePos& ) ),
-			this, SLOT( updatePosition( const lmms::TimePos& ) ) );
+	connect( m_timeLine, SIGNAL( positionChanged( const colossus::TimePos& ) ),
+			this, SLOT( updatePosition( const colossus::TimePos& ) ) );
 
 	// white position line follows timeline marker
 	m_positionLine = new PositionLine(this, Song::PlayMode::MidiClip);
 
 	//update timeline when in step-recording mode
-	connect( &m_stepRecorderWidget, SIGNAL( positionChanged( const lmms::TimePos& ) ),
-			this, SLOT( updatePositionStepRecording( const lmms::TimePos& ) ) );
+	connect( &m_stepRecorderWidget, SIGNAL( positionChanged( const colossus::TimePos& ) ),
+			this, SLOT( updatePositionStepRecording( const colossus::TimePos& ) ) );
 
 	// update timeline when in record-accompany mode
 	connect(m_timeLine, &TimeLineWidget::positionChanged, this, &PianoRoll::updatePositionAccompany);
 	// TODO
 /*	connect( engine::getSong()->getPlayPos( Song::PlayMode::Pattern ).m_timeLine,
-				SIGNAL( positionChanged( const lmms::TimePos& ) ),
+				SIGNAL( positionChanged( const colossus::TimePos& ) ),
 			this,
-			SLOT( updatePositionAccompany( const lmms::TimePos& ) ) );*/
+			SLOT( updatePositionAccompany( const colossus::TimePos& ) ) );*/
 
 	removeSelection();
 
@@ -893,10 +893,10 @@ void PianoRoll::setCurrentMidiClip( MidiClip* newMidiClip )
 	resizeEvent( nullptr );
 
 	// make sure to always get informed about the MIDI clip being destroyed
-	connect( m_midiClip, SIGNAL(destroyedMidiClip(lmms::MidiClip*)), this, SLOT(hideMidiClip(lmms::MidiClip*)));
+	connect( m_midiClip, SIGNAL(destroyedMidiClip(colossus::MidiClip*)), this, SLOT(hideMidiClip(colossus::MidiClip*)));
 
-	connect( m_midiClip->instrumentTrack(), SIGNAL( midiNoteOn( const lmms::Note& ) ), this, SLOT( startRecordNote( const lmms::Note& ) ) );
-	connect( m_midiClip->instrumentTrack(), SIGNAL( midiNoteOff( const lmms::Note& ) ), this, SLOT( finishRecordNote( const lmms::Note& ) ) );
+	connect( m_midiClip->instrumentTrack(), SIGNAL( midiNoteOn( const colossus::Note& ) ), this, SLOT( startRecordNote( const colossus::Note& ) ) );
+	connect( m_midiClip->instrumentTrack(), SIGNAL( midiNoteOff( const colossus::Note& ) ), this, SLOT( finishRecordNote( const colossus::Note& ) ) );
 	connect( m_midiClip, SIGNAL(dataChanged()), this, SLOT(update()));
 	connect( m_midiClip->instrumentTrack()->pianoModel(), SIGNAL(dataChanged()), this, SLOT(update()));
 
@@ -5616,4 +5616,4 @@ void PianoRollWindow::updateStepRecordingIcon()
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus

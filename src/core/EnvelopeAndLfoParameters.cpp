@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -34,7 +34,7 @@
 #include "SampleLoader.h"
 #include "Song.h"
 
-namespace lmms
+namespace colossus
 {
 
 // how long should be each envelope-segment maximal (e.g. attack)?
@@ -544,4 +544,4 @@ void EnvelopeAndLfoParameters::updateSampleVars()
 
 
 
-} // namespace lmms
+} // namespace colossus

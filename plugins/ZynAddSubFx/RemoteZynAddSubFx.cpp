@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,8 +24,8 @@
 
 #include "RemoteZynAddSubFx.h"
 
-#include <lmmsconfig.h>
-#ifdef LMMS_BUILD_WIN32
+#include <colossusconfig.h>
+#ifdef COLOSSUS_BUILD_WIN32
 #include <winsock2.h>
 #endif
 
@@ -40,7 +40,7 @@
 #include <Nio/Nio.h>
 #include <UI/MasterUI.h>
 
-using namespace lmms;
+using namespace colossus;
 
 class RemoteZynAddSubFx : public RemotePluginClient, public LocalZynAddSubFx
 {
@@ -120,8 +120,8 @@ public:
 				LocalZynAddSubFx::setPresetDir( _m.getString() );
 				break;
 
-			case IdZasfLmmsWorkingDirectory:
-				LocalZynAddSubFx::setLmmsWorkingDir( _m.getString() );
+			case IdZasfColossusWorkingDirectory:
+				LocalZynAddSubFx::setColossusWorkingDir( _m.getString() );
 				break;
 
 			case IdZasfSetPitchWheelBendRange:
@@ -174,7 +174,7 @@ void RemoteZynAddSubFx::guiLoop()
 		}
 		else
 		{
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 			Sleep( m_guiSleepTime );
 #else
 			usleep( m_guiSleepTime*1000 );
@@ -256,7 +256,7 @@ int main( int _argc, char * * _argv )
 		return -1;
 	}
 
-#ifndef LMMS_BUILD_WIN32
+#ifndef COLOSSUS_BUILD_WIN32
 	const auto pollParentThread = PollParentThread{};
 #endif
 

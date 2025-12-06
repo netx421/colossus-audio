@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_MIDI_DUMMY_H
-#define LMMS_MIDI_DUMMY_H
+#ifndef COLOSSUS_MIDI_DUMMY_H
+#define COLOSSUS_MIDI_DUMMY_H
 
 #include "MidiClient.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -63,6 +63,6 @@ protected:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDI_DUMMY_H
+#endif // COLOSSUS_MIDI_DUMMY_H

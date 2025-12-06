@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <!DOCTYPE multimedia-project>
-<multimedia-project version="1.0" creator="Linux MultiMedia Studio (LMMS)" creatorversion="0.4.0-rc2" type="song" >
+<multimedia-project version="1.0" creator="Linux MultiMedia Studio (COLOSSUS)" creatorversion="0.4.0-rc2" type="song" >
   <head timesig_numerator="4" mastervol="100" timesig_denominator="4" bpm="140" masterpitch="0" />
   <song>
     <trackcontainer width="600" x="5" y="5" maximized="0" height="300" visible="1" type="song" minimized="0" >

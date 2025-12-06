@@ -6,7 +6,7 @@
  * Copyright (c) 2006-2007 Danny McRae <khjklujn/at/users.sourceforge.net>
  * Copyright (c) 2006-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -31,11 +31,11 @@
 #include "LadspaSubPluginFeatures.h"
 
 #include "Engine.h"
-#include "Ladspa2LMMS.h"
+#include "Ladspa2COLOSSUS.h"
 #include "LadspaBase.h"
-#include "lmms_constants.h"
+#include "colossus_constants.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -50,7 +50,7 @@ LadspaSubPluginFeatures::LadspaSubPluginFeatures( Plugin::Type _type ) :
 QString LadspaSubPluginFeatures::displayName(const Plugin::Descriptor::SubPluginFeatures::Key &k) const
 {
 	const ladspa_key_t & lkey = subPluginKeyToLadspaKey(&k);
-	Ladspa2LMMS * lm = Engine::getLADSPAManager();
+	Ladspa2COLOSSUS * lm = Engine::getLADSPAManager();
 	return lm->getName(lkey);
 }
 
@@ -61,7 +61,7 @@ void LadspaSubPluginFeatures::fillDescriptionWidget( QWidget * _parent,
 													const Key * _key  ) const
 {
 	const ladspa_key_t & lkey = subPluginKeyToLadspaKey( _key );
-	Ladspa2LMMS * lm = Engine::getLADSPAManager();
+	Ladspa2COLOSSUS * lm = Engine::getLADSPAManager();
 
 	auto label = new QLabel(_parent);
 	label->setText( QWidget::tr( "Name: " ) + lm->getName( lkey ) );
@@ -132,7 +132,7 @@ void LadspaSubPluginFeatures::fillDescriptionWidget( QWidget * _parent,
 void LadspaSubPluginFeatures::listSubPluginKeys(
 						const Plugin::Descriptor * _desc, KeyList & _kl ) const
 {
-	Ladspa2LMMS * lm = Engine::getLADSPAManager();
+	Ladspa2COLOSSUS * lm = Engine::getLADSPAManager();
 
 	l_sortable_plugin_t plugins;
 	switch( m_type )
@@ -172,7 +172,7 @@ ladspa_key_t LadspaSubPluginFeatures::subPluginKeyToLadspaKey(
 {
 	QString file = _key->attributes["file"];
 	return(ladspa_key_t(file.remove(QRegularExpression("\\.so$")).remove(QRegularExpression("\\.dll$")) +
-#ifdef LMMS_BUILD_WIN32
+#ifdef COLOSSUS_BUILD_WIN32
 						".dll"
 #else
 						".so"
@@ -181,4 +181,4 @@ ladspa_key_t LadspaSubPluginFeatures::subPluginKeyToLadspaKey(
 }
 
 
-} // namespace lmms
+} // namespace colossus

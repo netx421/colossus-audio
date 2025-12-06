@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2009-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_THREADABLE_JOB_H
-#define LMMS_THREADABLE_JOB_H
+#ifndef COLOSSUS_THREADABLE_JOB_H
+#define COLOSSUS_THREADABLE_JOB_H
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
 #include <atomic>
 
-namespace lmms
+namespace colossus
 {
 
 class ThreadableJob
@@ -88,6 +88,6 @@ protected:
 	std::atomic<ProcessingState> m_state;
 } ;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_THREADABLE_JOB_H
+#endif // COLOSSUS_THREADABLE_JOB_H

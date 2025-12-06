@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2009-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -32,7 +32,7 @@
 class Master;
 class NulEngine;
 
-namespace lmms
+namespace colossus
 {
 
 class MidiEvent;
@@ -57,7 +57,7 @@ public:
 	void loadPreset( const std::string & _filename, int _part = 0 );
 
 	void setPresetDir( const std::string & _dir );
-	void setLmmsWorkingDir( const std::string & _dir );
+	void setColossusWorkingDir( const std::string & _dir );
 
 	void setPitchWheelBendRange( int semitones );
 
@@ -83,6 +83,6 @@ protected:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

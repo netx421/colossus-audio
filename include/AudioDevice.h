@@ -1,9 +1,9 @@
 /*
- * AudioDevice.h - base-class for audio-devices, used by LMMS audio engine
+ * AudioDevice.h - base-class for audio-devices, used by COLOSSUS audio engine
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,17 +22,17 @@
  *
  */
 
-#ifndef LMMS_AUDIO_DEVICE_H
-#define LMMS_AUDIO_DEVICE_H
+#ifndef COLOSSUS_AUDIO_DEVICE_H
+#define COLOSSUS_AUDIO_DEVICE_H
 
 #include <QMutex>
 #include <samplerate.h>
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
 class QThread;
 
-namespace lmms
+namespace colossus
 {
 
 class AudioEngine;
@@ -137,6 +137,6 @@ private:
 
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_DEVICE_H
+#endif // COLOSSUS_AUDIO_DEVICE_H

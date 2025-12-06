@@ -1,9 +1,9 @@
 /*
- * AudioEngine.h - device-independent audio engine for LMMS
+ * AudioEngine.h - device-independent audio engine for COLOSSUS
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_AUDIO_ENGINE_H
-#define LMMS_AUDIO_ENGINE_H
+#ifndef COLOSSUS_AUDIO_ENGINE_H
+#define COLOSSUS_AUDIO_ENGINE_H
 
 #include <mutex>
 
@@ -34,7 +34,7 @@
 #include <vector>
 
 #include "AudioDevice.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 #include "SampleFrame.h"
 #include "LocklessList.h"
 #include "FifoBuffer.h"
@@ -42,7 +42,7 @@
 #include "PlayHandle.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class MidiClient;
@@ -61,7 +61,7 @@ constexpr float OUTPUT_SAMPLE_MULTIPLIER = 32767.0f;
 
 constexpr auto SUPPORTED_SAMPLERATES = std::array{44100, 48000, 88200, 96000, 192000}; 
 
-class LMMS_EXPORT AudioEngine : public QObject
+class COLOSSUS_EXPORT AudioEngine : public QObject
 {
 	Q_OBJECT
 public:
@@ -273,7 +273,7 @@ public:
 signals:
 	void qualitySettingsChanged();
 	void sampleRateChanged();
-	void nextAudioBuffer(const lmms::SampleFrame* buffer);
+	void nextAudioBuffer(const colossus::SampleFrame* buffer);
 
 
 private:
@@ -373,6 +373,6 @@ private:
 	friend class ProjectRenderer;
 } ;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_ENGINE_H
+#endif // COLOSSUS_AUDIO_ENGINE_H

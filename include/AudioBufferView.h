@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2025 Dalton Messmer <messmer.dalton/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_AUDIO_BUFFER_VIEW_H
-#define LMMS_AUDIO_BUFFER_VIEW_H
+#ifndef COLOSSUS_AUDIO_BUFFER_VIEW_H
+#define COLOSSUS_AUDIO_BUFFER_VIEW_H
 
 #include <cassert>
 #include <concepts>
@@ -32,10 +32,10 @@
 #include <span>
 #include <type_traits>
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 #include "SampleFrame.h"
 
-namespace lmms
+namespace colossus
 {
 
 //! Use when the number of channels is not known at compile time
@@ -560,6 +560,6 @@ template<class T, typename U, proc_ch_t channels = DynamicChannelCount>
 concept AudioBufferView = SampleType<U> && (std::convertible_to<T, InterleavedBufferView<U, channels>>
 	|| std::convertible_to<T, PlanarBufferView<U, channels>>);
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_AUDIO_BUFFER_VIEW_H
+#endif // COLOSSUS_AUDIO_BUFFER_VIEW_H

@@ -4,7 +4,7 @@
  * Copyright (c) 2024 Khoi Dau <casboi86@gmail.com>
  * Copyright (c) 2024 Sotonye Atemie <sakertooth@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,20 +23,20 @@
  *
  */
 
-#ifndef LMMS_SAMPLE_THUMBNAIL_H
-#define LMMS_SAMPLE_THUMBNAIL_H
+#ifndef COLOSSUS_SAMPLE_THUMBNAIL_H
+#define COLOSSUS_SAMPLE_THUMBNAIL_H
 
 #include <QDateTime>
 #include <QRect>
 #include <memory>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 #include "SampleBuffer.h"
 #include "SampleFrame.h"
 
 class QPainter;
 
-namespace lmms {
+namespace colossus {
 
 class Sample;
 
@@ -51,7 +51,7 @@ class Sample;
    the visualization however (i.e., we are not reading from original sample data when drawing), this provides a
    significant performance boost that wouldn't be possible otherwise.
  */
-class LMMS_EXPORT SampleThumbnail
+class COLOSSUS_EXPORT SampleThumbnail
 {
 public:
 	struct VisualizeParameters
@@ -141,6 +141,6 @@ private:
 	inline static std::unordered_map<SampleThumbnailEntry, std::shared_ptr<ThumbnailCache>, Hash> s_sampleThumbnailCacheMap;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SAMPLE_THUMBNAIL_H
+#endif // COLOSSUS_SAMPLE_THUMBNAIL_H

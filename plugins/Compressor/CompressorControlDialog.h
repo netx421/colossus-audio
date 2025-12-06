@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020 Lost Robot <r94231@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -33,7 +33,7 @@
 
 class QLabel;
 
-namespace lmms
+namespace colossus
 {
 
 constexpr float COMP_NOISE_FLOOR = 0.000001f;// -120 dbFs
@@ -230,6 +230,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
 #endif

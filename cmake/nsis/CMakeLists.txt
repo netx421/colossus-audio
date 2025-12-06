@@ -1,6 +1,6 @@
 SET(WIN_PLATFORM mingw)
-if(LMMS_MSVC_YEAR)
-	SET(WIN_PLATFORM "msvc${LMMS_MSVC_YEAR}")
+if(COLOSSUS_MSVC_YEAR)
+	SET(WIN_PLATFORM "msvc${COLOSSUS_MSVC_YEAR}")
 endif()
 
 # the final slash needs to be flipped for CPACK_PACKAGE_ICON to work:
@@ -63,9 +63,9 @@ if(CPACK_DEBUG)
 endif()
 
 # Windows resource compilers
-CONFIGURE_FILE("lmms.rc.in"             "${CMAKE_BINARY_DIR}/lmms.rc")
+CONFIGURE_FILE("colossus.rc.in"             "${CMAKE_BINARY_DIR}/colossus.rc")
 CONFIGURE_FILE("zynaddsubfx.rc.in"      "${CMAKE_BINARY_DIR}/plugins/ZynAddSubFx/zynaddsubfx.rc")
 
-INSTALL(FILES "lmms.exe.manifest" DESTINATION .)
-INSTALL(FILES "lmms.VisualElementsManifest.xml" DESTINATION .)
+INSTALL(FILES "colossus.exe.manifest" DESTINATION .)
+INSTALL(FILES "colossus.VisualElementsManifest.xml" DESTINATION .)
 INSTALL(DIRECTORY "assets" DESTINATION .)

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2024 Lost Robot <r94231/at/gmail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GRANULAR_PITCH_SHIFTER_EFFECT_H
-#define LMMS_GRANULAR_PITCH_SHIFTER_EFFECT_H
+#ifndef COLOSSUS_GRANULAR_PITCH_SHIFTER_EFFECT_H
+#define COLOSSUS_GRANULAR_PITCH_SHIFTER_EFFECT_H
 
 #include <numbers>
 
@@ -32,7 +32,7 @@
 
 #include "interpolation.h"
 
-namespace lmms
+namespace colossus
 {
 
 constexpr float PrefilterBandwidth = 0.96f;// 96% of nyquist
@@ -183,6 +183,6 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GRANULAR_PITCH_SHIFTER_EFFECT_H
+#endif // COLOSSUS_GRANULAR_PITCH_SHIFTER_EFFECT_H

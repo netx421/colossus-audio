@@ -1,9 +1,9 @@
 /*
- * SideBar.h - side-bar in LMMS' MainWindow
+ * SideBar.h - side-bar in COLOSSUS' MainWindow
  *
  * Copyright (c) 2004-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_SIDE_BAR_H
-#define LMMS_GUI_SIDE_BAR_H
+#ifndef COLOSSUS_GUI_SIDE_BAR_H
+#define COLOSSUS_GUI_SIDE_BAR_H
 
 #include <QMap>
 #include <QButtonGroup>
@@ -31,7 +31,7 @@
 
 class QToolButton;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class SideBarWidget;
@@ -58,6 +58,6 @@ private:
 
 } ;
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_SIDE_BAR_H
+#endif // COLOSSUS_GUI_SIDE_BAR_H

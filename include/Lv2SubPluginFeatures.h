@@ -5,7 +5,7 @@
  *
  * Copyright (c) 2018-2023 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,23 +24,23 @@
  *
  */
 
-#ifndef LMMS_LV2_SUBPLUGIN_FEATURES_H
-#define LMMS_LV2_SUBPLUGIN_FEATURES_H
+#ifndef COLOSSUS_LV2_SUBPLUGIN_FEATURES_H
+#define COLOSSUS_LV2_SUBPLUGIN_FEATURES_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <lilv/lilv.h>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 #include "Plugin.h"
 
-namespace lmms
+namespace colossus
 {
 
 
-class LMMS_EXPORT Lv2SubPluginFeatures : public Plugin::Descriptor::SubPluginFeatures
+class COLOSSUS_EXPORT Lv2SubPluginFeatures : public Plugin::Descriptor::SubPluginFeatures
 {
 private:
 	static const LilvPlugin *getPlugin(const Key &k);
@@ -62,8 +62,8 @@ public:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_SUBPLUGIN_FEATURES_H
+#endif // COLOSSUS_LV2_SUBPLUGIN_FEATURES_H

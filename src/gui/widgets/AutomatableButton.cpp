@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2011 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -32,7 +32,7 @@
 #include "KeyboardShortcuts.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 AutomatableButton::AutomatableButton( QWidget * _parent,
@@ -276,4 +276,4 @@ void AutomatableButtonGroup::updateButtons()
 
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui

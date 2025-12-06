@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_MIDI_EVENT_H
-#define LMMS_MIDI_EVENT_H
+#ifndef COLOSSUS_MIDI_EVENT_H
+#define COLOSSUS_MIDI_EVENT_H
 
 #include <cstdlib>
 #include "Midi.h"
 #include "panning.h"
 #include "volume.h"
 
-namespace lmms
+namespace colossus
 {
 
 class MidiEvent
@@ -221,6 +221,6 @@ private:
 	Source m_source;
 } ;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_MIDI_EVENT_H
+#endif // COLOSSUS_MIDI_EVENT_H

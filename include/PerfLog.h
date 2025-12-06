@@ -1,9 +1,9 @@
 /*
  * PerfLog.h - Small performance logger
  *
- * Copyright (c) 2017-2018 LMMS Developers
+ * Copyright (c) 2017-2018 COLOSSUS Developers
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,13 +22,13 @@
  *
  */
 
-#ifndef LMMS_PERFLOG_H
-#define LMMS_PERFLOG_H
+#ifndef COLOSSUS_PERFLOG_H
+#define COLOSSUS_PERFLOG_H
 
 #include <ctime>
 #include <QString>
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -75,6 +75,6 @@ class PerfLogTimer
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_PERFLOG_H
+#endif // COLOSSUS_PERFLOG_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2022 Dominic Clark <mrdomclark/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_RAII_HELPERS_H
-#define LMMS_RAII_HELPERS_H
+#ifndef COLOSSUS_RAII_HELPERS_H
+#define COLOSSUS_RAII_HELPERS_H
 
 #include <cstddef>
 #include <memory>
 
 
-namespace lmms
+namespace colossus
 {
 
 template<typename T, T Null>
@@ -62,6 +62,6 @@ struct NullableResourceDeleter
 template<typename T, T Null, auto Deleter>
 using UniqueNullableResource = std::unique_ptr<T, NullableResourceDeleter<T, Null, Deleter>>;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_RAII_HELPERS_H
+#endif // COLOSSUS_RAII_HELPERS_H

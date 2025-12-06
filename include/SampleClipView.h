@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,14 +22,14 @@
  *
  */
 
-#ifndef LMMS_GUI_SAMPLE_CLIP_VIEW_H
-#define LMMS_GUI_SAMPLE_CLIP_VIEW_H
+#ifndef COLOSSUS_GUI_SAMPLE_CLIP_VIEW_H
+#define COLOSSUS_GUI_SAMPLE_CLIP_VIEW_H
 
 #include "ClipView.h"
 
 #include "SampleThumbnail.h"
 
-namespace lmms
+namespace colossus
 {
 
 class SampleClip;
@@ -73,6 +73,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_SAMPLE_CLIP_VIEW_H
+#endif // COLOSSUS_GUI_SAMPLE_CLIP_VIEW_H

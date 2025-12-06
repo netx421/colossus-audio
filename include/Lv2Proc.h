@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2019-2022 Johannes Lorenz <jlsf2013$users.sourceforge.net, $=@>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_LV2_PROC_H
-#define LMMS_LV2_PROC_H
+#ifndef COLOSSUS_LV2_PROC_H
+#define COLOSSUS_LV2_PROC_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_LV2
+#ifdef COLOSSUS_HAVE_LV2
 
 #include <lilv/lilv.h>
 #include <memory>
@@ -36,7 +36,7 @@
 #include <ringbuffer/ringbuffer.h>
 
 #include "LinkedModelGroups.h"
-#include "LmmsSemaphore.h"
+#include "ColossusSemaphore.h"
 #include "Lv2Basics.h"
 #include "Lv2Features.h"
 #include "Lv2Options.h"
@@ -45,7 +45,7 @@
 #include "TimePos.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 class PluginIssue;
@@ -115,10 +115,10 @@ public:
 	/*
 		utils for the run thread
 	*/
-	//! Copy values from the LMMS core (connected models, MIDI events, ...) into
+	//! Copy values from the COLOSSUS core (connected models, MIDI events, ...) into
 	//! the respective ports
 	void copyModelsFromCore();
-	//! Bring values from all ports to the LMMS core
+	//! Bring values from all ports to the COLOSSUS core
 	void copyModelsToCore();
 	/**
 	 * Copy buffer passed by the core into our ports
@@ -208,7 +208,7 @@ private:
 	void initMOptions(); //!< initialize m_options
 	void initPluginSpecificFeatures();
 
-	//! load a file in the plugin, but don't do anything in LMMS
+	//! load a file in the plugin, but don't do anything in COLOSSUS
 	void loadFileInternal(const QString &file);
 	//! allocate m_ports, fill all with metadata, and assign meaning of ports
 	void createPorts();
@@ -225,8 +225,8 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_LV2
+#endif // COLOSSUS_HAVE_LV2
 
-#endif // LMMS_LV2_PROC_H
+#endif // COLOSSUS_LV2_PROC_H

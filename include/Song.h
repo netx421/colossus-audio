@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_SONG_H
-#define LMMS_SONG_H
+#ifndef COLOSSUS_SONG_H
+#define COLOSSUS_SONG_H
 
 #include <array>
 #include <memory>
@@ -34,13 +34,13 @@
 #include "AudioEngine.h"
 #include "Controller.h"
 #include "Metronome.h"
-#include "lmms_constants.h"
+#include "colossus_constants.h"
 #include "MeterModel.h"
 #include "Timeline.h"
 #include "TrackContainer.h"
 #include "VstSyncController.h"
 
-namespace lmms
+namespace colossus
 {
 
 class AutomationTrack;
@@ -61,7 +61,7 @@ const bpm_t MaxTempo = 999;
 const tick_t MaxSongLength = 9999 * DefaultTicksPerBar;
 
 
-class LMMS_EXPORT Song : public TrackContainer
+class COLOSSUS_EXPORT Song : public TrackContainer
 {
 	Q_OBJECT
 	mapPropertyFromModel( int,getTempo,setTempo,m_tempoModel );
@@ -380,7 +380,7 @@ public slots:
 	void record();
 	void playAndRecord();
 	void playPattern();
-	void playMidiClip( const lmms::MidiClip * midiClipToPlay, bool loop = true );
+	void playMidiClip( const colossus::MidiClip * midiClipToPlay, bool loop = true );
 	void togglePause();
 	void stop();
 
@@ -525,10 +525,10 @@ signals:
 	void playbackStateChanged();
 	void playbackPositionChanged();
 	void lengthChanged( int bars );
-	void tempoChanged( lmms::bpm_t newBPM );
+	void tempoChanged( colossus::bpm_t newBPM );
 	void timeSignatureChanged( int oldTicksPerBar, int ticksPerBar );
-	void controllerAdded( lmms::Controller * );
-	void controllerRemoved( lmms::Controller * );
+	void controllerAdded( colossus::Controller * );
+	void controllerRemoved( colossus::Controller * );
 	void updateSampleTracks();
 	void stopped();
 	void modified();
@@ -538,6 +538,6 @@ signals:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SONG_H
+#endif // COLOSSUS_SONG_H

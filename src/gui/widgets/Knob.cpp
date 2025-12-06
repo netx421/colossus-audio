@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -34,7 +34,7 @@
 #include <algorithm>
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 Knob::Knob( KnobType _knob_num, QWidget * _parent, const QString & _name ) :
@@ -548,4 +548,4 @@ void convertPixmapToGrayScale(QPixmap& pixMap)
 }
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui

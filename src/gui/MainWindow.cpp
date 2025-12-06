@@ -1,9 +1,9 @@
 /*
- * MainWindow.cpp - implementation of LMMS-main-window
+ * MainWindow.cpp - implementation of COLOSSUS-main-window
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -72,10 +72,10 @@
 #include "ToolPlugin.h"
 #include "VersionedSaveDialog.h"
 
-#include "lmmsversion.h"
+#include "colossusversion.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -136,15 +136,15 @@ MainWindow::MainWindow() :
 	QString title = tr("Root Directory");
 	bool dirs_as_items = false;
 
-#ifdef LMMS_BUILD_APPLE
+#ifdef COLOSSUS_BUILD_APPLE
 	title = tr( "Volumes" );
 	root_paths += "/Volumes";
-#elif defined(LMMS_BUILD_WIN32)
+#elif defined(COLOSSUS_BUILD_WIN32)
 	title = tr( "My Computer" );
 	dirs_as_items = true;
 #endif
 
-#if ! defined(LMMS_BUILD_APPLE)
+#if ! defined(COLOSSUS_BUILD_APPLE)
 	QFileInfoList drives = QDir::drives();
 	for( const QFileInfo & drive : drives )
 	{
@@ -389,7 +389,7 @@ void MainWindow::finalize()
 
 	help_menu->addSeparator();
 	help_menu->addAction( embed::getIconPixmap( "icon_small" ), tr( "About" ),
-				  this, SLOT(aboutLMMS()));
+				  this, SLOT(aboutCOLOSSUS()));
 
 	// create tool-buttons
 	auto project_new = new ToolButton(
@@ -582,7 +582,7 @@ void MainWindow::resetWindowTitle()
 		title += " - " + tr( "Recover session. Please save your work!" );
 	}
 
-	setWindowTitle( title + " - " + tr( "LMMS %1" ).arg( LMMS_VERSION ) );
+	setWindowTitle( title + " - " + tr( "COLOSSUS %1" ).arg( COLOSSUS_VERSION ) );
 }
 
 
@@ -748,7 +748,7 @@ void MainWindow::openProject()
 {
 	if( mayChangeProject(false) )
 	{
-		FileDialog ofd( this, tr( "Open Project" ), "", tr( "LMMS (*.mmp *.mmpz)" ) );
+		FileDialog ofd( this, tr( "Open Project" ), "", tr( "COLOSSUS (*.mmp *.mmpz)" ) );
 
 		ofd.setDirectory( ConfigManager::inst()->userProjectsDir() );
 		ofd.setFileMode( FileDialog::ExistingFiles );
@@ -792,8 +792,8 @@ bool MainWindow::saveProjectAs()
 {
 	auto optionsWidget = new SaveOptionsWidget(Engine::getSong()->getSaveOptions());
 	VersionedSaveDialog sfd( this, optionsWidget, tr( "Save Project" ), "",
-			tr( "LMMS Project" ) + " (*.mmpz *.mmp);;" +
-				tr( "LMMS Project Template" ) + " (*.mpt)" );
+			tr( "COLOSSUS Project" ) + " (*.mmpz *.mmp);;" +
+				tr( "COLOSSUS Project Template" ) + " (*.mpt)" );
 	QString f = Engine::getSong()->projectFileName();
 	if( f != "" )
 	{
@@ -895,7 +895,7 @@ void MainWindow::showSettingsDialog()
 
 
 
-void MainWindow::aboutLMMS()
+void MainWindow::aboutCOLOSSUS()
 {
 	AboutDialog(this).exec();
 }
@@ -907,10 +907,10 @@ void MainWindow::help()
 {
 	QMessageBox::information( this, tr( "Help not available" ),
 				  tr( "Currently there's no help "
-						  "available in LMMS.\n"
+						  "available in COLOSSUS.\n"
 						  "Please visit "
-						  "http://lmms.sf.net/wiki "
-						  "for documentation on LMMS." ),
+						  "http://colossus.sf.net/wiki "
+						  "for documentation on COLOSSUS." ),
 				  QMessageBox::Ok );
 }
 
@@ -1353,7 +1353,7 @@ void MainWindow::showTool( QAction * _idx )
 void MainWindow::browseHelp()
 {
 	// file:// alternative for offline help
-	QString url = "https://lmms.io/documentation/";
+	QString url = "https://colossus.io/documentation/";
 	QDesktopServices::openUrl( url );
 	// TODO: Handle error
 }
@@ -1487,7 +1487,7 @@ void MainWindow::exportProject(bool multiExport)
 				suffix = efd.selectedNameFilter().mid( stx + 2, etx - stx - 2 ).split( " " )[0].trimmed();
 
 				Qt::CaseSensitivity cs = Qt::CaseSensitive;
-#if defined(LMMS_BUILD_APPLE) || defined(LMMS_BUILD_WIN32)
+#if defined(COLOSSUS_BUILD_APPLE) || defined(COLOSSUS_BUILD_WIN32)
 				cs = Qt::CaseInsensitive;
 #endif
 				exportFileName.remove( "." + suffix, cs );
@@ -1665,4 +1665,4 @@ void MainWindow::MovableQMdiArea::mouseReleaseEvent(QMouseEvent* event)
 	m_isBeingMoved = false;
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

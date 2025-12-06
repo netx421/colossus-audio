@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,9 +23,9 @@
  */
 
 #include "AudioSdl.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-#ifdef LMMS_HAVE_SDL
+#ifdef COLOSSUS_HAVE_SDL
 
 #include <QFormLayout>
 #include <QComboBox>
@@ -34,7 +34,7 @@
 #include "AudioEngine.h"
 #include "ConfigManager.h"
 
-namespace lmms
+namespace colossus
 {
 
 constexpr auto SectionSDL = "audiosdl";
@@ -314,7 +314,7 @@ void AudioSdl::setupWidget::populateInputDeviceComboBox()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_SDL
+#endif // COLOSSUS_HAVE_SDL
 

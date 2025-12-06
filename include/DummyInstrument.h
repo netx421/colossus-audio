@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_DUMMY_INSTRUMENT_H
-#define LMMS_DUMMY_INSTRUMENT_H
+#ifndef COLOSSUS_DUMMY_INSTRUMENT_H
+#define COLOSSUS_DUMMY_INSTRUMENT_H
 
 #include "Instrument.h"
 #include "InstrumentView.h"
@@ -35,7 +35,7 @@
 #include "AudioEngine.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -74,6 +74,6 @@ public:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DUMMY_INSTRUMENT_H
+#endif // COLOSSUS_DUMMY_INSTRUMENT_H

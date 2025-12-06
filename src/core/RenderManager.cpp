@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2015 Ryan Roden-Corrent <ryan/at/rcorre.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -31,7 +31,7 @@
 #include "Song.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 RenderManager::RenderManager(
@@ -194,4 +194,4 @@ void RenderManager::updateConsoleProgress()
 }
 
 
-} // namespace lmms
+} // namespace colossus

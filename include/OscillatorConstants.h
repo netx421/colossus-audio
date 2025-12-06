@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2018      Dave French	<dave/dot/french3/at/googlemail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_OSCILLATORCONSTANTS_H
-#define LMMS_OSCILLATORCONSTANTS_H
+#ifndef COLOSSUS_OSCILLATORCONSTANTS_H
+#define COLOSSUS_OSCILLATORCONSTANTS_H
 
 #include <array>
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms::OscillatorConstants
+namespace colossus::OscillatorConstants
 {
 
 	// Limit wavetables to the audible audio spectrum
@@ -53,6 +53,6 @@ namespace lmms::OscillatorConstants
 	using wavetable_t = std::array<sample_t, WAVETABLE_LENGTH>;
 	using waveform_t = std::array<wavetable_t, WAVE_TABLES_PER_WAVEFORM_COUNT>;
 
-} // namespace lmms::OscillatorConstants
+} // namespace colossus::OscillatorConstants
 
-#endif // LMMS_OSCILLATORCONSTANTS_H
+#endif // COLOSSUS_OSCILLATORCONSTANTS_H

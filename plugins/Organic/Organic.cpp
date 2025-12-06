@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2006-2008 Andreas Brandmaier <andy/at/brandmaier/dot/de>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -37,7 +37,7 @@
 #include "embed.h"
 #include "plugin_export.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -46,7 +46,7 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT organic_plugin_descriptor =
 {
-	LMMS_STRINGIFY( PLUGIN_NAME ),
+	COLOSSUS_STRINGIFY( PLUGIN_NAME ),
 	"Organic",
 	QT_TRANSLATE_NOOP( "PluginBrowser",
 				"Additive Synthesizer for organ-like sounds" ),
@@ -66,7 +66,7 @@ float * OrganicInstrument::s_harmonics = nullptr;
 *
 *	class OrganicInstrument
 *
-*	lmms - plugin
+*	colossus - plugin
 *
 ***********************************************************************/
 
@@ -614,7 +614,7 @@ extern "C"
 {
 
 // necessary for getting instance out of shared lib
-PLUGIN_EXPORT Plugin * lmms_plugin_main( Model *m, void * )
+PLUGIN_EXPORT Plugin * colossus_plugin_main( Model *m, void * )
 {
 	return( new OrganicInstrument( static_cast<InstrumentTrack *>( m ) ) );
 }
@@ -633,4 +633,4 @@ PLUGIN_EXPORT Plugin * lmms_plugin_main( Model *m, void * )
  */
 
 
-} // namespace lmms
+} // namespace colossus

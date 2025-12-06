@@ -5,7 +5,7 @@
  * Copyright (c) 2009-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2023 Michael Gregorius
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,8 +24,8 @@
  *
  */
 
-#ifndef LMMS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H
-#define LMMS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H
+#ifndef COLOSSUS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H
+#define COLOSSUS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H
 
 #include <QPixmap>
 #include <QPointer>
@@ -33,12 +33,12 @@
 #include "BarModelEditor.h"
 #include "TempoSyncKnobModel.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class MeterDialog;
 
-class LMMS_EXPORT TempoSyncBarModelEditor : public BarModelEditor
+class COLOSSUS_EXPORT TempoSyncBarModelEditor : public BarModelEditor
 {
 	Q_OBJECT
 public:
@@ -85,6 +85,6 @@ private:
 	QPointer<MeterDialog> m_custom;
 };
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H
+#endif // COLOSSUS_GUI_TEMPO_SYNC_BAR_MODEL_EDITOR_H

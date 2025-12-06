@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_INSTRUMENT_FUNCTION_VIEWS_H
-#define LMMS_INSTRUMENT_FUNCTION_VIEWS_H
+#ifndef COLOSSUS_INSTRUMENT_FUNCTION_VIEWS_H
+#define COLOSSUS_INSTRUMENT_FUNCTION_VIEWS_H
 
 #include "ModelView.h"
 
@@ -31,7 +31,7 @@
 
 class QLabel;
 
-namespace lmms
+namespace colossus
 {
 
 class InstrumentFunctionArpeggio;
@@ -97,6 +97,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_INSTRUMENT_FUNCTION_VIEWS_H
+#endif // COLOSSUS_INSTRUMENT_FUNCTION_VIEWS_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2012 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -44,8 +44,8 @@
  *
  */
 
-#ifndef LMMS_GUI_FADER_H
-#define LMMS_GUI_FADER_H
+#ifndef COLOSSUS_GUI_FADER_H
+#define COLOSSUS_GUI_FADER_H
 
 #include <QElapsedTimer>
 #include <QPixmap>
@@ -54,16 +54,16 @@
 
 #include "AutomatableModelView.h"
 #include "embed.h"
-#include "lmms_math.h"
+#include "colossus_math.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class SimpleTextFloat;
 
 
-class LMMS_EXPORT Fader : public QWidget, public FloatModelView
+class COLOSSUS_EXPORT Fader : public QWidget, public FloatModelView
 {
 	Q_OBJECT
 public:
@@ -195,6 +195,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_FADER_H
+#endif // COLOSSUS_GUI_FADER_H

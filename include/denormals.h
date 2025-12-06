@@ -1,8 +1,8 @@
 // Denormals stripping.
 // These snippets should be common enough to be considered public domain.
 
-#ifndef LMMS_DENORMALS_H
-#define LMMS_DENORMALS_H
+#ifndef COLOSSUS_DENORMALS_H
+#define COLOSSUS_DENORMALS_H
 
 #ifdef __SSE__
 #include <immintrin.h>
@@ -12,7 +12,7 @@
 #endif // __SSE__
 
 
-namespace lmms
+namespace colossus
 {
 
 #ifdef __SSE__
@@ -23,9 +23,9 @@ namespace lmms
 int inline can_we_daz()
 {
   alignas(16) unsigned char buffer[512] = {0};
-#if defined(LMMS_HOST_X86)
+#if defined(COLOSSUS_HOST_X86)
   _fxsave(buffer);
-#elif defined(LMMS_HOST_X86_64)
+#elif defined(COLOSSUS_HOST_X86_64)
   _fxsave64(buffer);
 #endif // defined(LLMS_HOST_X86)
   // Bit 6 of the MXCSR_MASK, i.e. in the lowest byte,
@@ -48,6 +48,6 @@ void inline disable_denormals()
 #endif // __SSE__
 }
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DENORMALS_H
+#endif // COLOSSUS_DENORMALS_H

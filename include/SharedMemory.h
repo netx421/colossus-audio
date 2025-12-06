@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2022 Dominic Clark <mrdomclark/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_SHARED_MEMORY_H
-#define LMMS_SHARED_MEMORY_H
+#ifndef COLOSSUS_SHARED_MEMORY_H
+#define COLOSSUS_SHARED_MEMORY_H
 
 #include <memory>
 #include <string>
 #include <type_traits>
 
 
-namespace lmms
+namespace colossus
 {
 
 namespace detail
@@ -165,6 +165,6 @@ private:
 	detail::SharedMemoryData m_data;
 };
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SHARED_MEMORY_H
+#endif // COLOSSUS_SHARED_MEMORY_H

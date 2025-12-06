@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2006-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_EXPORT_FILTER_H
-#define LMMS_EXPORT_FILTER_H
+#ifndef COLOSSUS_EXPORT_FILTER_H
+#define COLOSSUS_EXPORT_FILTER_H
 
 #include <QFile>
 
@@ -32,11 +32,11 @@
 #include "Plugin.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 
-class LMMS_EXPORT ExportFilter : public Plugin
+class COLOSSUS_EXPORT ExportFilter : public Plugin
 {
 public:
 	ExportFilter( const Descriptor * _descriptor ) : Plugin( _descriptor, nullptr ) {}
@@ -67,6 +67,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_EXPORT_FILTER_H
+#endif // COLOSSUS_EXPORT_FILTER_H

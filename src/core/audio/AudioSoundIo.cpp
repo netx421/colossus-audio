@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2015 Andrew Kelley <superjoe30@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,7 +24,7 @@
 
 #include "AudioSoundIo.h"
 
-#ifdef LMMS_HAVE_SOUNDIO
+#ifdef COLOSSUS_HAVE_SOUNDIO
 
 #include <QFormLayout>
 #include <QLineEdit>
@@ -34,7 +34,7 @@
 #include "ComboBox.h"
 #include "AudioEngine.h"
 
-namespace lmms
+namespace colossus
 {
 
 AudioSoundIo::AudioSoundIo( bool & outSuccessful, AudioEngine * _audioEngine ) :
@@ -60,7 +60,7 @@ AudioSoundIo::AudioSoundIo( bool & outSuccessful, AudioEngine * _audioEngine ) :
 		return;
 	}
 
-	m_soundio->app_name = "LMMS";
+	m_soundio->app_name = "COLOSSUS";
 	m_soundio->userdata = this;
 	m_soundio->on_backend_disconnect = staticOnBackendDisconnect;
 
@@ -163,7 +163,7 @@ AudioSoundIo::AudioSoundIo( bool & outSuccessful, AudioEngine * _audioEngine ) :
 		currentSampleRate = closestSupportedSampleRate;
 	}
 
-	m_outstream->name = "LMMS";
+	m_outstream->name = "COLOSSUS";
 	m_outstream->software_latency = (double)audioEngine()->framesPerPeriod() / (double)currentSampleRate;
 	m_outstream->userdata = this;
 	m_outstream->write_callback = staticWriteCallback;
@@ -453,7 +453,7 @@ AudioSoundIo::setupWidget::setupWidget( QWidget * _parent ) :
 	m_soundio->userdata = this;
 	m_soundio->on_backend_disconnect = setupWidgetOnBackendDisconnect;
 	m_soundio->on_devices_change = setup_widget_on_devices_change;
-	m_soundio->app_name = "LMMS";
+	m_soundio->app_name = "COLOSSUS";
 
 	int backendCount = soundio_backend_count(m_soundio);
 	for (int i = 0; i < backendCount; i += 1)
@@ -499,6 +499,6 @@ void AudioSoundIo::setupWidget::saveSettings()
 }
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_SOUNDIO
+#endif // COLOSSUS_HAVE_SOUNDIO

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_FILE_BROWSER_H
-#define LMMS_GUI_FILE_BROWSER_H
+#ifndef COLOSSUS_GUI_FILE_BROWSER_H
+#define COLOSSUS_GUI_FILE_BROWSER_H
 
 #include <QDir>
 #include <QMutex>
@@ -34,13 +34,13 @@
 #include <QTreeWidget>
 
 #include "SideBarWidget.h"
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
 class QCheckBox;
 class QLineEdit;
 class QProgressBar;
 
-namespace lmms
+namespace colossus
 {
 
 class InstrumentTrack;
@@ -304,6 +304,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_FILE_BROWSER_H
+#endif // COLOSSUS_GUI_FILE_BROWSER_H

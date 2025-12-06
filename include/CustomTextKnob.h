@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2020 Ibuki Sugiyama <main/at/fuwa.dev>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,16 +22,16 @@
  *
  */
 
-#ifndef LMMS_GUI_CUSTOM_TEXT_KNOB_H
-#define LMMS_GUI_CUSTOM_TEXT_KNOB_H
+#ifndef COLOSSUS_GUI_CUSTOM_TEXT_KNOB_H
+#define COLOSSUS_GUI_CUSTOM_TEXT_KNOB_H
 
 #include "Knob.h"
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
-class LMMS_EXPORT CustomTextKnob : public Knob
+class COLOSSUS_EXPORT CustomTextKnob : public Knob
 {
 protected:
 	inline void setHintText( const QString & _txt_before, const QString & _txt_after ) {} // inaccessible
@@ -53,6 +53,6 @@ protected:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_CUSTOM_TEXT_KNOB_H
+#endif // COLOSSUS_GUI_CUSTOM_TEXT_KNOB_H

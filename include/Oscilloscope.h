@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * 
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of"the GNU General Public
@@ -22,22 +22,22 @@
  *
  */
 
-#ifndef LMMS_GUI_OSCILLOSCOPE_H
-#define LMMS_GUI_OSCILLOSCOPE_H
+#ifndef COLOSSUS_GUI_OSCILLOSCOPE_H
+#define COLOSSUS_GUI_OSCILLOSCOPE_H
 
 #include <QWidget>
 #include <QPixmap>
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 class SampleFrame;
 
 }
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 
@@ -74,7 +74,7 @@ protected:
 
 
 protected slots:
-	void updateAudioBuffer(const lmms::SampleFrame* buffer);
+	void updateAudioBuffer(const colossus::SampleFrame* buffer);
 
 private:
 	bool clips(float level) const;
@@ -93,6 +93,6 @@ private:
 } ;
 
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_OSCILLOSCOPE_H
+#endif // COLOSSUS_GUI_OSCILLOSCOPE_H

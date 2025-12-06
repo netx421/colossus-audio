@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef LMMS_GUI_FONT_HELPER_H
-#define LMMS_GUI_FONT_HELPER_H
+#ifndef COLOSSUS_GUI_FONT_HELPER_H
+#define COLOSSUS_GUI_FONT_HELPER_H
 
 #include <QApplication>
 #include <QFont>
@@ -32,7 +32,7 @@ constexpr int DEFAULT_FONT_SIZE = 12;
 constexpr int SMALL_FONT_SIZE = 10;
 constexpr int LARGE_FONT_SIZE = 14;
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 // Convenience method to set the font size in pixels
@@ -42,6 +42,6 @@ inline QFont adjustedToPixelSize(QFont font, int size)
 	return font;
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_FONT_HELPER_H
+#endif // COLOSSUS_GUI_FONT_HELPER_H

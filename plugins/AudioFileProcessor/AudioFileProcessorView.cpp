@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -40,7 +40,7 @@
 #include "Clipboard.h"
 
 
-namespace lmms
+namespace colossus
 {
 
 namespace gui
@@ -139,10 +139,10 @@ AudioFileProcessorView::AudioFileProcessorView(Instrument* instrument,
 	m_waveView = 0;
 	newWaveView();
 
-	connect(castModel<AudioFileProcessor>(), SIGNAL(isPlaying(lmms::f_cnt_t)),
-			m_waveView, SLOT(isPlaying(lmms::f_cnt_t)));
+	connect(castModel<AudioFileProcessor>(), SIGNAL(isPlaying(colossus::f_cnt_t)),
+			m_waveView, SLOT(isPlaying(colossus::f_cnt_t)));
 
-	qRegisterMetaType<lmms::f_cnt_t>("lmms::f_cnt_t");
+	qRegisterMetaType<colossus::f_cnt_t>("colossus::f_cnt_t");
 
 	setAcceptDrops(true);
 }
@@ -282,4 +282,4 @@ void AudioFileProcessorView::modelChanged()
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus

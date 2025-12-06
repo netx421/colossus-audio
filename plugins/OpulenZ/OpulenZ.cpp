@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2014 Raine M. Ekman <raine/at/iki/fi>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -57,7 +57,7 @@
 
 #include "plugin_export.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -66,7 +66,7 @@ extern "C"
 
 Plugin::Descriptor PLUGIN_EXPORT opulenz_plugin_descriptor =
 {
-        LMMS_STRINGIFY( PLUGIN_NAME ),
+        COLOSSUS_STRINGIFY( PLUGIN_NAME ),
         "OpulenZ",
         QT_TRANSLATE_NOOP( "PluginBrowser",
 			   "2-operator FM Synth" ),
@@ -79,7 +79,7 @@ Plugin::Descriptor PLUGIN_EXPORT opulenz_plugin_descriptor =
 };
 
 // necessary for getting instance out of shared lib
-PLUGIN_EXPORT Plugin * lmms_plugin_main( Model *m, void * )
+PLUGIN_EXPORT Plugin * colossus_plugin_main( Model *m, void * )
 {
 	return( new OpulenzInstrument( static_cast<InstrumentTrack *>( m ) ) );
 }
@@ -362,14 +362,14 @@ bool OpulenzInstrument::handleMidiEvent( const MidiEvent& event, const TimePos& 
 			}
 			break;
 		default:
-#ifdef LMMS_DEBUG
+#ifdef COLOSSUS_DEBUG
 			printf("Midi CC %02x %02x\n", event.controllerNumber(), event.controllerValue() );
 #endif
 			break;
 		}
 		break;
         default:
-#ifdef LMMS_DEBUG
+#ifdef COLOSSUS_DEBUG
                 printf("Midi event type %d\n",event.type());
 #endif
 		break;
@@ -862,4 +862,4 @@ void OpulenzInstrumentView::modelChanged()
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus

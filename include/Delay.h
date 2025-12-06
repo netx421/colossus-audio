@@ -4,7 +4,7 @@
  * Copyright (c) 2014 Vesa Kivimäki <contact/dot/diizy/at/nbl/dot/fi>
  * Copyright (c) 2006-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_DELAY_H
-#define LMMS_DELAY_H
+#ifndef COLOSSUS_DELAY_H
+#define COLOSSUS_DELAY_H
 
 #include <cmath>
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 // brief usage 
@@ -361,6 +361,6 @@ using StereoCombFeedfwd = CombFeedfwd<2>;
 using StereoCombFeedbackDualtap = CombFeedbackDualtap<2>;
 using StereoAllpassDelay = AllpassDelay<2>;
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_DELAY_H
+#endif // COLOSSUS_DELAY_H

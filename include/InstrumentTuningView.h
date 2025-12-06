@@ -5,7 +5,7 @@
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2020-2022 Martin Pavelek <he29.HS/at/gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,14 +24,14 @@
  *
  */
 
-#ifndef LMMS_GUI_INSTRUMENT_TUNING_VIEW_H
-#define LMMS_GUI_INSTRUMENT_TUNING_VIEW_H
+#ifndef COLOSSUS_GUI_INSTRUMENT_TUNING_VIEW_H
+#define COLOSSUS_GUI_INSTRUMENT_TUNING_VIEW_H
 
 #include <QWidget>
 
 class QLabel;
 
-namespace lmms
+namespace colossus
 {
 
 class InstrumentTrack;
@@ -75,6 +75,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_INSTRUMENT_TUNING_VIEW_H
+#endif // COLOSSUS_GUI_INSTRUMENT_TUNING_VIEW_H

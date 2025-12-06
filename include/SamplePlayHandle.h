@@ -4,7 +4,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,14 +23,14 @@
  *
  */
 
-#ifndef LMMS_SAMPLE_PLAY_HANDLE_H
-#define LMMS_SAMPLE_PLAY_HANDLE_H
+#ifndef COLOSSUS_SAMPLE_PLAY_HANDLE_H
+#define COLOSSUS_SAMPLE_PLAY_HANDLE_H
 
 #include "Sample.h"
 #include "AutomatableModel.h"
 #include "PlayHandle.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -39,7 +39,7 @@ class SampleClip;
 class Track;
 
 
-class LMMS_EXPORT SamplePlayHandle : public PlayHandle
+class COLOSSUS_EXPORT SamplePlayHandle : public PlayHandle
 {
 public:
 	SamplePlayHandle(Sample* sample, bool ownAudioBusHandle = true);
@@ -97,6 +97,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SAMPLE_PLAY_HANDLE_H
+#endif // COLOSSUS_SAMPLE_PLAY_HANDLE_H

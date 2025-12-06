@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2023 Daniel Kauss Serna <daniel.kauss.serna@gmail.com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,15 +22,15 @@
  *
  */
 
-#ifndef LMMS_GUI_SLICERT_VIEW_H
-#define LMMS_GUI_SLICERT_VIEW_H
+#ifndef COLOSSUS_GUI_SLICERT_VIEW_H
+#define COLOSSUS_GUI_SLICERT_VIEW_H
 
 
 #include "InstrumentView.h"
 
 class QPushButton;
 
-namespace lmms {
+namespace colossus {
 
 class SlicerT;
 
@@ -106,5 +106,5 @@ private:
 	int m_y2;
 };
 } // namespace gui
-} // namespace lmms
-#endif // LMMS_GUI_SLICERT_VIEW_H
+} // namespace colossus
+#endif // COLOSSUS_GUI_SLICERT_VIEW_H

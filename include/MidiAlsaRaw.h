@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_MIDI_ALSA_RAW_H
-#define LMMS_MIDI_ALSA_RAW_H
+#ifndef COLOSSUS_MIDI_ALSA_RAW_H
+#define COLOSSUS_MIDI_ALSA_RAW_H
 
-#include "lmmsconfig.h"
+#include "colossusconfig.h"
 
-#ifdef LMMS_HAVE_ALSA
+#ifdef COLOSSUS_HAVE_ALSA
 
 #include <alsa/asoundlib.h>
 
@@ -39,7 +39,7 @@
 struct pollfd;
 
 
-namespace lmms
+namespace colossus
 {
 
 class MidiAlsaRaw : public QThread, public MidiClientRaw
@@ -80,8 +80,8 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_HAVE_ALSA
+#endif // COLOSSUS_HAVE_ALSA
 
-#endif // LMMS_MIDI_ALSA_RAW_H
+#endif // COLOSSUS_MIDI_ALSA_RAW_H

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,24 +22,24 @@
  *
  */
 
-#ifndef LMMS_SERIALIZING_OBJECT_H
-#define LMMS_SERIALIZING_OBJECT_H
+#ifndef COLOSSUS_SERIALIZING_OBJECT_H
+#define COLOSSUS_SERIALIZING_OBJECT_H
 
 #include <QString>
 
-#include "lmms_export.h"
+#include "colossus_export.h"
 
 
 class QDomDocument;
 class QDomElement;
 
-namespace lmms
+namespace colossus
 {
 
 class SerializingObjectHook;
 
 
-class LMMS_EXPORT SerializingObject
+class COLOSSUS_EXPORT SerializingObject
 {
 public:
 	SerializingObject();
@@ -99,6 +99,6 @@ private:
 } ;
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_SERIALIZING_OBJECT_H
+#endif // COLOSSUS_SERIALIZING_OBJECT_H

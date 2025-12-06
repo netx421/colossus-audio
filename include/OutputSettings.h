@@ -4,7 +4,7 @@
  * Copyright (c) 2008-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2017 Michael Gregorius <michael.gregorius.git/at/arcor[dot]de>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,12 +23,12 @@
  *
  */
 
-#ifndef LMMS_OUTPUT_SETTINGS_H
-#define LMMS_OUTPUT_SETTINGS_H
+#ifndef COLOSSUS_OUTPUT_SETTINGS_H
+#define COLOSSUS_OUTPUT_SETTINGS_H
 
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -92,6 +92,6 @@ private:
 };
 
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_OUTPUT_SETTINGS_H
+#endif // COLOSSUS_OUTPUT_SETTINGS_H

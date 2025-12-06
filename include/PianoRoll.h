@@ -5,7 +5,7 @@
  * Copyright (c) 2004-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2008 Andrew Kelley <superjoe30/at/gmail/dot/com>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -24,8 +24,8 @@
  *
  */
 
-#ifndef LMMS_GUI_PIANO_ROLL_H
-#define LMMS_GUI_PIANO_ROLL_H
+#ifndef COLOSSUS_GUI_PIANO_ROLL_H
+#define COLOSSUS_GUI_PIANO_ROLL_H
 
 #include <QWidget>
 
@@ -35,7 +35,7 @@
 #include "ComboBoxModel.h"
 #include "SerializingObject.h"
 #include "Note.h"
-#include "LmmsTypes.h"
+#include "ColossusTypes.h"
 #include "Song.h"
 #include "StepRecorder.h"
 #include "StepRecorderWidget.h"
@@ -45,7 +45,7 @@ class QScrollBar;
 class QMenu;
 class QToolButton;
 
-namespace lmms
+namespace colossus
 {
 
 
@@ -209,8 +209,8 @@ protected slots:
 	bool toggleStepRecording();
 	void stop();
 
-	void startRecordNote( const lmms::Note & n );
-	void finishRecordNote( const lmms::Note & n );
+	void startRecordNote( const colossus::Note & n );
+	void finishRecordNote( const colossus::Note & n );
 
 	void horScrolled( int new_pos );
 	void verScrolled( int new_pos );
@@ -222,9 +222,9 @@ protected slots:
 	void pasteNotes();
 	bool deleteSelectedNotes();
 
-	void updatePosition(const lmms::TimePos & t );
-	void updatePositionAccompany(const lmms::TimePos & t );
-	void updatePositionStepRecording(const lmms::TimePos & t );
+	void updatePosition(const colossus::TimePos & t );
+	void updatePositionAccompany(const colossus::TimePos & t );
+	void updatePositionStepRecording(const colossus::TimePos & t );
 
 	void zoomingChanged();
 	void zoomingYChanged();
@@ -238,7 +238,7 @@ protected slots:
 	void changeNoteEditMode( int i );
 	void markSemiTone(SemiToneMarkerAction i, bool fromMenu = true);
 
-	void hideMidiClip( lmms::MidiClip* clip );
+	void hideMidiClip( colossus::MidiClip* clip );
 
 	void selectRegionFromPixels( int xStart, int xEnd );
 
@@ -533,7 +533,7 @@ private:
 	QBrush m_blackKeyDisabledBackground;
 
 signals:
-	void positionChanged( const lmms::TimePos & );
+	void positionChanged( const colossus::TimePos & );
 } ;
 
 
@@ -612,6 +612,6 @@ private:
 
 } // namespace gui
 
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_GUI_PIANO_ROLL_H
+#endif // COLOSSUS_GUI_PIANO_ROLL_H

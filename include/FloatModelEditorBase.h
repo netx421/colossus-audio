@@ -4,7 +4,7 @@
  * Copyright (c) 2004-2008 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  * Copyright (c) 2023 Michael Gregorius
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -23,8 +23,8 @@
  *
  */
 
-#ifndef LMMS_GUI_FLOAT_MODEL_EDITOR_BASE_H
-#define LMMS_GUI_FLOAT_MODEL_EDITOR_BASE_H
+#ifndef COLOSSUS_GUI_FLOAT_MODEL_EDITOR_BASE_H
+#define COLOSSUS_GUI_FLOAT_MODEL_EDITOR_BASE_H
 
 #include <QWidget>
 #include <QPoint>
@@ -32,12 +32,12 @@
 #include "AutomatableModelView.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 
 class SimpleTextFloat;
 
-class LMMS_EXPORT FloatModelEditorBase : public QWidget, public FloatModelView
+class COLOSSUS_EXPORT FloatModelEditorBase : public QWidget, public FloatModelView
 {
 	Q_OBJECT
 
@@ -118,6 +118,6 @@ private slots:
 	void toggleScale();
 };
 
-} // namespace lmms::gui
+} // namespace colossus::gui
 
-#endif // LMMS_GUI_FLOAT_MODEL_EDITOR_BASE_H
+#endif // COLOSSUS_GUI_FLOAT_MODEL_EDITOR_BASE_H

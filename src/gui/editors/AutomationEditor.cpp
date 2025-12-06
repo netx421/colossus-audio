@@ -6,7 +6,7 @@
  * Copyright (c) 2008-2013 Paul Giblock <pgib/at/users.sourceforge.net>
  * Copyright (c) 2006-2008 Javier Serrano Polo <jasp00/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -62,7 +62,7 @@
 #include "FontHelper.h"
 
 
-namespace lmms::gui
+namespace colossus::gui
 {
 const std::array<float, 7> AutomationEditor::m_zoomXLevels =
 		{ 0.125f, 0.25f, 0.5f, 1.0f, 2.0f, 4.0f, 8.0f };
@@ -136,8 +136,8 @@ AutomationEditor::AutomationEditor() :
 		m_currentPosition, Song::PlayMode::AutomationClip, this
 	);
 	connect(this, &AutomationEditor::positionChanged, m_timeLine, &TimeLineWidget::updatePosition);
-	connect( m_timeLine, SIGNAL( positionChanged( const lmms::TimePos& ) ),
-			this, SLOT( updatePosition( const lmms::TimePos& ) ) );
+	connect( m_timeLine, SIGNAL( positionChanged( const colossus::TimePos& ) ),
+			this, SLOT( updatePosition( const colossus::TimePos& ) ) );
 
 	// init scrollbars
 	m_leftRightScroll = new QScrollBar( Qt::Horizontal, this );
@@ -1522,7 +1522,7 @@ void AutomationEditor::drawLevelTick(QPainter & p, int tick, float value)
 		QBrush currentColor = m_graphColor;
 		p.fillRect( x, y_start, rect_width, rect_height, currentColor );
 	}
-#ifdef LMMS_DEBUG
+#ifdef COLOSSUS_DEBUG
 	else
 	{
 		printf("not in range\n");
@@ -1885,7 +1885,7 @@ void AutomationEditor::zoomingYChanged()
 		m_y_delta = zfac.left( zfac.length() - 1 ).toInt()
 							* DEFAULT_Y_DELTA / 100;
 	}
-#ifdef LMMS_DEBUG
+#ifdef COLOSSUS_DEBUG
 	assert( m_y_delta > 0 );
 #endif
 	resizeEvent(nullptr);
@@ -2360,4 +2360,4 @@ void AutomationEditorWindow::updateEditTanButton()
 	if (!m_editTanAction->isEnabled() && m_editTanAction->isChecked()) { m_drawAction->trigger(); }
 }
 
-} // namespace lmms::gui
+} // namespace colossus::gui

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2024 saker
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -22,12 +22,12 @@
  *
  */
 
-#ifndef LMMS_METRONOME_H
-#define LMMS_METRONOME_H
+#ifndef COLOSSUS_METRONOME_H
+#define COLOSSUS_METRONOME_H
 
 #include <cstddef>
 
-namespace lmms {
+namespace colossus {
 class Metronome
 {
 public:
@@ -38,6 +38,6 @@ public:
 private:
 	bool m_active = false;
 };
-} // namespace lmms
+} // namespace colossus
 
-#endif // LMMS_METRONOME_H
+#endif // COLOSSUS_METRONOME_H

@@ -1,1191 +1,946 @@
-/********************
- * LMMS style sheet *
- ********************/
+/******************************
+ * COLOSSUS Amber CRT / Cyberpunk *
+ * Theme by: you + x421 brain *
+ ******************************/
+
+/* PALETTE (matches your Waybar theme)
+ *  Main text / glyphs:   #f7d488
+ *  Focus / active:       #ffdd88
+ *  Dim / secondary:      #a07f3f
+ *  Warning accent:       #ffb347
+ *  Critical:             #ff4d4d
+ *  Backgrounds:          near-black + very dark navy
+ */
 
 /* most foreground text items */
-QLabel, QTreeWidget, QListWidget, QGroupBox, QMenuBar, QCheckBox {
-	color: #d1d8e4;
+QLabel,
+QTreeWidget,
+QListWidget,
+QGroupBox,
+QMenuBar {
+    color: #f7d488;
 }
 
 QTreeView {
-	outline: none;
-	alternate-background-color: #111314;
-}
-
-QTreeWidget::item {
-	padding: 1px;
+    outline: none;
 }
 
 QTreeWidget::item:hover,
 QTreeWidget::branch:hover {
-	background-color: #3C444E;
-	padding-left: 0px;
+    background-color: #12141d;
 }
 
 QTreeWidget::item:selected,
 QTreeWidget::branch:selected {
-	background-color: #17793b;
-	padding-left: 0px;
+    background-color: #201a0a;
 }
 
 QTreeView::branch:has-children:open {
-	border-image: url("resources:open_branch.png") 0;
+    border-image: url("resources:open_branch.png") 0;
 }
 
 QTreeView::branch:has-children:closed {
-	border-image: url("resources:closed_branch.png") 0;
+    border-image: url("resources:closed_branch.png") 0;
 }
 
 QMdiArea {
-	background-color: #111314;
+    background-color: #050505;
 }
 
-lmms--gui--FileBrowser QCheckBox
-{
-	font-size: 8pt;
-	color: white;
-}
+AutomationEditor {
+    color: #f7d488;
+    background-color: #050608;
+    qproperty-backgroundShade: rgba(247, 212, 136, 18);
+    qproperty-vertexColor: #ffdd88;
+    qproperty-crossColor: rgba(247, 212, 136, 120);
 
-lmms--gui--Knob {
-	qproperty-lineInactiveColor: rgb(120, 120, 120);
-	qproperty-arcInactiveColor: rgba(120, 120, 120, 70);
-}
+    /* Grid colors */
+    qproperty-lineColor: #181a20;
+    qproperty-beatLineColor: #2b2f37;
+    qproperty-barLineColor: #3a3f48;
 
-lmms--gui--AutomationEditor {
-	color: #ffffff;
-	background-color: #141616;
-	qproperty-backgroundShade: rgba(255, 255, 255, 15);
-	qproperty-nodeInValueColor: rgba(103, 73, 194, 150);
-	qproperty-nodeOutValueColor: rgba(125, 40, 40, 150);
-	qproperty-nodeTangentLineColor: rgba(200, 200, 200, 255);
-	qproperty-crossColor: rgba(215, 210, 254, 150);
-	/* Grid colors */
-	qproperty-lineColor: #292929;
-	qproperty-beatLineColor: #4a3bba;
-	qproperty-barLineColor: #8173fe;
-
-	qproperty-graphColor: rgba(69,42,153,180);
-	qproperty-scaleColor: #262b30;
-	qproperty-ghostNoteColor: rgba(248, 248, 255, 125);
-	qproperty-detuningNoteColor: rgba(248, 11, 11, 125);
-	qproperty-ghostSampleColor: rgba(125, 125, 125, 125);
+    qproperty-graphColor: rgba(247, 212, 136, 190);
+    qproperty-scaleColor: #090b0f;
 }
 
 /* text box */
 
 QLineEdit {
-	border-radius: 4px;
-	border: 1px;
-	background: #101213;
+    border-radius: 4px;
+    border: 1px;
+    background: #050505;
+    color: #f7d488;
 }
 
 QLineEdit:read-only {
-	border-style: none;
-	background: transparent;
+    border-style: none;
+    background: transparent;
 }
 
 /* text box when it wants text */
 
 QLineEdit:focus {
-	border: 1px solid #0bd556;
-}
-
-/* Set color and selection background color for various inputs.
-   SpinBoxes are used in QInputDialogs */
-
-QTextEdit, QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {
-	color: #d1d8e4;
-	selection-background-color: #17793b;
+    border: 1px solid #ffdd88;
 }
 
 QToolTip {
-	border-radius: 4px;
-	background: #040506;
-	color: #d1d8e4;
+    border-radius: 4px;
+    background: #050505;
+    color: #f7d488;
 }
 
-lmms--gui--TextFloat, lmms--gui--SimpleTextFloat {
-	background: #040506;
-	color: #d1d8e4;
+TextFloat {
+    background: #050505;
+    color: #f7d488;
 }
-
 
 /* splash screen text */
 QSplashScreen QLabel {
-	color: white;
+    color: #f7d488;
 }
 
+/* MENUS */
 
 QMenu {
-	border-top: 2px solid #08993E;
-	background-color: #15191c;
+    border-top: 1px solid rgba(247, 212, 136, 0.4);
+    background-color: #050505;
+    font-size: 11px;
+    box-shadow: 0 0 12px rgba(247, 212, 136, 0.25);
 }
 
 QMenu::separator {
-	height: 1.0px;
-	background: #323940;
-	margin-left: 0x;
-	margin-right: 0px;
+    height: 1.0px;
+    background: #22252b;
+    margin-left: 0px;
+    margin-right: 0px;
 }
 
 QMenu::item {
-	color: #d1d8e4;
-	padding: 2px 35px 2px 23px;
-	margin: 3px 0px 3px 0px;
+    color: #f7d488;
+    padding: 2px 35px 2px 23px;
+    margin: 3px 0px 3px 0px;
 }
 
 QMenu::item:selected {
-	color: #d1d8e4;
-	background-color: #21272b;
+    color: #ffdd88;
+    font-weight: normal;
+    background-color: rgba(247, 212, 136, 0.08);
 }
 
 QMenu::item:disabled {
-	color: #515459;
-	background-color: #262b30;
-	padding: 4px 32px 4px 20px;
+    color: #4f4630;
+    background-color: #0b0b0b;
+    font-size: 12px;
+    font-weight: normal;
+    padding: 4px 32px 4px 20px;
 }
 
 QMenu::icon {
-	margin: 3px;
+    margin: 3px;
 }
 
 QMenu::indicator {
-	width: 16;
-	height: 16;
-	opacity: 0;
-	border: 1px solid #101213;
-	border-radius: 2px;
-	background-color: #101213;
+    width: 16;
+    height: 16;
+    opacity: 0;
+    border: 1px solid #050505;
+    border-radius: 2px;
+    background-color: #050505;
 }
 
 QMenu::indicator:checked {
-	image: url("resources:apply.png");
+    image: url("resources:apply.png");
 }
 
 QMenu::indicator:selected {
-	image: url("resources:apply-selected.png");
-	border: 1px solid #101213;
-	background-color: #101213;
+    image: url("resources:apply-selected.png");
+    border: 1px solid #050505;
+    background-color: #050505;
 }
 
-lmms--gui--PositionLine {
-	qproperty-tailGradient: true;
-	qproperty-lineColor: rgb(255, 255, 255);
+/* PIANO ROLL */
+
+PianoRoll {
+    background-color: #050608;
+    qproperty-backgroundShade: rgba(247, 212, 136, 12);
+    qproperty-noteModeColor: #ffdd88;
+    qproperty-noteColor: #f7d488;
+    qproperty-noteOpacity: 195;
+    qproperty-noteBorders: false;
+    qproperty-selectedNoteColor: #ffb347;
+    qproperty-barColor: #a07f3f;
+    qproperty-markedSemitoneColor: rgba(247, 212, 136, 28);
+
+    /* Grid colors */
+    qproperty-lineColor: #14151a;
+    qproperty-beatLineColor: #232530;
+    qproperty-barLineColor: #373a46;
+
+    /* Text on the white piano keys */
+    qproperty-textColor: #000000;
+    qproperty-textColorLight: #ffdd88;
+    qproperty-textShadow: #f7d488;
 }
 
-lmms--gui--PianoRoll {
-	background-color: #141616;
-	qproperty-backgroundShade: rgba(255, 255, 255, 10);
-	qproperty-noteModeColor: #0bd556;
-	qproperty-noteColor: #0bd556;
-	qproperty-stepNoteColor: #9b1313;
-	qproperty-currentStepNoteColor: rgb(245, 3, 139);
-	qproperty-noteTextColor: #ffffff;
-	qproperty-noteOpacity: 165;
-	qproperty-noteBorders: false; /* boolean property, set false to have borderless notes */
-	qproperty-selectedNoteColor: #064d79;
-	qproperty-ghostNoteColor: #1e1e1e;
-	qproperty-ghostNoteTextColor: #ffffff;
-	qproperty-ghostNoteOpacity: 60;
-	qproperty-ghostNoteBorders: false;
-	qproperty-barColor: #078f3a;
-	qproperty-markedSemitoneColor: rgba(255, 255, 255, 30);
-	qproperty-knifeCutLine: rgba(255, 0, 0, 255);
-	/* Piano keys */
-	qproperty-whiteKeyWidth: 64;
-	qproperty-whiteKeyActiveTextColor: #000;
-	qproperty-whiteKeyActiveTextShadow: #fff;
-	qproperty-whiteKeyActiveBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #3ac467, stop:1 #3dd671);
-	qproperty-whiteKeyInactiveTextColor: #000;
-	qproperty-whiteKeyInactiveTextShadow: #fff;
-	qproperty-whiteKeyInactiveBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #d6d6d6, stop:1 #e3e3e3);
-	qproperty-whiteKeyDisabledBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #a0a0a0, stop:1 #b0b0b0);
-	qproperty-blackKeyWidth: 48;
-	qproperty-blackKeyActiveBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #3ac467, stop:1 #3dd671);
-	qproperty-blackKeyInactiveBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #262626, stop:1 #313131);
-	qproperty-blackKeyDisabledBackground: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #606060, stop:1 #505050);
+/* TABS & GROUPS */
 
-	/* Grid colors */
-	qproperty-lineColor: #292929;
-	qproperty-beatLineColor: #2d6b45;
-	qproperty-barLineColor: #42a065;
-
-	/* Text on the white piano keys */
-	qproperty-textColor: #000;
-	qproperty-textColorLight: #0bd556;
-	qproperty-textShadow: #fff;
+TabWidget {
+    background-color: #0b0b0b;
+    qproperty-tabText: rgba(247, 212, 136, 0.85);
+    qproperty-tabTitleText: #f7d488;
+    qproperty-tabSelected: #14161b;
+    qproperty-tabBackground: #050505;
+    qproperty-tabBorder: #050505;
 }
 
-lmms--gui--TabWidget {
-	background-color: #262b30;
-	qproperty-tabText: rgba(255, 255, 255, 180);
-	qproperty-tabTitleText: #fff;
-	qproperty-tabSelected: #1c4933;
-	qproperty-tabTextSelected: rgba(255, 255, 255, 255);
-	qproperty-tabBackground: #181b1f;
-	qproperty-tabBorder: #181b1f;
-}
-
-lmms--gui--GroupBox {
-	background-color: #262b30;
+GroupBox {
+    background-color: #0b0b0b;
 }
 
 /* main toolbar oscilloscope - can have transparent bg now */
 
-lmms--gui--Oscilloscope {
-	background: none;
-	border: none;
-	qproperty-leftChannelColor: rgb(71, 253, 133);
-	qproperty-rightChannelColor: rgb(238, 253, 71);
-	qproperty-otherChannelsColor: rgb(71, 235, 253);
-	qproperty-clippingColor: rgb(255, 64, 64);
+VisualizationWidget  {
+    background: none;
+    border: none;
+    qproperty-normalColor: rgb(247, 212, 136);
+    qproperty-warningColor: rgb(255, 179, 71);
+    qproperty-clippingColor: rgb(255, 77, 77);
 }
 
-/* main toolbar cpu load widget - this can have transparent bg now */
+/* CPU load widget */
 
-lmms--gui--CPULoadWidget {
-	border: none;
-	background: url("resources:cpuload_bg.png");
-	qproperty-stepSize: 1;
+CPULoadWidget {
+    border: none;
+    background: url(resources:cpuload_bg.png);
 }
 
-/* scrollbar: trough */
+/* SCROLLBARS */
 
 QScrollBar:horizontal {
-	border-top: 3px solid #262b30;
-	background: #262b30;
-	height: 12px;
-	margin: 0px 12px;
+    border-top: 1px solid rgba(247, 212, 136, 0.18);
+    background: #050505;
+    height: 12px;
+    margin: 0px 12px;
 }
 QScrollBar:vertical {
-	border-left: 3px solid #262b30;
-	background: #262b30;
-	width: 12px;
-	margin: 12px 0px;
+    border-left: 1px solid rgba(247, 212, 136, 0.18);
+    background: #050505;
+    width: 12px;
+    margin: 12px 0px;
 }
 
-/* scrollbar: trough clicky things */
-
-QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal,
-QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
-	background: none;
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
 }
 
-QScrollBar::add-page:horizontal:pressed, QScrollBar::sub-page:horizontal:pressed,
-QScrollBar::add-page:vertical:pressed, QScrollBar::sub-page:vertical:pressed {
-	background: rgba(0,0,0,50);
+QScrollBar::add-page:horizontal:pressed,
+QScrollBar::sub-page:horizontal:pressed,
+QScrollBar::add-page:vertical:pressed,
+QScrollBar::sub-page:vertical:pressed {
+    background: rgba(247, 212, 136, 0.08);
 }
 
-/* scrollbar: handles (sliders) */
+/* scrollbar handles */
 
 QScrollBar::handle:horizontal {
-	background: #5d6b77;
-	border: none;
-	border-radius: 4px;
-	min-width: 24px;
+    background: #14151b;
+    border: none;
+    border-radius: 4px;
+    min-width: 24px;
 }
 
 QScrollBar::handle:horizontal:hover {
-	background: #b8c4d1;
+    background: #1b1d24;
 }
 
 QScrollBar::handle:horizontal:pressed {
-	background: #ffffff;
+    background: rgba(247, 212, 136, 0.35);
 }
 
 QScrollBar::handle:vertical {
-	background: #5d6b77;
-	border: none;
-	border-radius: 4px;
-	min-height: 24px;
+    background: #14151b;
+    border: none;
+    border-radius: 4px;
+    min-height: 24px;
 }
 
 QScrollBar::handle:vertical:hover {
-	background: #b8c4d1;
+    background: #1b1d24;
 }
 
 QScrollBar::handle:vertical:pressed {
-	background: #ffffff;
+    background: rgba(247, 212, 136, 0.35);
 }
 
-QScrollBar::handle:horizontal:disabled, QScrollBar::handle:vertical:disabled  {
-	background: #262b30;
-	border-radius: 1px;
-	border: none;
-}
-
-lmms--gui--EffectRackView QScrollBar::handle:vertical:disabled  {
-	background: #3f4750;
-	border: none;
-	border-radius: 4px;
+QScrollBar::handle:horizontal:disabled,
+QScrollBar::handle:vertical:disabled  {
+    background: #050505;
+    border-radius: 1px;
+    border: none;
 }
 
 /* arrow buttons */
 
-QScrollBar::add-line, QScrollBar::sub-line {
-	background: #262b30;
-	border-radius: 0px;
-	border: none;
-	subcontrol-origin: margin;
+QScrollBar::add-line,
+QScrollBar::sub-line {
+    background: #050505;
+    border-radius: 0px;
+    border: none;
+    subcontrol-origin: margin;
 }
 
-QScrollBar::add-line:horizontal 	{  	subcontrol-position: right; width: 12px;}
-QScrollBar::sub-line:horizontal 	{ 	subcontrol-position: left; width: 12px;}
-QScrollBar::add-line:vertical 		{ 	subcontrol-position: bottom; height: 12px;}
-QScrollBar::sub-line:vertical 		{ 	subcontrol-position: top; height: 12px;}
+QScrollBar::add-line:horizontal  { subcontrol-position: right; width: 12px; }
+QScrollBar::sub-line:horizontal  { subcontrol-position: left;  width: 12px; }
+QScrollBar::add-line:vertical    { subcontrol-position: bottom; height: 12px; }
+QScrollBar::sub-line:vertical    { subcontrol-position: top;    height: 12px; }
 
-QScrollBar::add-line:hover, QScrollBar::sub-line:hover {
-	background: #262b30;
+QScrollBar::add-line:hover,
+QScrollBar::sub-line:hover {
+    background: #050505;
 }
 
-QScrollBar::add-line:pressed, QScrollBar::sub-line:pressed {
-	background: #262b30;
+QScrollBar::add-line:pressed,
+QScrollBar::sub-line:pressed {
+    background: #050505;
 }
 
-QScrollBar::add-line:disabled, QScrollBar::sub-line:disabled {
-	background: #262b30;
+QScrollBar::add-line:disabled,
+QScrollBar::sub-line:disabled {
+    background: #050505;
 }
 
 /* arrow button arrows */
 
-QScrollBar::left-arrow:horizontal, QScrollBar::right-arrow:horizontal,
-QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
-	border: none;
-	background-color: none;
-	width: 5px;
-	height: 5px;
+QScrollBar::left-arrow:horizontal,
+QScrollBar::right-arrow:horizontal,
+QScrollBar::up-arrow:vertical,
+QScrollBar::down-arrow:vertical {
+    border: none;
+    background-color: none;
+    width: 5px;
+    height: 5px;
 }
 
-QScrollBar::left-arrow:horizontal, QScrollBar::right-arrow:horizontal {
-	margin-top: 3px;
+QScrollBar::left-arrow:horizontal,
+QScrollBar::right-arrow:horizontal {
+    margin-top: 3px;
 }
 
-QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
-	margin-left: 3px;
+QScrollBar::up-arrow:vertical,
+QScrollBar::down-arrow:vertical {
+    margin-left: 3px;
 }
 
-QScrollBar::left-arrow:horizontal { background-image: url("resources:sbarrow_left.png");}
-QScrollBar::right-arrow:horizontal { background-image: url("resources:sbarrow_right.png");}
-QScrollBar::up-arrow:vertical { background-image: url("resources:sbarrow_up.png");}
-QScrollBar::down-arrow:vertical { background-image: url("resources:sbarrow_down.png");}
-QScrollBar::left-arrow:horizontal:disabled { background-image: url("resources:sbarrow_left_d.png");}
-QScrollBar::right-arrow:horizontal:disabled { background-image: url("resources:sbarrow_right_d.png");}
-QScrollBar::up-arrow:vertical:disabled { background-image: url("resources:sbarrow_up_d.png");}
-QScrollBar::down-arrow:vertical:disabled { background-image: url("resources:sbarrow_down_d.png");}
-lmms--gui--EffectRackView QScrollBar::up-arrow:vertical:disabled { background-image: url("resources:sbarrow_up.png");}
-lmms--gui--EffectRackView QScrollBar::down-arrow:vertical:disabled { background-image: url("resources:sbarrow_down.png");}
+QScrollBar::left-arrow:horizontal  { background-image: url(resources:sbarrow_left.png); }
+QScrollBar::right-arrow:horizontal { background-image: url(resources:sbarrow_right.png); }
+QScrollBar::up-arrow:vertical      { background-image: url(resources:sbarrow_up.png); }
+QScrollBar::down-arrow:vertical    { background-image: url(resources:sbarrow_down.png); }
 
-/* background for song editor and pattern editor */
+QScrollBar::left-arrow:horizontal:disabled  { background-image: url(resources:sbarrow_left_d.png); }
+QScrollBar::right-arrow:horizontal:disabled { background-image: url(resources:sbarrow_right_d.png); }
+QScrollBar::up-arrow:vertical:disabled      { background-image: url(resources:sbarrow_up_d.png); }
+QScrollBar::down-arrow:vertical:disabled    { background-image: url(resources:sbarrow_down_d.png); }
 
-lmms--gui--TrackContainerView QFrame {
-	background-color: #262b30;
+/* background for song editor and bb-editor */
+
+TrackContainerView QFrame {
+    background-color: #050505;
 }
 
 /* background for track controls */
-lmms--gui--TrackView > QWidget {
-	background-color: #3B424A;
+TrackView > QWidget {
+    background-color: #0b0b0b;
 }
 
+/* track background colors */
 
-QPushButton#btn {
-	color: #d1d8e4;
-	padding: 2 4;
-	border: 1 solid #000;
-	border-radius: 3;
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 255, 255, 20%), stop:0.1 rgba(255, 255, 255, 4%), stop:0.9 rgba(0, 0, 0, 4%), stop:1 rgba(0, 0, 0, 40%));
+TrackContentWidget {
+    qproperty-darkerColor: #000000;
+    qproperty-lighterColor: #050505;
+    qproperty-gridColor: #0b0b0b;
+    qproperty-embossColor: rgba(0, 0, 0, 0);
 }
 
-QPushButton#btn:hover {
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 255, 255, 25%), stop:0.1 rgba(255, 255, 255, 7%), stop:0.9 rgba(255, 255, 255, 4%), stop:1 rgba(0, 0, 0, 35%));
+/* gear button in tracks */
+
+TrackOperationsWidget > QPushButton {
+    max-height: 26px;
+    max-width: 26px;
+    min-height: 26px;
+    min-width: 26px;
+    background: none;
+    border: none;
 }
 
-QPushButton#btn:pressed,
-QPushButton#btn:checked {
-	color: #02ee89;
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 25%), stop:0.1 transparent, stop:0.9 rgba(0, 0, 0, 15%), stop:1 rgba(0, 0, 0, 35%));
+TrackOperationsWidget > QPushButton::menu-indicator {
+    image: url(resources:trackop.png);
+    subcontrol-origin: padding;
+    subcontrol-position: center;
+    position: relative;
+    top: 2px;
 }
 
-/* autoscroll, loop, stop behaviour toggle buttons */
-
-/* track background config */
-lmms--gui--TrackContentWidget {
-	/* colors */
-	qproperty-darkerColor: #0C0E0F;
-	qproperty-lighterColor: #14151A;
-	qproperty-coarseGridColor: #3C444C;
-	qproperty-fineGridColor: #262B30;
-	qproperty-horizontalColor: #3C444C;
-	qproperty-embossColor: rgba(0, 0, 0, 0);
-	
-	/* line widths */
-	qproperty-coarseGridWidth: 2;
-	qproperty-fineGridWidth: 1;
-	qproperty-horizontalWidth: 1;
-	qproperty-embossWidth: 0;
-	
-	/* positive offset shifts emboss to the right */
-	qproperty-embossOffset: 0;
+TrackOperationsWidget > QPushButton::menu-indicator:hover {
+    image: url(resources:trackop_h.png);
 }
 
-/* 20px = 1px border + 2px padding + 14px icon + 2px padding + 1px border */
-QPushButton#btn-mute,
-QPushButton#btn-mute-inv,
-QPushButton#btn-mute-inv:checked,
-QPushButton#btn-solo,
-lmms--gui--TrackOperationsWidget QPushButton {
-	padding: 2;
-	min-height: 14;
-	max-height: 14;
-	min-width: 14;
-	max-width: 14;
-}
-
-/* 16px = 1px border + 2px padding + 10px icon + 2px padding + 1px border */
-QPushButton#btn-stepper-down,
-QPushButton#btn-stepper-left,
-QPushButton#btn-stepper-right {
-	padding: 2;
-	min-height: 10;
-	max-height: 10;
-	min-width: 10;
-	max-width: 10;
-}
-
-QPushButton#btn-stepper-down,
-QPushButton#btn-stepper-left,
-QPushButton#btn-stepper-right,
-QPushButton#btn-mute,
-QPushButton#btn-mute-inv:checked,
-QPushButton#btn-solo,
-lmms--gui--TrackOperationsWidget QPushButton {
-	border: 1 solid #080b12;
-	border-top: 1 solid #0e1218;
-	border-bottom: 1 solid #03060b;
-	border-radius: 2;
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 255, 255, 20%), stop:0.1 rgba(255, 255, 255, 2%), stop:0.9 rgba(0, 0, 0, 2%), stop:1 rgba(0, 0, 0, 40%));
-}
-
-QPushButton#btn-stepper-down::menu-indicator,
-QPushButton#btn-stepper-left::menu-indicator,
-QPushButton#btn-stepper-right::menu-indicator,
-lmms--gui--TrackOperationsWidget QPushButton::menu-indicator {
-	image: none;
-}
-
-lmms--gui--TrackOperationsWidget QPushButton {
-	image: url("resources:gear.svg");
-}
-
-QPushButton#btn-mute,
-QPushButton#btn-mute-inv:checked {
-	image: url("resources:speaker.svg");
-}
-
-QPushButton#btn-solo {
-	image: url("resources:headphones.svg");
-}
-
-QPushButton#btn-stepper-left {
-	image: url("resources:arrow-left.svg");
-}
-
-QPushButton#btn-stepper-right {
-	image: url("resources:arrow-right.svg");
-}
-
-QPushButton#btn-stepper-down {
-	image: url("resources:arrow-down.svg");
-}
-
-QPushButton#btn-stepper-down:hover,
-QPushButton#btn-stepper-left:hover,
-QPushButton#btn-stepper-right:hover,
-QPushButton#btn-mute:hover,
-QPushButton#btn-solo:hover,
-lmms--gui--TrackOperationsWidget QPushButton:hover {
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 255, 255, 25%), stop:0.1 rgba(255, 255, 255, 7%), stop:0.9 transparent, stop:1 rgba(0, 0, 0, 35%));
-}
-
-QPushButton#btn-stepper-down:pressed,
-QPushButton#btn-stepper-left:pressed,
-QPushButton#btn-stepper-right:pressed,
-lmms--gui--TrackOperationsWidget QPushButton:pressed {
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 25%), stop:0.1 transparent, stop:0.8 rgba(0, 0, 0, 15%), stop:1 rgba(0, 0, 0, 35%));
-}
-
-QPushButton#btn-mute-inv,
-QPushButton#btn-mute:checked {
-	image: url("resources:speaker_slash.svg");
-	border: 1 solid #890120;
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #e2515b, stop:0.1 #d40237, stop:0.9 #d40237, stop:1 #900122);
-}
-
-QPushButton#btn-solo:checked {
-	border: 1 solid #055f89;
-	background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5aa8d9, stop:0.1 #2696d1, stop:0.9 #2696d1, stop:1 #16638c);
+TrackOperationsWidget > QPushButton::menu-indicator:pressed,
+TrackOperationsWidget > QPushButton::menu-indicator:checked {
+    image: url(resources:trackop_c.png);
+    position: relative;
+    top: 3px;
 }
 
 /* font sizes */
 
-lmms--gui--Sf2InstrumentView > QLabel {
-	font-size:10px;
+nameLabel,
+effectLabel,
+sf2InstrumentView > QLabel {
+    font-size: 10px;
 }
 
 /* main toolbar sliders (master vol, master pitch) */
 
-lmms--gui--AutomatableSlider::groove:vertical {
-	background: #040506;
-	border: none;
-	border-radius: 2px;
-	width: 2px;
-	margin: 2px 2px;
+AutomatableSlider::groove:vertical {
+    background: #050505;
+    border: none;
+    border-radius: 2px;
+    width: 2px;
+    margin: 2px 2px;
 }
 
-lmms--gui--AutomatableSlider::handle:vertical {
-	background: none;
-	border-image: url("resources:main_slider.png");
-	width: 26px;
-	height: 10px;
-	border-radius: 2px;
-	margin: -4px -12px -2px;
+AutomatableSlider::handle:vertical {
+    background: none;
+    border-image: url(resources:main_slider.png);
+    width: 26px;
+    height: 10px;
+    border-radius: 2px;
+    margin: -4px -12px -2px;
 }
 
-/* main horizontal sliders (zoom) */
+/* Effect selector */
 
-lmms--gui--AutomatableSlider::groove:horizontal {
-	background: #040506;
-	border: none;
-	border-radius: 2px;
-	height: 2px;
-	margin: 2px;
+EffectSelectDialog QScrollArea {
+    background: #050505;
 }
 
-lmms--gui--AutomatableSlider::handle:horizontal {
-	background: none;
-	border-image: url("resources:horizontal_slider.png");
-	width: 10px;
-	height: 26px;
-	border-radius: 2px;
-	margin: -12px -2px;
+EffectControlDialog QGroupBox {
+    background: #050505;
+    margin-top: 1ex;
+    padding: 10px 2px 1px;
+    border-radius: 4px;
+    border: none;
 }
 
-/* window that shows up when you add effects */
-
-lmms--gui--EffectSelectDialog QScrollArea {
-	background: #262b30;
-}
-
-lmms--gui--SetupDialog QScrollArea {
-	border: 0px;
-}
-
-/* the inner boxes in LADSPA effect windows */
-
-lmms--gui--EffectControlDialog QGroupBox {
-	background: #262b30;
-	margin-top: 1ex;
-	padding: 10px 2px 1px;
-	border-radius: 4px;
-	border: none;
-}
-
-/* the inner box titles when present (channel 1, channel 2...) */
-
-lmms--gui--EffectControlDialog QGroupBox::title {
-	subcontrol-origin: margin;
-	subcontrol-position: top center;
-	background: #262b30;
-	color: #d1d8e4;
-	border-radius: 2px;
-	border: none;
-	padding: 2px 1px;
+EffectControlDialog QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    background: #050505;
+    color: #f7d488;
+    border-radius: 2px;
+    border: none;
+    padding: 2px 1px;
 }
 
 /* main toolbar */
 
 QWidget#mainToolbar {
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #373f47, stop:1 #1d2122);
+    background: #000000;
+    outline: 1px solid rgba(247, 212, 136, 0.18);
+    box-shadow: 0 0 12px rgba(247, 212, 136, 0.25);
 }
 
-/* smaller toolbars */
+/* toolbars */
 
 QToolBar {
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #434b57, stop:1 #22252c);
-	border: none;
-	padding: 2px;
-	spacing: 0;
+    background: #000000;
+    border: none;
+    padding: 2px;
+    spacing: 0;
 }
 
 QToolBar::separator {
-	border: none;
-	width: 5px;
+    border: none;
+    width: 5px;
 }
 
 /* all tool buttons */
 
-QToolButton, QToolButton::menu-button {
-	margin: 1px;
-	padding: 2px 2px 2px 2px;
-	border-top: 1px solid #778394;
-	border-bottom: 1px solid #1e2226;
-	border-radius: 2px;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1 stop:0 #636c7a, stop:1 #343840);
-	font-size:10px;
-	color: #fff;
+QToolButton {
+    margin: 1px;
+    padding: 2px 2px 2px 2px;
+    border-top: 1px solid rgba(247, 212, 136, 0.4);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+    border-radius: 2px;
+    background: #050505;
+    font-size: 10px;
+    color: #f7d488;
 }
 
 QToolButton:hover {
-	border-top: 1px solid #909eb3;
-	border-bottom: 1px solid #1e2226;
-	border-radius: 2px;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #7c8799, stop:1 #343840)
-}
-
-QToolButton:hover:checked {
-	border: 2px solid #343840;
-	border-radius: 2px;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #292d33, stop:1 #22262c)
+    border-top: 1px solid rgba(255, 221, 136, 0.9);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+    background: rgba(247, 212, 136, 0.10);
 }
 
 QToolButton:pressed {
-	border-top: 1px solid #778394;
-	border-bottom: 1px solid #1e2226;
-	border-radius: 2px;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #636c7a, stop:1 #262b30);
+    border-top: 1px solid rgba(160, 127, 63, 0.8);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.95);
+    background: rgba(247, 212, 136, 0.18);
 }
 
 QToolButton:checked {
-	border-top: 1px solid #1b1f22;
-	border-bottom: 1px solid #4a515e;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #1b1f22, stop:1 #13161a);
-	background-image: url("resources:shadow_p.png");
+    border-top: 1px solid rgba(0, 0, 0, 0.9);
+    border-bottom: 1px solid rgba(247, 212, 136, 0.6);
+    background: rgba(247, 212, 136, 0.16);
+    background-image: url(resources:shadow_p.png);
 }
 
-/* buttons with combined menu */
+/* track label buttons */
 
-QToolButton[popupMode="1"] {
-	margin-right: 13px;
-	border-top-right-radius: 0;
-	border-bottom-right-radius: 0;
+TrackLabelButton {
+    background-color: #050505;
+    border: 1px solid #050505;
+    font-size: 11px;
+    font-weight: normal;
+    padding: 2px 1px;
+    color: #f7d488;
 }
 
-QToolButton::menu-button {
-	subcontrol-origin: margin;
-	width: 13px;
-	padding: 0;
-	border-top-left-radius: 0;
-	border-bottom-left-radius: 0;
+TrackLabelButton:hover {
+    background: #050505;
+    border: 1px solid rgba(247, 212, 136, 0.35);
+    font-size: 11px;
+    font-weight: normal;
+    padding: 2px 1px;
 }
 
-/* track label buttons - the part that contains the icon and track title */
-
-lmms--gui--TrackLabelButton {
-	background-color: #3B424A;
-	border: 1px solid #3B424A;
-	font-size: 11px;
-	font-weight: normal;
-	padding: 2px 1px;
+TrackLabelButton:pressed {
+    background: #000000;
+    font-size: 11px;
+    font-weight: normal;
+    padding: 2px 1px;
 }
 
-lmms--gui--TrackLabelButton:hover {
-	background: #3B424A;
-	border: 1px solid #515B66;
-	border-radius: none;
+TrackLabelButton:checked {
+    border: 1px solid rgba(247, 212, 136, 0.35);
+    background: #000000;
+    background-image: url(resources:track_shadow_p.png);
+    font-size: 11px;
+    font-weight: normal;
+    padding: 2px 1px;
 }
 
-lmms--gui--TrackLabelButton:pressed {
-	background: #262B30;
-	border-radius: none;
+TrackLabelButton:checked:pressed {
+    border: 1px solid rgba(160, 127, 63, 0.7);
+    background: #000000;
+    background-image: url(resources:track_shadow_p.png);
+    font-size: 11px;
+    padding: 2px 1px;
 }
 
-lmms--gui--TrackLabelButton:checked {
-	border: 1px solid #485059;
-	background: #1C1F24;
-	background-image: url("resources:track_shadow_p.png");
-	border-radius: none;
+/* sidebar */
+
+SideBar {
+    subcontrol-position: center;
+    background: #000000;
 }
 
-lmms--gui--TrackLabelButton:checked:pressed {
-	border: 1px solid #2f353b;
-	background: #0e1012;
-	background-image: url("resources:track_shadow_p.png");
-	font-weight: solid;
+SideBar QToolButton {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: #a07f3f;
 }
 
-/* sidebar, sidebar buttons */
-
-lmms--gui--SideBar {
-	subcontrol-position: center;
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #1D2122,  stop:1 #262B30);
+SideBar QToolButton:hover {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: #ffdd88;
 }
 
-lmms--gui--SideBar QToolButton {
-	background: none;
-	border: none;
-	font-size: 12px;
+SideBar QToolButton:pressed {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: #f7d488;
 }
 
-lmms--gui--SideBar QToolButton:hover {
-	background: none;
-	border: none;
-	font-size: 12px;
-}
-
-lmms--gui--SideBar QToolButton:pressed {
-	background: none;
-	border: none;
-	font-size: 12px;
-}
-
-lmms--gui--SideBar QToolButton:checked {
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #4b525b, stop:1 #2f333a);
-	border: none;
-	font-size: 12px;
+SideBar QToolButton:checked {
+    background: rgba(247, 212, 136, 0.09);
+    border: none;
+    font-size: 12px;
+    color: #ffdd88;
 }
 
 /* Instrument plugin list */
 
-lmms--gui--PluginDescWidget {
-	border-top: 1px solid #3E474F;
-	border-bottom: 1px solid #101314;
-	border-radius: 2px;
-	background-color: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #2E343B, stop:1 #1E2326);
-	color: #d1d8e4;
-	font-weight: bold;
-	margin: 0px;
+PluginDescList {
+    background-color: #000000;
 }
 
-lmms--gui--PluginDescWidget:hover {
-	background: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #7C8799, stop:1 #343840);
-	color: #d1d8e4;
+PluginDescWidget {
+    border-top: 1px solid #14151a;
+    border-bottom: 1px solid #000000;
+    border-radius: 2px;
+    background-color: #050505;
+    color: #f7d488;
+    font-weight: bold;
+    margin: 0px;
+}
+
+PluginDescWidget:hover {
+    background-color: rgba(247, 212, 136, 0.10);
+    color: #ffdd88;
 }
 
 /* piano widget */
 
-lmms--gui--PianoView {
-	background-color: #14171a;
+PianoView {
+    background-color: #050608;
 }
 
 /* font sizes for text buttons */
 
-lmms--gui--MixerView QPushButton,
-lmms--gui--EffectRackView QPushButton,
-lmms--gui--ControllerRackView QPushButton {
-	font-size: 10px;
+FxMixerView QPushButton,
+EffectRackView QPushButton,
+ControllerRackView QPushButton {
+    font-size: 10px;
 }
 
-lmms--gui--MixerChannelView {
-	background: #14161A;
-	color: #d1d8e4;
-	qproperty-backgroundActive: #3B424A;
-	qproperty-strokeOuterActive: #262B30;
-	qproperty-strokeOuterInactive: #262B30;
-	qproperty-strokeInnerActive: #0C0D0F;
-	qproperty-strokeInnerInactive: #0C0D0F;
-}
+/* fx line */
 
-lmms--gui--MixerChannelView QGraphicsView {
-	background: transparent;
-	border-style: none;
-}
-
-lmms--gui--PeakIndicator {
-	background-color: #111811;
-	font-size: 7pt;
+FxLine {
+    background: #050608;
+    color: #f7d488;
+    qproperty-backgroundActive: #050505;
+    qproperty-strokeOuterActive: #0b0b0b;
+    qproperty-strokeOuterInactive: #0b0b0b;
+    qproperty-strokeInnerActive: #000000;
+    qproperty-strokeInnerInactive: #000000;
 }
 
 /* persistent peak markers for fx peak meters */
-lmms--gui--Fader {
-	qproperty-peakOk: #0ad45c;
-	qproperty-peakWarn: #d6ec52;
-	qproperty-peakClip: #c12038;
+
+Fader {
+    qproperty-peakGreen: #ffdd88;
+    qproperty-peakYellow: #ffb347;
+    qproperty-peakRed: #ff4d4d;
 }
 
-lmms--gui--TimeLineWidget {
-	/* font-size only supports px and pt. */
-	font-size: 7pt;
-	/* lengths also support em. This will make sure that the height
-	   will always change in the same proportion as the font size
-	   defined above.
-	   If you want a fixed size set min and max to the same value. */
-	min-height: 1.5em;
-	max-height: 1.5em;
+/* Timeline */
 
-	/* Properties for the loop indicator rectangle in inactive state:
-	    - LoopColor: Color of the outermost border
-	    - LoopBrush: Brush to paint the main portion of the rectangle
-	    - LoopInnerColor: Color used to paint the inlayed border
-	    - LoopHandleColor: Color used to paint loop marker handles */
-	qproperty-inactiveLoopColor: #3B424A;
-	qproperty-inactiveLoopBrush: #3B424A;
-	qproperty-inactiveLoopInnerColor: #3B424A;
-	qproperty-inactiveLoopHandleColor: rgba( 192, 192, 192, 100 );
+TimeLineWidget {
+    font-size: 7pt;
+    min-height: 1.5em;
+    max-height: 1.5em;
 
-	/* Properties for the loop indicator rectangle in active state.
-	   See above for detailed description. */
-	qproperty-activeLoopColor: #21A14F;
-	qproperty-activeLoopBrush: #21A14F;
-	qproperty-activeLoopInnerColor: #21A14F;
-	qproperty-activeLoopHandleColor: rgba( 192, 192, 192, 200 );
+    qproperty-inactiveLoopColor: #050505;
+    qproperty-inactiveLoopBrush: #050505;
+    qproperty-inactiveLoopInnerColor: #050505;
 
-	/* Vertical padding for the loop indicator rectangle.
-	   A value of zero draws the rectangle at the full height of the widget. */
-	qproperty-loopRectangleVerticalPadding: 1;
-	/* Width of loop marker handles (when handle mode is active) */
-	qproperty-loopHandleWidth: 8;
+    qproperty-activeLoopColor: #ffdd88;
+    qproperty-activeLoopBrush: #ffdd88;
+    qproperty-activeLoopInnerColor: #f7d488;
 
-	qproperty-barLineColor: rgb( 192, 192, 192 );
-	qproperty-barNumberColor: rgb( 192, 192, 192 );
+    qproperty-loopRectangleVerticalPadding: 1;
+
+    qproperty-barLineColor: rgb(192, 192, 192);
+    qproperty-barNumberColor: rgb(192, 192, 192);
 }
 
-lmms--gui--TrackContainerView QLabel
-{
-	background: none;
+QTreeView {
+    alternate-background-color: #000000;
 }
 
-/* Clips */
-
-/* common clip colors */
-lmms--gui--ClipView   {
-	qproperty-mutedColor: rgba(255,255,255,100);
-	qproperty-mutedBackgroundColor: #373d48;
-	qproperty-selectedColor: #006B65;
-	qproperty-patternClipBackground: #373d48;
-	qproperty-textColor: #fff;
-	qproperty-textBackgroundColor: rgba(0, 0, 0, 100);
-	qproperty-textShadowColor: rgba(0,0,0,200);
-	qproperty-gradient: false; /* boolean property, set true to have a gradient */
-	qproperty-markerColor: rgb(0, 0, 0);
-	font-size: 11px;
+TrackContainerView QLabel {
+    background: none;
+    color: #f7d488;
 }
 
-/* MIDI (instrument) clip */
-lmms--gui--MidiClipView {
-	background-color: #21A14F;
-	color: rgba(255,255,255,220);
+/* PATTERNS */
 
-	qproperty-noteFillColor: rgba(255, 255, 255, 220);
-	qproperty-noteBorderColor: rgb(33, 161, 79);
-	qproperty-mutedNoteFillColor: rgba(100, 100, 100, 220);
-	qproperty-mutedNoteBorderColor: rgb(55, 61, 72);
+TrackContentObjectView {
+    qproperty-mutedColor: rgba(247, 212, 136, 0.65);
+    qproperty-mutedBackgroundColor: #14151a;
+    qproperty-selectedColor: #201a0a;
+    qproperty-BBPatternBackground: #14151a;
+    qproperty-textColor: #ffdd88;
+    qproperty-textShadowColor: rgba(0, 0, 0, 200);
+    qproperty-gradient: false;
+    qproperty-mouseHotspotHand: 7px 2px;
 }
 
-/* sample track clip */
-lmms--gui--SampleClipView {
-	background-color: rgba(42,51,59,255);
-	color: #FF8F05;
+/* instrument pattern */
+PatternView {
+    background-color: #201a0a;
+    color: rgba(255, 255, 255, 220);
 }
 
-/* automation clip */
-lmms--gui--AutomationClipView {
-	background-color: #663DE1;
-	color: rgba(255,255,255,90);
+/* sample track pattern */
+SampleTCOView {
+    background-color: #ffb347;
+    color: #050505;
 }
 
-/* pattern clip */
-lmms--gui--PatternClipView {
-	background-color: #20BDB2; /* default colour for pattern tracks */
-	qproperty-emptyTrackHeightRatio: 0.5; /* height of empty tracks versus non-empty tracks */
-	qproperty-verticalPadding: 0.15; /* padding above and below the beat preview on the clip, fraction of the total clip height */
-	qproperty-noteVerticalSpacing: 0.2; /* spacing above and below each note, fraction of the note height */
-	qproperty-noteHorizontalSpacing: 0.2; /* spacing left/right of each note, fraction of the note width */
-	qproperty-noteColor: #ffffff; /* colour of the beat/note rectangles on the clip */
+/* automation pattern */
+AutomationPatternView {
+    background-color: #f7d488;
+    color: rgba(0, 0, 0, 170);
+}
+
+/* bb-pattern */
+BBTCOView {
+    background-color: #ffdd88;
 }
 
 /* Subwindows in MDI-Area */
-lmms--gui--SubWindow {
-	color: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1, stop:0 #090909, stop:0.05 #3D454F, stop:1 #262B30);
-	qproperty-activeColor: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1 stop:0 #090909, stop:0.05 #636c7a, stop:1 #343840);
-	qproperty-textShadowColor: #000;
-	qproperty-borderColor: #5c6b7a;
+
+SubWindow {
+    color: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1,
+                           stop:0 #000000, stop:0.05 #14151a, stop:1 #050505);
+    qproperty-activeColor: qlineargradient(spread:reflect, x1:0, y1:0, x2:0, y2:1,
+                           stop:0 #000000, stop:0.05 #26262b, stop:1 #0b0b0b);
+    qproperty-textShadowColor: #000;
+    qproperty-borderColor: #44403b;
 }
 
 /* Subwindow title text */
-lmms--gui--SubWindow > QLabel {
-	color: #d1d8e4;
-	font-size: 12px;
-	font-style: normal;
+SubWindow > QLabel {
+    color: #f7d488;
+    font-size: 12px;
+    font-style: normal;
 }
 
 /* SubWindow titlebar button */
-lmms--gui--SubWindow > QPushButton {
-	background-color: rgba( 255, 255, 255, 0% );
-	border-width: 0px;
-	border-color: none;
-	border-style: none;
+SubWindow > QPushButton {
+    background-color: rgba(255, 255, 255, 0%);
+    border-width: 0px;
+    border-color: none;
+    border-style: none;
 }
 
-lmms--gui--SubWindow > QPushButton:hover{
-	background-color: rgba( 255, 255, 255, 15% );
-	border-width: 1px;
-	border-color: rgba( 0, 0, 0, 20% );
-	border-style: solid;
-	border-radius: 2px;
+SubWindow > QPushButton:hover {
+    background-color: rgba(247, 212, 136, 0.16);
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 20%);
+    border-style: solid;
+    border-radius: 2px;
 }
 
-/* Instrument */
+/* --- PLUGINS: I keep the shapes, just warming colors toward amber where needed --- */
 
-/* Envelope graph */
-lmms--gui--EnvelopeGraph {
-	qproperty-noAmountColor: rgb(96, 91, 96);
-	qproperty-fullAmountColor: rgb(0, 255, 128);
-	qproperty-markerFillColor: rgb(153, 175, 255);
-	qproperty-markerOutlineColor: rgb(0, 0, 0);
+TripleOscillatorView Knob {
+    color: #f7d488;
+    qproperty-outerColor: #f7d488;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 7;
+    qproperty-centerPointX: 13.0;
+    qproperty-centerPointY: 14.0;
+    qproperty-lineWidth: 2;
 }
 
-/* LFO graph */
-lmms--gui--LfoGraph {
-	qproperty-noAmountColor: rgb(96, 91, 96);
-	qproperty-fullAmountColor: rgb(0, 255, 128);
+kickerInstrumentView Knob#smallKnob {
+    color: #a07f3f;
+    qproperty-outerColor: #000000;
+    qproperty-innerRadius: 3;
+    qproperty-outerRadius: 11.0;
+    qproperty-centerPointX: 14.5;
+    qproperty-centerPointY: 14.5;
+    qproperty-lineWidth: 2;
 }
 
-/* Plugins */
-
-lmms--gui--TripleOscillatorView lmms--gui--Knob {
-	color: rgb(255,255,255);
-	qproperty-outerColor: rgb(255,255,255);
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 7;
-	qproperty-centerPointX: 13.0;
-	qproperty-centerPointY: 14.0;
-	qproperty-lineWidth: 2;
+kickerInstrumentView Knob#largeKnob {
+    color: #ffb347;
+    qproperty-outerColor: #f7d488;
+    qproperty-innerRadius: 12.0;
+    qproperty-outerRadius: 14.5;
+    qproperty-centerPointX: 17.0;
+    qproperty-centerPointY: 17.0;
+    qproperty-lineWidth: 3;
 }
 
-
-lmms--gui--KickerInstrumentView lmms--gui--Knob#smallKnob {
-	color: #595959;
-	qproperty-outerColor: black;
-	qproperty-innerRadius: 3;
-	qproperty-outerRadius: 11.0;
-	qproperty-centerPointX: 14.5;
-	qproperty-centerPointY: 14.5;
-	qproperty-lineWidth: 2;
+AudioFileProcessorView Knob {
+    color: #ffb347;
+    qproperty-outerColor: #050505;
+    qproperty-innerRadius: 4;
+    qproperty-outerRadius: 11.2;
+    qproperty-centerPointX: 18.5;
+    qproperty-centerPointY: 16.5;
+    qproperty-lineWidth: 3;
 }
 
-
-lmms--gui--KickerInstrumentView lmms--gui--Knob#largeKnob {
-	color: #0c3b89;
-	qproperty-outerColor: #519fff;
-	qproperty-innerRadius: 12.0;
-	qproperty-outerRadius: 14.5;
-	qproperty-centerPointX: 17.0;
-	qproperty-centerPointY: 17.0;
-	qproperty-lineWidth: 3;
+organicInstrumentView Knob {
+    color: #ffdd88;
+    qproperty-outerColor: #111313;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 7.5;
+    qproperty-centerPointX: 10.5;
+    qproperty-centerPointY: 10.5;
+    qproperty-lineWidth: 1.5;
 }
 
-
-lmms--gui--AudioFileProcessorView lmms--gui--Knob {
-	color: rgb(240, 147, 14);
-	qproperty-outerColor: rgb(30, 35, 37);
-	qproperty-innerRadius: 4;
-	qproperty-outerRadius: 11.2;
-	qproperty-centerPointX: 18.5;
-	qproperty-centerPointY: 16.5;
-	qproperty-lineWidth: 3;
+organicInstrumentView Knob#harmKnob {
+    color: #f7d488;
+    qproperty-outerColor: #1b1111;
 }
 
-lmms--gui--OrganicInstrumentView lmms--gui--Knob {
-	color: rgb(124, 207, 98);
-	qproperty-outerColor: rgb(13, 42, 4);
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 7.5;
-	qproperty-centerPointX: 10.5;
-	qproperty-centerPointY: 10.5;
-	qproperty-lineWidth: 1.5;
+organicInstrumentView Knob#fx1Knob,
+organicInstrumentView Knob#volKnob {
+    color: #a0a4c0;
+    qproperty-outerColor: #252525;
+    qproperty-innerRadius: 4;
+    qproperty-outerRadius: 10.0;
+    qproperty-centerPointX: 18.5;
+    qproperty-centerPointY: 13.8;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--OrganicInstrumentView lmms--gui--Knob#harmKnob {
-	color: rgb(205, 98, 216);
-	qproperty-outerColor: rgb(18, 4, 18);
+sf2InstrumentView Knob {
+    color: #f7d488;
+    qproperty-outerColor: #140512;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 9.2;
+    qproperty-centerPointX: 15.5;
+    qproperty-centerPointY: 15.42;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--OrganicInstrumentView lmms--gui--Knob#fx1Knob,
-lmms--gui--OrganicInstrumentView lmms--gui--Knob#volKnob {
-	color: rgb(157, 157, 157);
-	qproperty-outerColor: rgb(37, 37, 37);
-	qproperty-innerRadius: 4;
-	qproperty-outerRadius: 10.0;
-	qproperty-centerPointX: 18.5;
-	qproperty-centerPointY: 13.8;
-	qproperty-lineWidth: 2;
+sfxrInstrumentView Knob {
+    color: #000;
+    qproperty-outerColor: #c2b191;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 9;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--Sf2InstrumentView lmms--gui--Knob {
-	color: #ff00ea;
-	qproperty-outerColor: rgb(20, 5, 18);
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 9.2;
-	qproperty-centerPointX: 15.5;
-	qproperty-centerPointY: 15.42;
-	qproperty-lineWidth: 2;
+/* leave sfxr color-coding mostly intact (it’s functional) */
+
+sfxrInstrumentView Knob#envKnob {
+    color: #263352;
+    qproperty-outerColor: #4b66a4;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob {
-	color: #000;
-	qproperty-outerColor: rgb(194, 177, 145);
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 9;
-	qproperty-lineWidth: 2;
+sfxrInstrumentView Knob#freqKnob {
+    color: #1e4a22;
+    qproperty-outerColor: #3c9544;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#envKnob {
-	color:	#263352;
-	qproperty-outerColor: #4b66a4;
+sfxrInstrumentView Knob#changeKnob {
+    color: #591c1c;
+    qproperty-outerColor: #b23737;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#freqKnob {
-	color:	#1e4a22;
-	qproperty-outerColor: #3c9544;
+sfxrInstrumentView Knob#sqrKnob {
+    color: #3b2714;
+    qproperty-outerColor: #724c27;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#changeKnob {
-	color:	#591c1c;
-	qproperty-outerColor: #b23737;
+sfxrInstrumentView Knob#repeatKnob {
+    color: #292929;
+    qproperty-outerColor: #515151;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#sqrKnob {
-	color:	#3b2714;
-	qproperty-outerColor: #724c27;
+sfxrInstrumentView Knob#phaserKnob {
+    color: #144c4d;
+    qproperty-outerColor: #299899;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#repeatKnob {
-	color:	#292929;
-	qproperty-outerColor: #515151;
+sfxrInstrumentView Knob#filterKnob {
+    color: #47224c;
+    qproperty-outerColor: #8e4397;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#phaserKnob {
-	color:	#144c4d;
-	qproperty-outerColor: #299899;
+opl2instrumentView Knob {
+    color: #aaaaaa;
+    qproperty-outerColor: #ffffff;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 9;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--SfxrInstrumentView lmms--gui--Knob#filterKnob {
-	color:	#47224c;
-	qproperty-outerColor: #8e4397;
+sidInstrumentView Knob {
+    color: #715f50;
+    qproperty-outerColor: #ffffff;
+    qproperty-innerRadius: 2;
+    qproperty-outerRadius: 7;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--OpulenzInstrumentView lmms--gui--Knob {
-	color: rgb(128,128,128);
-	qproperty-outerColor: rgb(255,255,255);
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 9;
-	qproperty-lineWidth: 2;
+WatsynView Knob {
+    qproperty-innerRadius: 1;
+    qproperty-outerRadius: 7;
+    qproperty-centerPointX: 9.5;
+    qproperty-centerPointY: 9.5;
+    qproperty-lineWidth: 2;
 }
 
-lmms--gui--SidInstrumentView lmms--gui--Knob {
-	color: rgb(113,95,80);
-	qproperty-outerColor: rgb( 255,255,255 );
-	qproperty-innerRadius: 2;
-	qproperty-outerRadius: 7;
-	qproperty-lineWidth: 2;
+WatsynView Knob#aKnob {
+    color: #f7d488;
+    qproperty-outerColor: #f7d488;
 }
 
-lmms--gui--SlicerTView lmms--gui--Knob {
-	color: rgb(162, 128, 226);
-	qproperty-outerColor: rgb( 162, 128, 226 );
-	qproperty-innerRadius: 1;
-	qproperty-outerRadius: 11;
-	qproperty-lineWidth: 3;
+WatsynView Knob#bKnob {
+    color: #ffb347;
+    qproperty-outerColor: #ffb347;
 }
 
-lmms--gui--WatsynView lmms--gui--Knob {
-	qproperty-innerRadius: 1;
-	qproperty-outerRadius: 7;
-	qproperty-centerPointX: 9.5;
-	qproperty-centerPointY: 9.5;
-	qproperty-lineWidth: 2;
+WatsynView Knob#mixKnob {
+    color: #ffdd88;
+    qproperty-outerColor: #ffdd88;
+    qproperty-outerRadius: 13;
+    qproperty-centerPointX: 15.5;
+    qproperty-centerPointY: 15.5;
 }
 
-lmms--gui--WatsynView lmms--gui--Knob#aKnob {
-	color: #43b2ff;
-	qproperty-outerColor: #43b2ff;
+WatsynView Knob#mixenvKnob {
+    color: #f7d488;
+    qproperty-outerColor: #f7d488;
 }
 
-lmms--gui--WatsynView lmms--gui--Knob#bKnob {
-	color: #fc5431;
-	qproperty-outerColor: #fc5431;
+WatsynView Knob#xtalkKnob {
+    color: #ffb347;
+    qproperty-outerColor: #ffb347;
 }
 
-lmms--gui--WatsynView lmms--gui--Knob#mixKnob {
-	color: #43ff82;
-	qproperty-outerColor: #43ff82;
-	qproperty-outerRadius: 13;
-	qproperty-centerPointX: 15.5;
-	qproperty-centerPointY: 15.5;
+MonstroView Knob {
+    color: #f7d488;
+    qproperty-outerColor: #aaaaaa;
+    qproperty-outerRadius: 9;
+    qproperty-innerRadius: 6;
+    qproperty-centerPointX: 10;
+    qproperty-centerPointY: 10;
+    qproperty-lineWidth: 2.5;
 }
 
-lmms--gui--WatsynView lmms--gui--Knob#mixenvKnob {
-	color: #43ff82;
-	qproperty-outerColor: #43ff82;
-}
-
-lmms--gui--WatsynView lmms--gui--Knob#xtalkKnob {
-	color: #fb50fb;
-	qproperty-outerColor: #fb50fb;
-}
-
-lmms--gui--MonstroView lmms--gui--Knob {
-	color: #ffffff;
-	qproperty-outerColor: #aaaaaa;
-	qproperty-outerRadius: 9;
-	qproperty-innerRadius: 6;
-	qproperty-centerPointX: 10;
-	qproperty-centerPointY: 10;
-	qproperty-lineWidth: 2.5;
-}
-
-lmms--gui--NesInstrumentView lmms--gui--Knob {
-	color: #e7231b;
-	qproperty-outerColor: #fff;
-	qproperty-outerRadius: 11.0;
-	qproperty-innerRadius: 8.0;
-	qproperty-centerPointX: 14.5;
-	qproperty-centerPointY: 14.5;
-	qproperty-lineWidth: 2;
-}
-
-lmms--gui--CompressorControlDialog {
-	qproperty-inVolAreaColor: rgba(209, 216, 228, 17);
-	qproperty-inVolColor: rgba(209, 216, 228, 100);
-	qproperty-outVolAreaColor: rgba(209, 216, 228, 30);
-	qproperty-outVolColor: rgba(209, 216, 228, 240);
-	qproperty-gainReductionColor: rgba(180, 100, 100, 210);
-	qproperty-kneeColor: rgba(39, 171, 95, 255);
-	qproperty-kneeColor2: rgba(9, 171, 160, 255);
-	qproperty-threshColor: rgba(39, 171, 95, 100);
-	qproperty-textColor: rgba(209, 216, 228, 50);
-	qproperty-graphColor: rgba(209, 216, 228, 50);
-	qproperty-resetColor: rgba(200, 100, 15, 200);
-	qproperty-backgroundColor: rgba(7, 8, 9, 255);
-}
-
-lmms--gui--CompressorControlDialog lmms--gui--Knob {
-	color: #2fcc71;
-	qproperty-outerColor: #2fcc71;
-	qproperty-lineWidth: 2;
-}
-
-lmms--gui--VectorView {
-	qproperty-colorTrace: rgba(60, 255, 130, 255);
-	qproperty-colorGrid: rgba(76, 80, 84, 128);
-	qproperty-colorLabels: rgba(76, 80, 84, 255);
-}
-
-lmms--gui--BarModelEditor {
-	qproperty-backgroundBrush: rgba(28, 73, 51, 255);
-	qproperty-barBrush: rgba(17, 136, 71, 255);
+NesInstrumentView Knob {
+    color: #e7231b;
+    qproperty-outerColor: #ffffff;
+    qproperty-outerRadius: 11.0;
+    qproperty-innerRadius: 8.0;
+    qproperty-centerPointX: 14.5;
+    qproperty-centerPointY: 14.5;
+    qproperty-lineWidth: 2;
 }
 
 /* palette information  */
 
-lmms--gui--LmmsPalette {
-	qproperty-background: #262b30;
-	qproperty-windowText: #1de276;
-	qproperty-base: #101213;
-	qproperty-text: #d1d8e4;
-	qproperty-button: #3f4750;
-	qproperty-shadow: rgb(0,0,0);
-	qproperty-buttonText: #d1d8e4;
-	qproperty-brightText: #d1d8e4;
-	qproperty-highlight: #262b30;
-	qproperty-highlightedText: #d1d8e4;
+ColossusPalette {
+    qproperty-background: #000000;
+    qproperty-windowText: #f7d488;
+    qproperty-base: #050505;
+    qproperty-text: #f7d488;
+    qproperty-button: #050505;
+    qproperty-shadow: rgb(0,0,0);
+    qproperty-buttonText: #f7d488;
+    qproperty-brightText: #ffdd88;
+    qproperty-highlight: rgba(247, 212, 136, 0.18);
+    qproperty-highlightedText: #000000;
+    qproperty-toolTipText: #f7d488;
+    qproperty-toolTipBase: #050505;
 }
+

@@ -3,7 +3,7 @@
  *
  * Copyright (c) 2008-2009 Tobias Doerffel <tobydox/at/users.sourceforge.net>
  *
- * This file is part of LMMS - https://lmms.io
+ * This file is part of COLOSSUS - https://colossus.io
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public
@@ -26,7 +26,7 @@
 
 #include "SerializingObject.h"
 
-namespace lmms
+namespace colossus
 {
 
 SerializingObject::SerializingObject() :
@@ -111,4 +111,4 @@ void SerializingObject::loadSettings( const QDomElement& element )
 	Q_UNUSED(element)
 }
 
-} // namespace lmms
+} // namespace colossus
